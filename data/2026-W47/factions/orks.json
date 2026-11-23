@@ -1,0 +1,1442 @@
+{
+ "nom": "Orks",
+ "slug": "orks",
+ "periode": {
+  "wins": 193,
+  "losses": 216,
+  "total": 409,
+  "winRate": "47.19"
+ },
+ "joueurs": 87,
+ "invaincus": 2,
+ "x1": 11,
+ "victoires_tournoi": 2,
+ "sur_representation": "1.12",
+ "dispositions": {
+  "Disruption": 1,
+  "Priority Assets": 16,
+  "Purge the Foe": 30,
+  "Reconnaissance": 9,
+  "Take and Hold": 34
+ },
+ "combinaisons": [
+  {
+   "detachment": "War Horde",
+   "players": 7,
+   "fieldPercent": 8.045977011494253,
+   "wins": 17,
+   "losses": 19,
+   "total": 36,
+   "winRate": "47.22"
+  },
+  {
+   "detachment": "Blitz Brigade | Bully Boyz | Wreckas",
+   "players": 6,
+   "fieldPercent": 6.896551724137931,
+   "wins": 21,
+   "losses": 11,
+   "total": 32,
+   "winRate": "65.63"
+  },
+  {
+   "detachment": "Blitz Brigade | Brute Bosses | Da Big Hunt",
+   "players": 4,
+   "fieldPercent": 4.597701149425287,
+   "wins": 6,
+   "losses": 8,
+   "total": 14,
+   "winRate": "42.86"
+  },
+  {
+   "detachment": "Brute Bosses | Bully Boyz | Green Tide",
+   "players": 4,
+   "fieldPercent": 4.597701149425287,
+   "wins": 7,
+   "losses": 12,
+   "total": 19,
+   "winRate": "36.84"
+  },
+  {
+   "detachment": "Bully Boyz | Shoota Boyz | Wreckas",
+   "players": 4,
+   "fieldPercent": 4.597701149425287,
+   "wins": 11,
+   "losses": 10,
+   "total": 21,
+   "winRate": "52.38"
+  },
+  {
+   "detachment": "Unknown",
+   "players": 4,
+   "fieldPercent": 4.597701149425287,
+   "wins": 6,
+   "losses": 6,
+   "total": 12,
+   "winRate": "50.00"
+  },
+  {
+   "detachment": "Blitz Brigade | Da Big Hunt | Wreckas",
+   "players": 3,
+   "fieldPercent": 3.4482758620689653,
+   "wins": 10,
+   "losses": 3,
+   "total": 13,
+   "winRate": "76.92"
+  },
+  {
+   "detachment": "Brute Bosses | Bully Boyz | Kult of Speed",
+   "players": 3,
+   "fieldPercent": 3.4482758620689653,
+   "wins": 6,
+   "losses": 4,
+   "total": 10,
+   "winRate": "60.00"
+  },
+  {
+   "detachment": "Bully Boyz | Dread Mob | Wreckas",
+   "players": 3,
+   "fieldPercent": 3.4482758620689653,
+   "wins": 9,
+   "losses": 6,
+   "total": 15,
+   "winRate": "60.00"
+  },
+  {
+   "detachment": "Bully Boyz | Runt Swarm | Wreckas",
+   "players": 3,
+   "fieldPercent": 3.4482758620689653,
+   "wins": 4,
+   "losses": 10,
+   "total": 14,
+   "winRate": "28.57"
+  },
+  {
+   "detachment": "Dread Mob | Shoota Boyz | Wreckas",
+   "players": 3,
+   "fieldPercent": 3.4482758620689653,
+   "wins": 2,
+   "losses": 9,
+   "total": 11,
+   "winRate": "18.18"
+  },
+  {
+   "detachment": "Blitz Brigade | Dread Mob | Wreckas",
+   "players": 2,
+   "fieldPercent": 2.2988505747126435,
+   "wins": 1,
+   "losses": 5,
+   "total": 6,
+   "winRate": "16.67"
+  },
+  {
+   "detachment": "Blitz Brigade | Runt Swarm | Wreckas",
+   "players": 2,
+   "fieldPercent": 2.2988505747126435,
+   "wins": 8,
+   "losses": 5,
+   "total": 13,
+   "winRate": "61.54"
+  },
+  {
+   "detachment": "Brute Bosses | Da Big Hunt | Green Tide",
+   "players": 2,
+   "fieldPercent": 2.2988505747126435,
+   "wins": 2,
+   "losses": 8,
+   "total": 10,
+   "winRate": "20.00"
+  },
+  {
+   "detachment": "Bully Boyz | Da Big Hunt | Wreckas",
+   "players": 2,
+   "fieldPercent": 2.2988505747126435,
+   "wins": 5,
+   "losses": 4,
+   "total": 9,
+   "winRate": "55.56"
+  },
+  {
+   "detachment": "Green Tide | Kult of Speed | Shoota Boyz",
+   "players": 2,
+   "fieldPercent": 2.2988505747126435,
+   "wins": 5,
+   "losses": 4,
+   "total": 9,
+   "winRate": "55.56"
+  },
+  {
+   "detachment": "Blitz Brigade | Brute Bosses | Bully Boyz",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 4,
+   "losses": 1,
+   "total": 5,
+   "winRate": "80.00"
+  },
+  {
+   "detachment": "Blitz Brigade | Dread Mob | Madcap Meks",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 2,
+   "losses": 2,
+   "total": 4,
+   "winRate": "50.00"
+  },
+  {
+   "detachment": "Blitz Brigade | Shoota Boyz | Wreckas",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 2,
+   "losses": 2,
+   "total": 4,
+   "winRate": "50.00"
+  },
+  {
+   "detachment": "Brute Bosses | Bully Boyz | Dread Mob",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 1,
+   "losses": 4,
+   "total": 5,
+   "winRate": "20.00"
+  },
+  {
+   "detachment": "Brute Bosses | Bully Boyz | Wreckas",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 1,
+   "losses": 3,
+   "total": 4,
+   "winRate": "25.00"
+  },
+  {
+   "detachment": "Brute Bosses | Da Big Hunt | Flyboyz",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 3,
+   "losses": 4,
+   "total": 7,
+   "winRate": "42.86"
+  },
+  {
+   "detachment": "Brute Bosses | Da Big Hunt | Wreckas",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 2,
+   "losses": 2,
+   "total": 4,
+   "winRate": "50.00"
+  },
+  {
+   "detachment": "Brute Bosses | Dread Mob | Green Tide",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 2,
+   "losses": 3,
+   "total": 5,
+   "winRate": "40.00"
+  },
+  {
+   "detachment": "Brute Bosses | Green Tide | Kult of Speed",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 4,
+   "losses": 3,
+   "total": 7,
+   "winRate": "57.14"
+  },
+  {
+   "detachment": "Brute Bosses | Green Tide | Runt Swarm",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 2,
+   "losses": 2,
+   "total": 4,
+   "winRate": "50.00"
+  },
+  {
+   "detachment": "Bully Boyz",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 3,
+   "losses": 4,
+   "total": 7,
+   "winRate": "42.86"
+  },
+  {
+   "detachment": "Bully Boyz | Da Big Hunt | Dread Mob",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 2,
+   "losses": 3,
+   "total": 5,
+   "winRate": "40.00"
+  },
+  {
+   "detachment": "Bully Boyz | Da Big Hunt | Green Tide",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 5,
+   "losses": 3,
+   "total": 8,
+   "winRate": "62.50"
+  },
+  {
+   "detachment": "Bully Boyz | Da Big Hunt | Runt Swarm",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 2,
+   "losses": 3,
+   "total": 5,
+   "winRate": "40.00"
+  },
+  {
+   "detachment": "Bully Boyz | Dread Mob | Runt Swarm",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 4,
+   "losses": 1,
+   "total": 5,
+   "winRate": "80.00"
+  },
+  {
+   "detachment": "Bully Boyz | Flyboyz | Kult of Speed",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 3,
+   "losses": 2,
+   "total": 5,
+   "winRate": "60.00"
+  },
+  {
+   "detachment": "Bully Boyz | Green Tide | Shoota Boyz",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 1,
+   "losses": 3,
+   "total": 4,
+   "winRate": "25.00"
+  },
+  {
+   "detachment": "Bully Boyz | Kult of Speed | Shoota Boyz",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 3,
+   "losses": 2,
+   "total": 5,
+   "winRate": "60.00"
+  },
+  {
+   "detachment": "Bully Boyz | Kult of Speed | Wreckas",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 2,
+   "losses": 3,
+   "total": 5,
+   "winRate": "40.00"
+  },
+  {
+   "detachment": "Bully Boyz | Runt Swarm | Shoota Boyz",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 2,
+   "losses": 2,
+   "total": 4,
+   "winRate": "50.00"
+  },
+  {
+   "detachment": "Dread Mob | Flyboyz | Wreckas",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 4,
+   "losses": 1,
+   "total": 5,
+   "winRate": "80.00"
+  },
+  {
+   "detachment": "Dread Mob | Green Tide | Kult of Speed",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 2,
+   "losses": 3,
+   "total": 5,
+   "winRate": "40.00"
+  },
+  {
+   "detachment": "Dread Mob | Green Tide | Madcap Meks",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 2,
+   "losses": 3,
+   "total": 5,
+   "winRate": "40.00"
+  },
+  {
+   "detachment": "Dread Mob | Green Tide | Runt Swarm",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 2,
+   "losses": 4,
+   "total": 6,
+   "winRate": "33.33"
+  },
+  {
+   "detachment": "Dread Mob | Green Tide | Taktikal Brigade",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 0,
+   "losses": 5,
+   "total": 5,
+   "winRate": "0.00"
+  },
+  {
+   "detachment": "Dread Mob | Kult of Speed | Taktikal Brigade",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 3,
+   "losses": 3,
+   "total": 6,
+   "winRate": "50.00"
+  },
+  {
+   "detachment": "Dread Mob | Madcap Meks | Wreckas",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 1,
+   "losses": 4,
+   "total": 5,
+   "winRate": "20.00"
+  },
+  {
+   "detachment": "Dread Mob | Runt Swarm | Wreckas",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 2,
+   "losses": 2,
+   "total": 4,
+   "winRate": "50.00"
+  },
+  {
+   "detachment": "Flyboyz | Kult of Speed | Runt Swarm",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 1,
+   "losses": 2,
+   "total": 3,
+   "winRate": "33.33"
+  },
+  {
+   "detachment": "Flyboyz | Kult of Speed | Wreckas",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 0,
+   "losses": 4,
+   "total": 4,
+   "winRate": "0.00"
+  },
+  {
+   "detachment": "Green Tide | Kult of Speed | Madcap Meks",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 1,
+   "losses": 4,
+   "total": 5,
+   "winRate": "20.00"
+  },
+  {
+   "detachment": "Green Tide | Kult of Speed | Wreckas",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 1,
+   "losses": 4,
+   "total": 5,
+   "winRate": "20.00"
+  },
+  {
+   "detachment": "Green Tide | Runt Swarm | Wreckas",
+   "players": 1,
+   "fieldPercent": 1.1494252873563218,
+   "wins": 4,
+   "losses": 1,
+   "total": 5,
+   "winRate": "80.00"
+  }
+ ],
+ "adversaires": [
+  {
+   "opponentFaction": "Adepta Sororitas",
+   "wins": 4,
+   "losses": 6,
+   "total": 10,
+   "winRate": "40.00",
+   "avgDifferential": -1.9,
+   "differentialGames": 10,
+   "goingFirst": {
+    "wins": 3,
+    "losses": 3,
+    "total": 6,
+    "winRate": "50.00",
+    "avgDifferential": 7.5,
+    "differentialGames": 6
+   }
+  },
+  {
+   "opponentFaction": "Adeptus Custodes",
+   "wins": 25,
+   "losses": 23,
+   "total": 48,
+   "winRate": "52.08",
+   "avgDifferential": -0.5625,
+   "differentialGames": 48,
+   "goingFirst": {
+    "wins": 13,
+    "losses": 11,
+    "total": 24,
+    "winRate": "54.17",
+    "avgDifferential": 4.333333333333333,
+    "differentialGames": 24
+   }
+  },
+  {
+   "opponentFaction": "Adeptus Mechanicus",
+   "wins": 1,
+   "losses": 9,
+   "total": 10,
+   "winRate": "10.00",
+   "avgDifferential": -24.5,
+   "differentialGames": 10,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 3,
+    "total": 4,
+    "winRate": "25.00",
+    "avgDifferential": -0.5,
+    "differentialGames": 4
+   }
+  },
+  {
+   "opponentFaction": "Aeldari",
+   "wins": 5,
+   "losses": 4,
+   "total": 9,
+   "winRate": "55.56",
+   "avgDifferential": 6.333333333333333,
+   "differentialGames": 9,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 1,
+    "total": 5,
+    "winRate": "80.00",
+    "avgDifferential": 35,
+    "differentialGames": 5
+   }
+  },
+  {
+   "opponentFaction": "Astra Militarum",
+   "wins": 7,
+   "losses": 4,
+   "total": 11,
+   "winRate": "63.64",
+   "avgDifferential": -4.181818181818182,
+   "differentialGames": 11,
+   "goingFirst": {
+    "wins": 3,
+    "losses": 2,
+    "total": 5,
+    "winRate": "60.00",
+    "avgDifferential": -3.8,
+    "differentialGames": 5
+   }
+  },
+  {
+   "opponentFaction": "Black Templars",
+   "wins": 2,
+   "losses": 4,
+   "total": 6,
+   "winRate": "33.33",
+   "avgDifferential": -9.833333333333334,
+   "differentialGames": 6,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 3,
+    "total": 4,
+    "winRate": "25.00",
+    "avgDifferential": -10.5,
+    "differentialGames": 4
+   }
+  },
+  {
+   "opponentFaction": "Blood Angels",
+   "wins": 9,
+   "losses": 9,
+   "total": 18,
+   "winRate": "50.00",
+   "avgDifferential": -2.111111111111111,
+   "differentialGames": 18,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 3,
+    "total": 7,
+    "winRate": "57.14",
+    "avgDifferential": 4.857142857142857,
+    "differentialGames": 7
+   }
+  },
+  {
+   "opponentFaction": "Chaos Daemons",
+   "wins": 6,
+   "losses": 4,
+   "total": 10,
+   "winRate": "60.00",
+   "avgDifferential": 8.8,
+   "differentialGames": 10,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 2,
+    "total": 6,
+    "winRate": "66.67",
+    "avgDifferential": 11.833333333333334,
+    "differentialGames": 6
+   }
+  },
+  {
+   "opponentFaction": "Chaos Knights",
+   "wins": 4,
+   "losses": 4,
+   "total": 8,
+   "winRate": "50.00",
+   "avgDifferential": 14.375,
+   "differentialGames": 8,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 2,
+    "total": 2,
+    "winRate": "0.00",
+    "avgDifferential": -6,
+    "differentialGames": 2
+   }
+  },
+  {
+   "opponentFaction": "Chaos Space Marines",
+   "wins": 4,
+   "losses": 10,
+   "total": 14,
+   "winRate": "28.57",
+   "avgDifferential": -14.384615384615385,
+   "differentialGames": 13,
+   "goingFirst": {
+    "wins": 3,
+    "losses": 4,
+    "total": 7,
+    "winRate": "42.86",
+    "avgDifferential": -9.714285714285714,
+    "differentialGames": 7
+   }
+  },
+  {
+   "opponentFaction": "Dark Angels",
+   "wins": 10,
+   "losses": 16,
+   "total": 26,
+   "winRate": "38.46",
+   "avgDifferential": -9.076923076923077,
+   "differentialGames": 26,
+   "goingFirst": {
+    "wins": 5,
+    "losses": 5,
+    "total": 10,
+    "winRate": "50.00",
+    "avgDifferential": -12.1,
+    "differentialGames": 10
+   }
+  },
+  {
+   "opponentFaction": "Death Guard",
+   "wins": 21,
+   "losses": 13,
+   "total": 34,
+   "winRate": "61.76",
+   "avgDifferential": 5.882352941176471,
+   "differentialGames": 34,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 4,
+    "total": 8,
+    "winRate": "50.00",
+    "avgDifferential": -1.625,
+    "differentialGames": 8
+   }
+  },
+  {
+   "opponentFaction": "Drukhari",
+   "wins": 3,
+   "losses": 3,
+   "total": 6,
+   "winRate": "50.00",
+   "avgDifferential": -5.333333333333333,
+   "differentialGames": 6,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -51,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Emperor's Children",
+   "wins": 9,
+   "losses": 6,
+   "total": 15,
+   "winRate": "60.00",
+   "avgDifferential": 14.266666666666667,
+   "differentialGames": 15,
+   "goingFirst": {
+    "wins": 5,
+    "losses": 2,
+    "total": 7,
+    "winRate": "71.43",
+    "avgDifferential": 26.428571428571427,
+    "differentialGames": 7
+   }
+  },
+  {
+   "opponentFaction": "Grey Knights",
+   "wins": 1,
+   "losses": 4,
+   "total": 5,
+   "winRate": "20.00",
+   "avgDifferential": -13.6,
+   "differentialGames": 5,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 2,
+    "total": 3,
+    "winRate": "33.33",
+    "avgDifferential": 1.3333333333333333,
+    "differentialGames": 3
+   }
+  },
+  {
+   "opponentFaction": "Imperial Knights",
+   "wins": 4,
+   "losses": 4,
+   "total": 8,
+   "winRate": "50.00",
+   "avgDifferential": 5.25,
+   "differentialGames": 8,
+   "goingFirst": {
+    "wins": 3,
+    "losses": 2,
+    "total": 5,
+    "winRate": "60.00",
+    "avgDifferential": 16.4,
+    "differentialGames": 5
+   }
+  },
+  {
+   "opponentFaction": "Leagues of Votann",
+   "wins": 2,
+   "losses": 2,
+   "total": 4,
+   "winRate": "50.00",
+   "avgDifferential": -13.75,
+   "differentialGames": 4,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 1,
+    "total": 2,
+    "winRate": "50.00",
+    "avgDifferential": -8.5,
+    "differentialGames": 2
+   }
+  },
+  {
+   "opponentFaction": "Necrons",
+   "wins": 14,
+   "losses": 15,
+   "total": 29,
+   "winRate": "48.28",
+   "avgDifferential": 2.9655172413793105,
+   "differentialGames": 29,
+   "goingFirst": {
+    "wins": 7,
+    "losses": 8,
+    "total": 15,
+    "winRate": "46.67",
+    "avgDifferential": 8.266666666666667,
+    "differentialGames": 15
+   }
+  },
+  {
+   "opponentFaction": "Space Marines (Astartes)",
+   "wins": 24,
+   "losses": 25,
+   "total": 49,
+   "winRate": "48.98",
+   "avgDifferential": 1.2448979591836735,
+   "differentialGames": 49,
+   "goingFirst": {
+    "wins": 10,
+    "losses": 9,
+    "total": 19,
+    "winRate": "52.63",
+    "avgDifferential": 1.263157894736842,
+    "differentialGames": 19
+   }
+  },
+  {
+   "opponentFaction": "Space Wolves",
+   "wins": 6,
+   "losses": 4,
+   "total": 10,
+   "winRate": "60.00",
+   "avgDifferential": -1.7,
+   "differentialGames": 10,
+   "goingFirst": {
+    "wins": 3,
+    "losses": 2,
+    "total": 5,
+    "winRate": "60.00",
+    "avgDifferential": -1.4,
+    "differentialGames": 5
+   }
+  },
+  {
+   "opponentFaction": "T'au Empire",
+   "wins": 4,
+   "losses": 12,
+   "total": 16,
+   "winRate": "25.00",
+   "avgDifferential": -15.375,
+   "differentialGames": 16,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 4,
+    "total": 6,
+    "winRate": "33.33",
+    "avgDifferential": -1.8333333333333333,
+    "differentialGames": 6
+   }
+  },
+  {
+   "opponentFaction": "Thousand Sons",
+   "wins": 3,
+   "losses": 4,
+   "total": 7,
+   "winRate": "42.86",
+   "avgDifferential": -11.142857142857142,
+   "differentialGames": 7,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 2,
+    "total": 3,
+    "winRate": "33.33",
+    "avgDifferential": -8,
+    "differentialGames": 3
+   }
+  },
+  {
+   "opponentFaction": "Tyranids",
+   "wins": 14,
+   "losses": 11,
+   "total": 25,
+   "winRate": "56.00",
+   "avgDifferential": 7.12,
+   "differentialGames": 25,
+   "goingFirst": {
+    "wins": 5,
+    "losses": 5,
+    "total": 10,
+    "winRate": "50.00",
+    "avgDifferential": -0.2,
+    "differentialGames": 10
+   }
+  },
+  {
+   "opponentFaction": "World Eaters",
+   "wins": 11,
+   "losses": 12,
+   "total": 23,
+   "winRate": "47.83",
+   "avgDifferential": -8.130434782608695,
+   "differentialGames": 23,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 7,
+    "total": 11,
+    "winRate": "36.36",
+    "avgDifferential": -16,
+    "differentialGames": 11
+   }
+  },
+  {
+   "opponentFaction": "Deathwatch",
+   "wins": 0,
+   "losses": 2,
+   "total": 2,
+   "winRate": "0.00",
+   "avgDifferential": -56,
+   "differentialGames": 2,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  },
+  {
+   "opponentFaction": "Genestealer Cult",
+   "wins": 0,
+   "losses": 5,
+   "total": 5,
+   "winRate": "0.00",
+   "avgDifferential": -18.6,
+   "differentialGames": 5,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 4,
+    "total": 4,
+    "winRate": "0.00",
+    "avgDifferential": -11,
+    "differentialGames": 4
+   }
+  },
+  {
+   "opponentFaction": "Imperial Agents",
+   "wins": 0,
+   "losses": 1,
+   "total": 1,
+   "winRate": "0.00",
+   "avgDifferential": -56,
+   "differentialGames": 1,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  }
+ ],
+ "tendance": [
+  {
+   "week": "2026-06-21",
+   "wins": 8,
+   "losses": 8,
+   "total": 16,
+   "winRate": "50.00"
+  },
+  {
+   "week": "2026-06-28",
+   "wins": 55,
+   "losses": 39,
+   "total": 94,
+   "winRate": "58.51"
+  },
+  {
+   "week": "2026-07-05",
+   "wins": 71,
+   "losses": 59,
+   "total": 130,
+   "winRate": "54.62"
+  },
+  {
+   "week": "2026-07-12",
+   "wins": 166,
+   "losses": 100,
+   "total": 266,
+   "winRate": "62.41"
+  },
+  {
+   "week": "2026-07-19",
+   "wins": 309,
+   "losses": 206,
+   "total": 515,
+   "winRate": "60.00"
+  },
+  {
+   "week": "2026-07-26",
+   "wins": 195,
+   "losses": 119,
+   "total": 314,
+   "winRate": "62.10"
+  },
+  {
+   "week": "2026-08-02",
+   "wins": 205,
+   "losses": 171,
+   "total": 376,
+   "winRate": "54.52"
+  },
+  {
+   "week": "2026-08-09",
+   "wins": 93,
+   "losses": 58,
+   "total": 151,
+   "winRate": "61.59"
+  },
+  {
+   "week": "2026-08-16",
+   "wins": 309,
+   "losses": 211,
+   "total": 520,
+   "winRate": "59.42"
+  },
+  {
+   "week": "2026-08-23",
+   "wins": 141,
+   "losses": 122,
+   "total": 263,
+   "winRate": "53.61"
+  },
+  {
+   "week": "2026-08-30",
+   "wins": 191,
+   "losses": 161,
+   "total": 352,
+   "winRate": "54.26"
+  },
+  {
+   "week": "2026-09-06",
+   "wins": 149,
+   "losses": 112,
+   "total": 261,
+   "winRate": "57.09"
+  },
+  {
+   "week": "2026-09-13",
+   "wins": 229,
+   "losses": 218,
+   "total": 447,
+   "winRate": "51.23"
+  },
+  {
+   "week": "2026-09-20",
+   "wins": 145,
+   "losses": 96,
+   "total": 241,
+   "winRate": "60.17"
+  },
+  {
+   "week": "2026-09-27",
+   "wins": 353,
+   "losses": 268,
+   "total": 621,
+   "winRate": "56.84"
+  },
+  {
+   "week": "2026-10-04",
+   "wins": 309,
+   "losses": 223,
+   "total": 532,
+   "winRate": "58.08"
+  },
+  {
+   "week": "2026-10-11",
+   "wins": 195,
+   "losses": 149,
+   "total": 344,
+   "winRate": "56.69"
+  },
+  {
+   "week": "2026-10-18",
+   "wins": 315,
+   "losses": 274,
+   "total": 589,
+   "winRate": "53.48"
+  },
+  {
+   "week": "2026-10-25",
+   "wins": 207,
+   "losses": 190,
+   "total": 397,
+   "winRate": "52.14"
+  },
+  {
+   "week": "2026-11-01",
+   "wins": 15,
+   "losses": 14,
+   "total": 29,
+   "winRate": "51.72"
+  },
+  {
+   "week": "2026-11-08",
+   "wins": 224,
+   "losses": 230,
+   "total": 454,
+   "winRate": "49.34"
+  },
+  {
+   "week": "2026-11-15",
+   "wins": 123,
+   "losses": 114,
+   "total": 237,
+   "winRate": "51.90"
+  },
+  {
+   "week": "2026-11-22",
+   "wins": 193,
+   "losses": 216,
+   "total": 409,
+   "winRate": "47.19"
+  }
+ ],
+ "listes_recentes": [
+  {
+   "playerName": "Hunter Spakes",
+   "playerUid": "cdbb34f2f17fcf32eb",
+   "eventName": "Warhammer 40,000 Grand Tournament: Warhammer Open Atlanta",
+   "eventUid": "7b378c80d0b5063bb1",
+   "numberOfPlayers": 175,
+   "numberOfRounds": 8,
+   "wins": 7,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "War Horde",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-20"
+  },
+  {
+   "playerName": "Mark Morrow",
+   "playerUid": "ec30e439aa499c125d",
+   "eventName": "Broadsword Wargaming 40K Seasonal Major X",
+   "eventUid": "b233c417a6384628fe",
+   "numberOfPlayers": 99,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Blitz Brigade | Bully Boyz | Wreckas",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Lewis Archer",
+   "playerUid": "1c1ea40846536f992a",
+   "eventName": "West Allotment at War 5 RTT ITC",
+   "eventUid": "967d62d234ad34e1a4",
+   "numberOfPlayers": 28,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Blitz Brigade | Wreckas | Da Big Hunt",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Ryan Brown",
+   "playerUid": "c1e915fc8a3e24e3b3",
+   "eventName": "Warhammer 40,000 Grand Tournament: Warhammer Open Atlanta",
+   "eventUid": "7b378c80d0b5063bb1",
+   "numberOfPlayers": 175,
+   "numberOfRounds": 8,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Blitz Brigade | Wreckas | Da Big Hunt",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-20"
+  },
+  {
+   "playerName": "Graham Ives",
+   "playerUid": "e6afa427218e8257a5",
+   "eventName": "The Standoff 2026",
+   "eventUid": "1415d92f1e5857f7ac",
+   "numberOfPlayers": 87,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Bully Boyz | Wreckas | Dread Mob",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Rudy Friesen",
+   "playerUid": "92624b8312d8bb3101",
+   "eventName": "GUTI Majestic Beasties VI (2026)",
+   "eventUid": "72d20cc22c78a5fb28",
+   "numberOfPlayers": 54,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Brute Bosses | Kult of Speed | Bully Boyz",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Joe Gazzard",
+   "playerUid": "5e6c80ee8eda62122c",
+   "eventName": "Phoenix 40K Autumn GT 2026",
+   "eventUid": "1bd603840394677503",
+   "numberOfPlayers": 53,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Wreckas | Runt Swarm | Green Tide",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Dale Campbell",
+   "playerUid": "649affbceafd8a5f3a",
+   "eventName": "Phoenix 40K Autumn GT 2026",
+   "eventUid": "1bd603840394677503",
+   "numberOfPlayers": 53,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "War Horde",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Sean Pearson",
+   "playerUid": "cbb622e5463d1fedc0",
+   "eventName": "Hero’s of the Mid Table Fall GT",
+   "eventUid": "e05616c5bbf691496f",
+   "numberOfPlayers": 39,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Blitz Brigade | Brute Bosses | Bully Boyz",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Stephen Henry",
+   "playerUid": "a637324676d2d6e087",
+   "eventName": "Battle Brothers GT Hosted by Away Games",
+   "eventUid": "4cb22aea69ed493d05",
+   "numberOfPlayers": 33,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Flyboyz | Wreckas | Dread Mob",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Antti \"Tate\" Kyllonen",
+   "playerUid": "34df8fffd5d9e263d0",
+   "eventName": "40k Iron Man",
+   "eventUid": "b8c850e0deb9d6df02",
+   "numberOfPlayers": 32,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Blitz Brigade | Bully Boyz | Wreckas",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Christian Place",
+   "playerUid": "ca8023dea468bc2bd6",
+   "eventName": "40k Iron Man",
+   "eventUid": "b8c850e0deb9d6df02",
+   "numberOfPlayers": 32,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Bully Boyz | Runt Swarm | Dread Mob",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Kobe Walters",
+   "playerUid": "ff61a94da7334429d8",
+   "eventName": "VT November GT (SAT & SUN)",
+   "eventUid": "41f2ab0c056daaf77c",
+   "numberOfPlayers": 24,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Brute Bosses | Bully Boyz | Green Tide",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Tom Godfrey",
+   "playerUid": "0cf1d47932e58157bb",
+   "eventName": "Warhammer 40,000 Grand Tournament - Kempton Park",
+   "eventUid": "25351ae31762d64bde",
+   "numberOfPlayers": 121,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Brute Bosses | Bully Boyz | Green Tide",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Jonathan Arkin",
+   "playerUid": "8c05f13593bf9d1ff3",
+   "eventName": "Exterminatus 2k26",
+   "eventUid": "d88f56a9e6f9061a00",
+   "numberOfPlayers": 48,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Blitz Brigade | Flyboyz | Da Big Hunt",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Harout Baltayan",
+   "playerUid": "f5748e0c97e5335726",
+   "eventName": "Bam's Birthday Bash GT",
+   "eventUid": "fe4b6abd0f5f7d6563",
+   "numberOfPlayers": 40,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Blitz Brigade | Wreckas | Runt Swarm",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Grimmjollow",
+   "playerUid": "2016681d59fe91d709",
+   "eventName": "Evry Figz 2026",
+   "eventUid": "57bc5d97519ad9fbce",
+   "numberOfPlayers": 17,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Blitz Brigade | Wreckas | Shoota Boyz",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Jon Scrivens",
+   "playerUid": "9a73ca8507b3f191c4",
+   "eventName": "Warhammer 40,000 Grand Tournament - Kempton Park",
+   "eventUid": "25351ae31762d64bde",
+   "numberOfPlayers": 121,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Blitz Brigade | Bully Boyz | Wreckas",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Steven Pampreen",
+   "playerUid": "027f8ed7f1f7c776e6",
+   "eventName": "Springs Thundercluckers November 2026 GT WCW Qualifier",
+   "eventUid": "736d74dbb81270e43b",
+   "numberOfPlayers": 62,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Runt Swarm | Green Tide",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Kit Latimer",
+   "playerUid": "61aea1f610bfc11076",
+   "eventName": "Manawatu Maelstrom 2026",
+   "eventUid": "0e638aa73b811031b1",
+   "numberOfPlayers": 47,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Brute Bosses | Taktikal Brigade | Green Tide",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-13"
+  },
+  {
+   "playerName": "Lluis ThYr0N",
+   "playerUid": "4c1dfcbfe91cd032da",
+   "eventName": "GT Terra'n'dins 2026",
+   "eventUid": "c4ff9c62d4e668d33a",
+   "numberOfPlayers": 41,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Blitz Brigade | Bully Boyz | Runt Swarm",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Grant Eastman",
+   "playerUid": "a063585070dead4d1c",
+   "eventName": "Bam's Birthday Bash GT",
+   "eventUid": "fe4b6abd0f5f7d6563",
+   "numberOfPlayers": 40,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Blitz Brigade | Brute Bosses | Bully Boyz",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Simon MacRae",
+   "playerUid": "e5717660eec52741b4",
+   "eventName": "Trinity Hobby - GT 11th 2000pts 40k Tournament - Nov 14th",
+   "eventUid": "592eaf24b9b50c9e4d",
+   "numberOfPlayers": 35,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Bully Boyz | Flyboyz | Dread Mob",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Yun SHEN",
+   "playerUid": "0fbab83272809f0743",
+   "eventName": "STC 40K GT - November 2026",
+   "eventUid": "0a64f8b136dcdc4a40",
+   "numberOfPlayers": 32,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Kult of Speed | Bully Boyz | Da Big Hunt",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Peter W. Szabo",
+   "playerUid": "b7c99e1417be08a4ed",
+   "eventName": "Marcus Miniatures 40K Golden Rumble (Event 4)",
+   "eventUid": "d30934874cd8df326f",
+   "numberOfPlayers": 30,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Brute Bosses | Bully Boyz | Da Big Hunt",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-14"
+  }
+ ],
+ "listes_total_site": 346
+}

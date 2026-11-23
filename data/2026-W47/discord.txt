@@ -1,0 +1,18 @@
+/// Message auto analyse méta ///
+Semaine 47 (25 tournois, 1 418 joueurs)
+
+Évolution du WR de nos armées (vs semaine 46) :
+▲ Emperor's Children 42,9 % (+5,4)
+▲ Necrons 46,9 % (+4,5)
+▲ Space Marines 54,3 % (+1,6)
+▼ AdMech 53,6 % (−1,7)
+▼ T'au 50,6 % (−1,8)
+▼ Orks 47,2 % (−4,7)
+▼ Imperial Knights 43,8 % (−8,8)
+
+Les armées qui progressent le plus :
+1. Leagues of Votann 52,0 % (+9,4)
+2. Emperor's Children 42,9 % (+5,4)
+3. Necrons 46,9 % (+4,5)
+
+Le détail : https://florianmartinezlopez.github.io/meta-hebdo-aja/
