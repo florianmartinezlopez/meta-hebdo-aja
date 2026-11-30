@@ -1,0 +1,99 @@
+faction,playerName,playerUid,eventName,eventUid,numberOfPlayers,numberOfRounds,wins,draws,losses,detachment,disposition,startDate
+Adepta Sororitas,Thomas 🔥🎲⚜️ Douch,2cb4f5d20f4f9c8ef5,RAF 40k Event 2026,06f14179c2fdbecf88,20,5,5,0,0,Chorus of Condemnation | Bringers of Flame,Priority Assets,2026-11-27
+Adeptus Custodes,Tim Neal,16ee02ec1ecbe4de65,HEROCON 2026,8bda5d2ad32fe8885c,59,5,5,0,0,Guardians of the Throne,Priority Assets,2026-11-27
+Adeptus Custodes,Michael Hamilton,f0a642f83d1a2baa73,HEROCON 2026,8bda5d2ad32fe8885c,59,5,4,0,1,Emperor's Chosen | Might of the Moritoi | Lions of the Emperor,Take and Hold,2026-11-27
+Adeptus Custodes,Gordon Sundin,975a97600c9015cf2f,The YYC Friendship 40K GT,18ea0497e009957380,55,5,4,0,1,Might of the Moritoi | Lions of the Emperor | Dread Host,Take and Hold,2026-11-28
+Adeptus Custodes,Nigel Halloran,8e2a3c6a780075f3c9,The YYC Friendship 40K GT,18ea0497e009957380,55,5,4,0,1,Might of the Moritoi | Lions of the Emperor | Dread Host,Purge the Foe,2026-11-28
+Adeptus Custodes,Alexander Eichinger,3e05a09b301edcee92,Leoben Kev's Birthday Special 40K Singles 2026 - Alpine Cup,998923b49b562bf7b5,38,5,4,0,1,Emperor's Chosen | Might of the Moritoi | Lions of the Emperor,Take and Hold,2026-11-28
+Adeptus Custodes,Jake Dinner,84b6b37dd35ea08c5e,Cross-Swords War At The Westward XII,709e46ce259e017197,36,5,4,0,1,Lions of the Emperor | Dread Host | Auric Champions,Purge the Foe,2026-11-28
+Adeptus Custodes,Cameron Giles,e47839d9ecad3df54d,Cross-Swords War At The Westward XII,709e46ce259e017197,36,5,4,0,1,Might of the Moritoi | Lions of the Emperor | Solar Watch,Take and Hold,2026-11-28
+Adeptus Custodes,Ethan Novak,949ccb1789354a0fb7,Commader Farsight's Christmas 2026,e01e1963f505c5bc1e,29,5,4,0,1,Honoured Companions | Might of the Moritoi | Emissaries Imperatus,Take and Hold,2026-11-28
+Adeptus Custodes,Stephen MacGregor,8e59169ea93c9becf0,SA40k Circuit Dragons Lair GT - Commissar Cup 2026,9e865654e426ec9bbb,28,5,4,0,1,Emperor's Chosen | Might of the Moritoi | Lions of the Emperor,Priority Assets,2026-11-27
+Adeptus Custodes,Lochlan Bonney,9042cfdddc3915b1d2,Bundy GT - The Great Bash!,4ee3c1cb30ffc98f45,25,5,4,0,1,Emperor's Chosen | Might of the Moritoi | Auric Champions,Take and Hold,2026-11-27
+Adeptus Custodes,Javier Benegas,35b918dd7a6791952c,Finales circuito TableTop ,7608079cf32e4e2d65,22,6,4,0,1,Emperor's Chosen | Might of the Moritoi | Lions of the Emperor,Priority Assets,2026-11-27
+Adeptus Custodes,Vagasi Zsombor,deee0775bd2c5594b3,Flamey's Overwhelming Force,ed572abb99a4aa4429,16,5,4,0,1,Grav‑Assault Force | Emperor's Chosen | Lions of the Emperor,Priority Assets,2026-11-28
+Adeptus Mechanicus,Brett Keable,9717d3dcacd60e0978,Hobby Henchmen Nov GT,d6f0bc0f0c4e9f1d15,22,5,5,0,0,Cohort Cybernetica | Eradication Cohort,Take and Hold,2026-11-28
+Adeptus Mechanicus,Tobias Osterhaug,5334540da143552261,Commader Farsight's Christmas 2026,e01e1963f505c5bc1e,29,5,4,0,1,Cohort Cybernetica | Eradication Cohort,Take and Hold,2026-11-28
+Aeldari,Michael Hwang,c26d52053b259b509c,Bundy GT - The Great Bash!,4ee3c1cb30ffc98f45,25,5,4,0,1,Armoured Warhost | Seer Council,Priority Assets,2026-11-27
+Aeldari,Clement Tournade,14c8f7a0dd1128aafd,Surrey Primarchs 2 Day 2000 points GT,7bc412d5dbea0fa20a,16,5,4,0,1,Armoured Warhost | Seer Council,Priority Assets,2026-11-28
+Astra Militarum,Jawad Salah,631a2817cffee1a0f6,HEROCON 2026,8bda5d2ad32fe8885c,59,5,5,0,0,Unknown,Take and Hold,2026-11-27
+Astra Militarum,Chalan Kelly-Irvin,a2a91af90a35ebb35f,HEROCON 2026,8bda5d2ad32fe8885c,59,5,4,0,1,Bridgehead Strike | Mechanised Assault,Priority Assets,2026-11-27
+Astra Militarum,Farscape27,d2ba633a0d91388c15,Ultimate Bolteure Confrontation UBC,0749027f8e1b66f91b,28,5,4,0,1,Mechanised Assault | Designation Force,Reconnaissance,2026-11-28
+Black Templars,Chance Crawford,5a26b79eb0d5729b84,Khornucopia GT presented by Alternate Universes,e901e44b5156b848c2,31,5,4,0,1,Deathwatch Support | Assault Brethren | Marshal's Household,Priority Assets,2026-11-28
+Black Templars,Alexander Buchan,0ba993e3fb32f414f2,Commader Farsight's Christmas 2026,e01e1963f505c5bc1e,29,5,4,0,1,Fist of the God-Emperor | Vow-sworn Crusaders,Take and Hold,2026-11-28
+Blood Angels,Carpi La_Orden,a315755bf81d87f35e,Finales circuito TableTop ,7608079cf32e4e2d65,22,6,6,0,0,Ironclad Champions | Assault Brethren | Tacticus Attack Force,Priority Assets,2026-11-27
+Blood Angels,Joe Loke,0f2ddf25b6fe3dbb03,HEROCON 2026,8bda5d2ad32fe8885c,59,5,5,0,0,Ironclad Champions | Assault Brethren | Tacticus Attack Force,Take and Hold,2026-11-27
+Blood Angels,DrOsai,9c9b8566fe17e727bd,Ultimate Bolteure Confrontation UBC,0749027f8e1b66f91b,28,5,5,0,0,Assault Brethren | Ironstorm Spearhead | Encarmine Speartip,Purge the Foe,2026-11-28
+Chaos Daemons,Stephen Olszewski,0d733b32424df6c73b,One Thicc Grand Tournament at The Fraser Lions Club November ,f20b401f1da8e56e13,36,5,4,0,1,Blood Legion | Warptide,Purge the Foe,2026-11-28
+Chaos Daemons,Jamil Seif,400b4a78f9f9659730,Imperium Talis XV 40K (Ironman) ,3bb93907f109a2070c,26,5,4,0,1,Blood Legion | Warptide,Purge the Foe,2026-11-28
+Chaos Knights,Jarred Lohse,4fd51f33e2acf29b94,12th annual Perth GT - Obsec,abefcdae2beed99f1d,62,6,5,0,1,Helhunt Lance | Hunting Warpack,Reconnaissance,2026-11-28
+Chaos Knights,Morgan Smerek,e65c26b8e7f93acbe3,Commader Farsight's Christmas 2026,e01e1963f505c5bc1e,29,5,4,0,1,Houndpack Lance | Hunting Warpack,Reconnaissance,2026-11-28
+Chaos Knights,simon clayton,fed1465ea807bed55f,Hobby Henchmen Nov GT,d6f0bc0f0c4e9f1d15,22,5,4,0,1,Houndpack Lance | Hunting Warpack,Reconnaissance,2026-11-28
+Chaos Space Marines,Matěj Ludvík,63c86838ec5c0cca54,Legion GT,ddaf18b476ad43ae75,28,5,4,0,1,Veterans of the Long War | Cabal of Chaos,Take and Hold,2026-11-28
+Dark Angels,Jerry Reynolds,1d9b36b5782028fe99,One Thicc Grand Tournament at The Fraser Lions Club November ,f20b401f1da8e56e13,36,5,5,0,0,Deathwatch Support | Wrath of the Rock,Take and Hold,2026-11-28
+Dark Angels,Scott Heilbrunn,4c50e669677e28702a,Cross-Swords War At The Westward XII,709e46ce259e017197,36,5,4,0,1,Assault Brethren | Wrath of the Rock,Take and Hold,2026-11-28
+Dark Angels,Josh Swank,0f1143017717ed886d,One Thicc Grand Tournament at The Fraser Lions Club November ,f20b401f1da8e56e13,36,5,4,0,1,Assault Brethren | Ironstorm Spearhead | Darkflight Pursuit,Purge the Foe,2026-11-28
+Dark Angels,Aidan McCune,8ca2938b194f893d15,SA40k Circuit Dragons Lair GT - Commissar Cup 2026,9e865654e426ec9bbb,28,5,4,0,1,Stormlance Task Force | Assault Brethren | Darkflight Pursuit,Reconnaissance,2026-11-27
+Dark Angels,detrakor,066e4c148c78537ebe,Ultimate Bolteure Confrontation UBC,0749027f8e1b66f91b,28,5,4,0,1,Stormlance Task Force | Ironstorm Spearhead | Darkflight Pursuit,Reconnaissance,2026-11-28
+Dark Angels,Sam Young,c86684f170878a08c9,SA40k Circuit Dragons Lair GT - Commissar Cup 2026,9e865654e426ec9bbb,28,5,4,0,1,Stormlance Task Force | Assault Brethren | Darkflight Pursuit,Reconnaissance,2026-11-27
+Death Guard,Peter Steiner,8e1145249236b0ab03,Leoben Kev's Birthday Special 40K Singles 2026 - Alpine Cup,998923b49b562bf7b5,38,5,5,0,0,Paragons of Putrescence | Shamblerot Vectorium,Priority Assets,2026-11-28
+Death Guard,Dimitar Donev,24c4f19edbbc06dbe9,WARPStorm 2026 - 40k GT,c0d41d2667c4cc4c59,28,5,5,0,0,Paragons of Putrescence | Shamblerot Vectorium,Priority Assets,2026-11-28
+Death Guard,James Baker,7de757d9ae96877867,The YYC Friendship 40K GT,18ea0497e009957380,55,5,4,0,1,Paragons of Putrescence | Shamblerot Vectorium,Disruption,2026-11-28
+Death Guard,Kelson Broatch,c823a6de29b94b793d,The YYC Friendship 40K GT,18ea0497e009957380,55,5,4,0,1,Contagion Engines | Champions of Contagion,Take and Hold,2026-11-28
+Death Guard,Jan Tlustý,edd3226893c5a69c72,Legion GT,ddaf18b476ad43ae75,28,5,4,0,1,Paragons of Putrescence | Shamblerot Vectorium,Priority Assets,2026-11-28
+Death Guard,Cthulhulhu,7fb700c509d1ab6b48,Ultimate Bolteure Confrontation UBC,0749027f8e1b66f91b,28,5,4,0,1,Paragons of Putrescence | Shamblerot Vectorium,Disruption,2026-11-28
+Emperor's Children,Todd Pieters,4c3c8765ab02b1c9ec,HEROCON 2026,8bda5d2ad32fe8885c,59,5,4,0,1,Frenzied Host | Court of the Phoenician,Purge the Foe,2026-11-27
+Emperor's Children,Garrett Davies,84af503205fddddc9e,Khornucopia GT presented by Alternate Universes,e901e44b5156b848c2,31,5,4,0,1,Slaanesh's Chosen | Rapid Evisceration,Purge the Foe,2026-11-28
+Emperor's Children,Dominic Watts,76abbc826dc6a4782e,RAF 40k Event 2026,06f14179c2fdbecf88,20,5,4,0,1,Spectacle of Slaughter | Peerless Bladesmen,Priority Assets,2026-11-27
+Grey Knights,Michael Giacoumopoulos,0a6e9aaa2835992974,Khornucopia GT presented by Alternate Universes,e901e44b5156b848c2,31,5,4,0,1,Warpbane Task Force,Purge the Foe,2026-11-28
+Grey Knights,Leonid Popov,c0755149c1e8c6c44d,WARPStorm 2026 - 40k GT,c0d41d2667c4cc4c59,28,5,4,0,1,Warpbane Task Force,Purge the Foe,2026-11-28
+Grey Knights,Hayden Kadel,4eca910e6ebce64b74,Bundy GT - The Great Bash!,4ee3c1cb30ffc98f45,25,5,4,0,1,Immaterial Interdiction | Hallowed Conclave,Take and Hold,2026-11-27
+Necrons,Callum German,ec8e1297362b6fd86f,12th annual Perth GT - Obsec,abefcdae2beed99f1d,62,6,5,0,1,Cursed Legion,Purge the Foe,2026-11-28
+Necrons,Evan Fleck,108f4b3e41fccd6d47,Commader Farsight's Christmas 2026,e01e1963f505c5bc1e,29,5,4,0,1,Cursed Legion | Skyshroud Spearhead,Purge the Foe,2026-11-28
+Necrons,Sneackeat,0163a96395264c9281,Ultimate Bolteure Confrontation UBC,0749027f8e1b66f91b,28,5,4,0,1,Cryptek Conclave | Skyshroud Spearhead,Priority Assets,2026-11-28
+Necrons,Julie “Kamatari” Koroleva,d16f280b76995c1a5c,Legion GT,ddaf18b476ad43ae75,28,5,4,0,1,Awakened Dynasty,Take and Hold,2026-11-28
+Necrons,Chris Lambert,05562ef49265391793,Hobby Henchmen Nov GT,d6f0bc0f0c4e9f1d15,22,5,4,0,1,Cursed Legion | Skyshroud Spearhead,Reconnaissance,2026-11-28
+Orks,Matt Kruppa,3e0544198cfc4648e8,One Thicc Grand Tournament at The Fraser Lions Club November ,f20b401f1da8e56e13,36,5,5,0,0,Wreckas | Runt Swarm | Dread Mob,Purge the Foe,2026-11-28
+Orks,Derek Apsche,791f0f94a530d41cef,Khornucopia GT presented by Alternate Universes,e901e44b5156b848c2,31,5,5,0,0,Wreckas | Runt Swarm | Green Tide,Take and Hold,2026-11-28
+Orks,Harman Phillips,b33be1ba50c6d62c20,12th annual Perth GT - Obsec,abefcdae2beed99f1d,62,6,5,0,1,Brute Bosses | Bully Boyz | Green Tide,Take and Hold,2026-11-28
+Orks,Damien Cooper,b0795e5f4234616eb3,Leoben Kev's Birthday Special 40K Singles 2026 - Alpine Cup,998923b49b562bf7b5,38,5,4,0,1,Blitz Brigade | Bully Boyz | Runt Swarm,Take and Hold,2026-11-28
+Orks,Tom Godfrey,0cf1d47932e58157bb,Cross-Swords War At The Westward XII,709e46ce259e017197,36,5,4,0,1,Brute Bosses | Bully Boyz | Green Tide,Take and Hold,2026-11-28
+Orks,Andrew Dickinger,42a12e4682bdbc6b81,Khornucopia GT presented by Alternate Universes,e901e44b5156b848c2,31,5,4,0,1,Bully Boyz | Runt Swarm | Madcap Meks,Priority Assets,2026-11-28
+Orks,Anthony Richardson,e16de6451be270dd0a,Commader Farsight's Christmas 2026,e01e1963f505c5bc1e,29,5,4,0,1,Runt Swarm | Shoota Boyz | Dread Mob,Purge the Foe,2026-11-28
+Orks,"Ondřej ""Vrinkl"" Mýtina",60da67c3fbf50935b3,Legion GT,ddaf18b476ad43ae75,28,5,4,0,1,Blitz Brigade | Wreckas | Runt Swarm,Take and Hold,2026-11-28
+Orks,Radek Kratochvil,5ba3320e077ba9fc92,Legion GT,ddaf18b476ad43ae75,28,5,4,0,1,Brute Bosses | Bully Boyz | Da Big Hunt,Purge the Foe,2026-11-28
+Space Marines,Lachlan Rigg,ba78f89c23486df26d,12th annual Perth GT - Obsec,abefcdae2beed99f1d,62,6,6,0,0,Medusa's Wrath | Phobos Shadow Force,Purge the Foe,2026-11-28
+Space Marines,Mark van Berkel,35b43a79d1c63925b1,The YYC Friendship 40K GT,18ea0497e009957380,55,5,5,0,0,Ironclad Champions | Medusa's Wrath,Purge the Foe,2026-11-28
+Space Marines,Matthew Lyndon,40250fe332d83ade91,SA40k Circuit Dragons Lair GT - Commissar Cup 2026,9e865654e426ec9bbb,28,5,5,0,0,Stormlance Task Force | Assault Brethren | Ironstorm Spearhead,Reconnaissance,2026-11-27
+Space Marines,Thomas  Büttelmann,a761fda167d2535499,Imperium Talis XV 40K (Ironman) ,3bb93907f109a2070c,26,5,5,0,0,Devastator Brethren | Medusa's Wrath,Purge the Foe,2026-11-28
+Space Marines,Jordan Berresford,8348772f4cf5d8877d,12th annual Perth GT - Obsec,abefcdae2beed99f1d,62,6,5,0,1,Medusa's Wrath | Phobos Shadow Force,Purge the Foe,2026-11-28
+Space Marines,Simon Ward,8ff8d137fe1616023c,12th annual Perth GT - Obsec,abefcdae2beed99f1d,62,6,5,0,1,Medusa's Wrath | Phobos Shadow Force,Purge the Foe,2026-11-28
+Space Marines,Lachlan Morrison,f313d896d80b34f071,HEROCON 2026,8bda5d2ad32fe8885c,59,5,4,0,1,Devastator Brethren | Medusa's Wrath,Purge the Foe,2026-11-27
+Space Marines,Daniel Jessiman-Perreault,3463ed1569b2bcd7cb,The YYC Friendship 40K GT,18ea0497e009957380,55,5,4,0,1,Medusa's Wrath | Phobos Shadow Force,Purge the Foe,2026-11-28
+Space Marines,Anthony Dalla Lana,b51c2a46c1d96767eb,The YYC Friendship 40K GT,18ea0497e009957380,55,5,4,0,1,Terminator Storm Force | Deathwatch Support | Assault Brethren,Take and Hold,2026-11-28
+Space Marines,Jakub Jansa,abfe2315b635347160,Leoben Kev's Birthday Special 40K Singles 2026 - Alpine Cup,998923b49b562bf7b5,38,5,4,0,1,Terminator Storm Force | Deathwatch Support | Assault Brethren,Take and Hold,2026-11-28
+Space Marines,Lukáš Tölg,3a5ef306cc2467c40c,Leoben Kev's Birthday Special 40K Singles 2026 - Alpine Cup,998923b49b562bf7b5,38,5,4,0,1,Devastator Brethren | Medusa's Wrath,Purge the Foe,2026-11-28
+Space Marines,Konrad Schmuck,b399d52429838e21cd,Leoben Kev's Birthday Special 40K Singles 2026 - Alpine Cup,998923b49b562bf7b5,38,5,4,0,1,Tactical Brethren | Medusa's Wrath,Purge the Foe,2026-11-28
+Space Marines,Matt Humphreys,9f40f038855b2ae206,Cross-Swords War At The Westward XII,709e46ce259e017197,36,5,4,0,1,Devastator Brethren | Shadowmark Talon,Disruption,2026-11-28
+Space Marines,Jai Hill,97979f2d3c1256ae8d,WARPStorm 2026 - 40k GT,c0d41d2667c4cc4c59,28,5,4,0,1,Stormlance Task Force | Deathwatch Support | Assault Brethren,Take and Hold,2026-11-28
+Space Marines,Niels Scheer,5873c5e2f45ce3eb48,Legion GT,ddaf18b476ad43ae75,28,5,4,0,1,Devastator Brethren | Medusa's Wrath,Purge the Foe,2026-11-28
+Space Marines,Kat Trakas,545e88ef026de36dcb,SA40k Circuit Dragons Lair GT - Commissar Cup 2026,9e865654e426ec9bbb,28,5,4,0,1,Devastator Brethren | Medusa's Wrath,Purge the Foe,2026-11-27
+Space Marines,Kikizzz,08558a18965b6aa0d3,Ultimate Bolteure Confrontation UBC,0749027f8e1b66f91b,28,5,4,0,1,Terminator Storm Force | Deathwatch Support | Assault Brethren,Take and Hold,2026-11-28
+Space Marines,Konstantin Labin,6269fdfd7c590b0be0,WARPStorm 2026 - 40k GT,c0d41d2667c4cc4c59,28,5,4,0,1,Devastator Brethren | Medusa's Wrath,Purge the Foe,2026-11-28
+Space Marines,Alexandru Fuia,645e2e420df9892ff2,Flamey's Overwhelming Force,ed572abb99a4aa4429,16,5,4,0,1,Devastator Brethren | Medusa's Wrath,Purge the Foe,2026-11-28
+Space Wolves,Chris Irvine,814a8722a07b508313,Cross-Swords War At The Westward XII,709e46ce259e017197,36,5,5,0,0,Stormlance Task Force | Assault Brethren | Saga of the Beastslayer,Take and Hold,2026-11-28
+Space Wolves,Andy Moore,766adc0275670d7908,Surrey Primarchs 2 Day 2000 points GT,7bc412d5dbea0fa20a,16,5,5,0,0,Stormlance Task Force | Assault Brethren | Saga of the Beastslayer,Take and Hold,2026-11-28
+Space Wolves,Kass Kielly-Burke,63e445e72301f301c4,The YYC Friendship 40K GT,18ea0497e009957380,55,5,4,0,1,Terminator Storm Force | Assault Brethren | Saga of the Beastslayer,Purge the Foe,2026-11-28
+Space Wolves,Brian Lane,998c570d332fd53e0f,Khornucopia GT presented by Alternate Universes,e901e44b5156b848c2,31,5,4,0,1,Assault Brethren | Saga of the Great Wolf,Take and Hold,2026-11-28
+T'au Empire,Lyle Dixon,a6c9b14a9172e903cc,One Thicc Grand Tournament at The Fraser Lions Club November ,f20b401f1da8e56e13,36,5,4,0,1,Experimental Prototype Cadre | Kauyon,Reconnaissance,2026-11-28
+T'au Empire,Levente Bara,e4a13bdaa61cc81983,Flamey's Overwhelming Force,ed572abb99a4aa4429,16,5,4,0,1,Mont'ka,Take and Hold,2026-11-28
+Thousand Sons,Ciaran Bullen,7d419b1a3362144618,Bundy GT - The Great Bash!,4ee3c1cb30ffc98f45,25,5,4,0,1,Changehost of Deceit | Sekhetar Cohort,Disruption,2026-11-27
+Tyranids,Rowan Kennett,c58d0df009871515d1,HEROCON 2026,8bda5d2ad32fe8885c,59,5,4,0,1,Synaptic Nexus | Ambush Predators,Disruption,2026-11-27
+Tyranids,Cory Burns,3ef3c0249c7253fa83,The YYC Friendship 40K GT,18ea0497e009957380,55,5,4,0,1,Subterranean Assault,Reconnaissance,2026-11-28
+Tyranids,Stephen Less,40b52246309289b26e,One Thicc Grand Tournament at The Fraser Lions Club November ,f20b401f1da8e56e13,36,5,4,0,1,Crusher Stampede | Talons of the Norn Queen,Take and Hold,2026-11-28
+World Eaters,Lyndon McIvor,8daf598f8cdac0bd22,The YYC Friendship 40K GT,18ea0497e009957380,55,5,5,0,0,Berzerker Warband | Vessels of Wrath,Purge the Foe,2026-11-28
+World Eaters,Josh Kidd,c5ba45bc7668851a7d,Commader Farsight's Christmas 2026,e01e1963f505c5bc1e,29,5,5,0,0,Berzerker Warband | Brazen Engines,Purge the Foe,2026-11-28
+World Eaters,Dael Loeskow,1c5abfc848decc6162,Bundy GT - The Great Bash!,4ee3c1cb30ffc98f45,25,5,5,0,0,Butchers of Khorne | Khorne Daemonkin,Take and Hold,2026-11-27
+World Eaters,Andrew Martin,ed49e0ef60962c38ff,HEROCON 2026,8bda5d2ad32fe8885c,59,5,4,0,1,Goretrack Onslaught | Vessels of Wrath,Take and Hold,2026-11-27
+World Eaters,Taylor Troxell,7c248080f51827e919,Khornucopia GT presented by Alternate Universes,e901e44b5156b848c2,31,5,4,0,1,Berzerker Warband | Vessels of Wrath,Purge the Foe,2026-11-28
+World Eaters,Sebastian Pottel,ba14125e2134606a70,Imperium Talis XV 40K (Ironman) ,3bb93907f109a2070c,26,5,4,0,1,Goretrack Onslaught | Brazen Engines,Disruption,2026-11-28

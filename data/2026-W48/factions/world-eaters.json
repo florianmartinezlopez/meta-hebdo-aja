@@ -1,0 +1,1028 @@
+{
+ "nom": "World Eaters",
+ "slug": "world-eaters",
+ "periode": {
+  "wins": 89,
+  "losses": 70,
+  "total": 159,
+  "winRate": "55.97"
+ },
+ "joueurs": 36,
+ "invaincus": 3,
+ "x1": 3,
+ "victoires_tournoi": 2,
+ "sur_representation": "1.31",
+ "dispositions": {
+  "Disruption": 1,
+  "Priority Assets": 8,
+  "Purge the Foe": 25,
+  "Take and Hold": 3
+ },
+ "combinaisons": [
+  {
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "players": 27,
+   "fieldPercent": 75,
+   "wins": 65,
+   "losses": 52,
+   "total": 117,
+   "winRate": "55.56"
+  },
+  {
+   "detachment": "Berzerker Warband | Brazen Engines",
+   "players": 2,
+   "fieldPercent": 5.555555555555555,
+   "wins": 6,
+   "losses": 4,
+   "total": 10,
+   "winRate": "60.00"
+  },
+  {
+   "detachment": "Brazen Engines | Possessed Slaughterband",
+   "players": 2,
+   "fieldPercent": 5.555555555555555,
+   "wins": 1,
+   "losses": 7,
+   "total": 8,
+   "winRate": "12.50"
+  },
+  {
+   "detachment": "Berzerker Warband | Butchers of Khorne",
+   "players": 1,
+   "fieldPercent": 2.7777777777777777,
+   "wins": 3,
+   "losses": 2,
+   "total": 5,
+   "winRate": "60.00"
+  },
+  {
+   "detachment": "Brazen Engines | Goretrack Onslaught",
+   "players": 1,
+   "fieldPercent": 2.7777777777777777,
+   "wins": 3,
+   "losses": 1,
+   "total": 4,
+   "winRate": "75.00"
+  },
+  {
+   "detachment": "Butchers of Khorne | Khorne Daemonkin",
+   "players": 1,
+   "fieldPercent": 2.7777777777777777,
+   "wins": 5,
+   "losses": 0,
+   "total": 5,
+   "winRate": "100.00"
+  },
+  {
+   "detachment": "Goretrack Onslaught | Vessels of Wrath",
+   "players": 1,
+   "fieldPercent": 2.7777777777777777,
+   "wins": 4,
+   "losses": 1,
+   "total": 5,
+   "winRate": "80.00"
+  },
+  {
+   "detachment": "Khorne Daemonkin | Vessels of Wrath",
+   "players": 1,
+   "fieldPercent": 2.7777777777777777,
+   "wins": 2,
+   "losses": 3,
+   "total": 5,
+   "winRate": "40.00"
+  }
+ ],
+ "adversaires": [
+  {
+   "opponentFaction": "Adepta Sororitas",
+   "wins": 3,
+   "losses": 1,
+   "total": 4,
+   "winRate": "75.00",
+   "avgDifferential": 15.5,
+   "differentialGames": 4,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 1,
+    "total": 2,
+    "winRate": "50.00",
+    "avgDifferential": -14.5,
+    "differentialGames": 2
+   }
+  },
+  {
+   "opponentFaction": "Adeptus Custodes",
+   "wins": 12,
+   "losses": 11,
+   "total": 23,
+   "winRate": "52.17",
+   "avgDifferential": 4.869565217391305,
+   "differentialGames": 23,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 5,
+    "total": 9,
+    "winRate": "44.44",
+    "avgDifferential": 5.444444444444445,
+    "differentialGames": 9
+   }
+  },
+  {
+   "opponentFaction": "Adeptus Mechanicus",
+   "wins": 3,
+   "losses": 1,
+   "total": 4,
+   "winRate": "75.00",
+   "avgDifferential": 9.25,
+   "differentialGames": 4,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 0,
+    "total": 2,
+    "winRate": "100.00",
+    "avgDifferential": 25,
+    "differentialGames": 2
+   }
+  },
+  {
+   "opponentFaction": "Aeldari",
+   "wins": 1,
+   "losses": 1,
+   "total": 2,
+   "winRate": "50.00",
+   "avgDifferential": -21,
+   "differentialGames": 2,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -45,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Astra Militarum",
+   "wins": 1,
+   "losses": 1,
+   "total": 2,
+   "winRate": "50.00",
+   "avgDifferential": 13,
+   "differentialGames": 2,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -22,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Blood Angels",
+   "wins": 1,
+   "losses": 5,
+   "total": 6,
+   "winRate": "16.67",
+   "avgDifferential": -22.333333333333332,
+   "differentialGames": 6,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 4,
+    "total": 5,
+    "winRate": "20.00",
+    "avgDifferential": -23.6,
+    "differentialGames": 5
+   }
+  },
+  {
+   "opponentFaction": "Chaos Daemons",
+   "wins": 1,
+   "losses": 1,
+   "total": 2,
+   "winRate": "50.00",
+   "avgDifferential": 3.5,
+   "differentialGames": 2,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 0,
+    "total": 1,
+    "winRate": "100.00",
+    "avgDifferential": 8,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Chaos Knights",
+   "wins": 3,
+   "losses": 1,
+   "total": 4,
+   "winRate": "75.00",
+   "avgDifferential": 28,
+   "differentialGames": 4,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -3,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Chaos Space Marines",
+   "wins": 9,
+   "losses": 0,
+   "total": 9,
+   "winRate": "100.00",
+   "avgDifferential": 41.44444444444444,
+   "differentialGames": 9,
+   "goingFirst": {
+    "wins": 3,
+    "losses": 0,
+    "total": 3,
+    "winRate": "100.00",
+    "avgDifferential": 42.666666666666664,
+    "differentialGames": 3
+   }
+  },
+  {
+   "opponentFaction": "Dark Angels",
+   "wins": 3,
+   "losses": 7,
+   "total": 10,
+   "winRate": "30.00",
+   "avgDifferential": -8.7,
+   "differentialGames": 10,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 2,
+    "total": 4,
+    "winRate": "50.00",
+    "avgDifferential": 1,
+    "differentialGames": 4
+   }
+  },
+  {
+   "opponentFaction": "Death Guard",
+   "wins": 8,
+   "losses": 2,
+   "total": 10,
+   "winRate": "80.00",
+   "avgDifferential": 17.4,
+   "differentialGames": 10,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 2,
+    "total": 6,
+    "winRate": "66.67",
+    "avgDifferential": 9.666666666666666,
+    "differentialGames": 6
+   }
+  },
+  {
+   "opponentFaction": "Drukhari",
+   "wins": 4,
+   "losses": 0,
+   "total": 4,
+   "winRate": "100.00",
+   "avgDifferential": 50,
+   "differentialGames": 4,
+   "goingFirst": {
+    "wins": 3,
+    "losses": 0,
+    "total": 3,
+    "winRate": "100.00",
+    "avgDifferential": 43,
+    "differentialGames": 3
+   }
+  },
+  {
+   "opponentFaction": "Genestealer Cult",
+   "wins": 1,
+   "losses": 0,
+   "total": 1,
+   "winRate": "100.00",
+   "avgDifferential": 32,
+   "differentialGames": 1,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 0,
+    "total": 1,
+    "winRate": "100.00",
+    "avgDifferential": 32,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Grey Knights",
+   "wins": 2,
+   "losses": 2,
+   "total": 4,
+   "winRate": "50.00",
+   "avgDifferential": -25,
+   "differentialGames": 4,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 2,
+    "total": 3,
+    "winRate": "33.33",
+    "avgDifferential": -34.333333333333336,
+    "differentialGames": 3
+   }
+  },
+  {
+   "opponentFaction": "Imperial Knights",
+   "wins": 5,
+   "losses": 3,
+   "total": 8,
+   "winRate": "62.50",
+   "avgDifferential": 31.25,
+   "differentialGames": 8,
+   "goingFirst": {
+    "wins": 3,
+    "losses": 1,
+    "total": 4,
+    "winRate": "75.00",
+    "avgDifferential": 46.75,
+    "differentialGames": 4
+   }
+  },
+  {
+   "opponentFaction": "Leagues of Votann",
+   "wins": 3,
+   "losses": 2,
+   "total": 5,
+   "winRate": "60.00",
+   "avgDifferential": 6.2,
+   "differentialGames": 5,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 1,
+    "total": 2,
+    "winRate": "50.00",
+    "avgDifferential": -14.5,
+    "differentialGames": 2
+   }
+  },
+  {
+   "opponentFaction": "Necrons",
+   "wins": 7,
+   "losses": 2,
+   "total": 9,
+   "winRate": "77.78",
+   "avgDifferential": 35.77777777777778,
+   "differentialGames": 9,
+   "goingFirst": {
+    "wins": 3,
+    "losses": 1,
+    "total": 4,
+    "winRate": "75.00",
+    "avgDifferential": 36.25,
+    "differentialGames": 4
+   }
+  },
+  {
+   "opponentFaction": "Orks",
+   "wins": 4,
+   "losses": 12,
+   "total": 16,
+   "winRate": "25.00",
+   "avgDifferential": -24.6875,
+   "differentialGames": 16,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 8,
+    "total": 10,
+    "winRate": "20.00",
+    "avgDifferential": -23,
+    "differentialGames": 10
+   }
+  },
+  {
+   "opponentFaction": "Space Marines (Astartes)",
+   "wins": 7,
+   "losses": 10,
+   "total": 17,
+   "winRate": "41.18",
+   "avgDifferential": -13.235294117647058,
+   "differentialGames": 17,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 2,
+    "total": 4,
+    "winRate": "50.00",
+    "avgDifferential": -5,
+    "differentialGames": 4
+   }
+  },
+  {
+   "opponentFaction": "Space Wolves",
+   "wins": 3,
+   "losses": 0,
+   "total": 3,
+   "winRate": "100.00",
+   "avgDifferential": 28.666666666666668,
+   "differentialGames": 3,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 0,
+    "total": 1,
+    "winRate": "100.00",
+    "avgDifferential": 8,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "T'au Empire",
+   "wins": 4,
+   "losses": 3,
+   "total": 7,
+   "winRate": "57.14",
+   "avgDifferential": 10.428571428571429,
+   "differentialGames": 7,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  },
+  {
+   "opponentFaction": "Thousand Sons",
+   "wins": 2,
+   "losses": 1,
+   "total": 3,
+   "winRate": "66.67",
+   "avgDifferential": -7,
+   "differentialGames": 3,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  },
+  {
+   "opponentFaction": "Tyranids",
+   "wins": 2,
+   "losses": 2,
+   "total": 4,
+   "winRate": "50.00",
+   "avgDifferential": -2.5,
+   "differentialGames": 4,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 0,
+    "total": 1,
+    "winRate": "100.00",
+    "avgDifferential": 31,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Emperor's Children",
+   "wins": 0,
+   "losses": 2,
+   "total": 2,
+   "winRate": "0.00",
+   "avgDifferential": -42.5,
+   "differentialGames": 2,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 2,
+    "total": 2,
+    "winRate": "0.00",
+    "avgDifferential": -42.5,
+    "differentialGames": 2
+   }
+  }
+ ],
+ "tendance": [
+  {
+   "week": "2026-06-21",
+   "wins": 4,
+   "losses": 9,
+   "total": 13,
+   "winRate": "30.77"
+  },
+  {
+   "week": "2026-06-28",
+   "wins": 34,
+   "losses": 50,
+   "total": 84,
+   "winRate": "40.48"
+  },
+  {
+   "week": "2026-07-05",
+   "wins": 52,
+   "losses": 60,
+   "total": 112,
+   "winRate": "46.43"
+  },
+  {
+   "week": "2026-07-12",
+   "wins": 39,
+   "losses": 59,
+   "total": 98,
+   "winRate": "39.80"
+  },
+  {
+   "week": "2026-07-19",
+   "wins": 125,
+   "losses": 168,
+   "total": 293,
+   "winRate": "42.66"
+  },
+  {
+   "week": "2026-07-26",
+   "wins": 69,
+   "losses": 90,
+   "total": 159,
+   "winRate": "43.40"
+  },
+  {
+   "week": "2026-08-02",
+   "wins": 108,
+   "losses": 123,
+   "total": 231,
+   "winRate": "46.75"
+  },
+  {
+   "week": "2026-08-09",
+   "wins": 55,
+   "losses": 51,
+   "total": 106,
+   "winRate": "51.89"
+  },
+  {
+   "week": "2026-08-16",
+   "wins": 101,
+   "losses": 102,
+   "total": 203,
+   "winRate": "49.75"
+  },
+  {
+   "week": "2026-08-23",
+   "wins": 102,
+   "losses": 109,
+   "total": 211,
+   "winRate": "48.34"
+  },
+  {
+   "week": "2026-08-30",
+   "wins": 94,
+   "losses": 95,
+   "total": 189,
+   "winRate": "49.74"
+  },
+  {
+   "week": "2026-09-06",
+   "wins": 112,
+   "losses": 93,
+   "total": 205,
+   "winRate": "54.63"
+  },
+  {
+   "week": "2026-09-13",
+   "wins": 157,
+   "losses": 165,
+   "total": 322,
+   "winRate": "48.76"
+  },
+  {
+   "week": "2026-09-20",
+   "wins": 66,
+   "losses": 78,
+   "total": 144,
+   "winRate": "45.83"
+  },
+  {
+   "week": "2026-09-27",
+   "wins": 125,
+   "losses": 150,
+   "total": 275,
+   "winRate": "45.45"
+  },
+  {
+   "week": "2026-10-04",
+   "wins": 124,
+   "losses": 137,
+   "total": 261,
+   "winRate": "47.51"
+  },
+  {
+   "week": "2026-10-11",
+   "wins": 163,
+   "losses": 139,
+   "total": 302,
+   "winRate": "53.97"
+  },
+  {
+   "week": "2026-10-18",
+   "wins": 309,
+   "losses": 255,
+   "total": 564,
+   "winRate": "54.79"
+  },
+  {
+   "week": "2026-10-25",
+   "wins": 185,
+   "losses": 179,
+   "total": 364,
+   "winRate": "50.82"
+  },
+  {
+   "week": "2026-11-01",
+   "wins": 27,
+   "losses": 18,
+   "total": 45,
+   "winRate": "60.00"
+  },
+  {
+   "week": "2026-11-08",
+   "wins": 189,
+   "losses": 164,
+   "total": 353,
+   "winRate": "53.54"
+  },
+  {
+   "week": "2026-11-15",
+   "wins": 133,
+   "losses": 135,
+   "total": 268,
+   "winRate": "49.63"
+  },
+  {
+   "week": "2026-11-22",
+   "wins": 160,
+   "losses": 159,
+   "total": 319,
+   "winRate": "50.16"
+  },
+  {
+   "week": "2026-11-29",
+   "wins": 89,
+   "losses": 70,
+   "total": 159,
+   "winRate": "55.97"
+  }
+ ],
+ "listes_recentes": [
+  {
+   "playerName": "Lyndon McIvor",
+   "playerUid": "8daf598f8cdac0bd22",
+   "eventName": "The YYC Friendship 40K GT",
+   "eventUid": "18ea0497e009957380",
+   "numberOfPlayers": 55,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-28"
+  },
+  {
+   "playerName": "Josh Kidd",
+   "playerUid": "c5ba45bc7668851a7d",
+   "eventName": "Commader Farsight's Christmas 2026",
+   "eventUid": "e01e1963f505c5bc1e",
+   "numberOfPlayers": 29,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Berzerker Warband | Brazen Engines",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-28"
+  },
+  {
+   "playerName": "Dael Loeskow",
+   "playerUid": "1c5abfc848decc6162",
+   "eventName": "Bundy GT - The Great Bash!",
+   "eventUid": "4ee3c1cb30ffc98f45",
+   "numberOfPlayers": 25,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Butchers of Khorne | Khorne Daemonkin",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-27"
+  },
+  {
+   "playerName": "Andrew Martin",
+   "playerUid": "ed49e0ef60962c38ff",
+   "eventName": "HEROCON 2026",
+   "eventUid": "8bda5d2ad32fe8885c",
+   "numberOfPlayers": 59,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Goretrack Onslaught | Vessels of Wrath",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-27"
+  },
+  {
+   "playerName": "Taylor Troxell",
+   "playerUid": "7c248080f51827e919",
+   "eventName": "Khornucopia GT presented by Alternate Universes",
+   "eventUid": "e901e44b5156b848c2",
+   "numberOfPlayers": 31,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-28"
+  },
+  {
+   "playerName": "Sebastian Pottel",
+   "playerUid": "ba14125e2134606a70",
+   "eventName": "Imperium Talis XV 40K (Ironman) ",
+   "eventUid": "3bb93907f109a2070c",
+   "numberOfPlayers": 26,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Goretrack Onslaught | Brazen Engines",
+   "disposition": "Disruption",
+   "startDate": "2026-11-28"
+  },
+  {
+   "playerName": "Lucia Linke",
+   "playerUid": "6159d8265d39dc9f23",
+   "eventName": "Canes Belli War ",
+   "eventUid": "e94f2c398dd2a93118",
+   "numberOfPlayers": 114,
+   "numberOfRounds": 6,
+   "wins": 5,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-20"
+  },
+  {
+   "playerName": "Lukas Berglin",
+   "playerUid": "ebb65b33f6d7df0dae",
+   "eventName": "Fantasia Fanatic L 40k",
+   "eventUid": "732b373082c4b8d29e",
+   "numberOfPlayers": 160,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Quentin Chapman",
+   "playerUid": "7e85154f0e51d5a9a3",
+   "eventName": "The Standoff 2026",
+   "eventUid": "1415d92f1e5857f7ac",
+   "numberOfPlayers": 87,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Jabbar Haider",
+   "playerUid": "ac0af683320af8b012",
+   "eventName": "RenegadeOpen2026 - 40K GT",
+   "eventUid": "5c3190e4d790e3810a",
+   "numberOfPlayers": 84,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Jimmy Fields",
+   "playerUid": "2725b514ac9991da1d",
+   "eventName": "RenegadeOpen2026 - 40K GT",
+   "eventUid": "5c3190e4d790e3810a",
+   "numberOfPlayers": 84,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Frederick Schellenberg",
+   "playerUid": "74ca90d6c533a83518",
+   "eventName": "GUTI Majestic Beasties VI (2026)",
+   "eventUid": "72d20cc22c78a5fb28",
+   "numberOfPlayers": 54,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Berzerker Warband | Butchers of Khorne",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Jonathan Brandt",
+   "playerUid": "60ec13ff6c926acf0b",
+   "eventName": "Nov 21-22 2026 Gopher GT",
+   "eventUid": "e9bd9ccc5580ca4d18",
+   "numberOfPlayers": 40,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Tom McPherson",
+   "playerUid": "87a3cb5c9d592e3ef0",
+   "eventName": "40k Iron Man",
+   "eventUid": "b8c850e0deb9d6df02",
+   "numberOfPlayers": 32,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Berzerker Warband | Butchers of Khorne",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Neil Pearson",
+   "playerUid": "edaece6144e1135554",
+   "eventName": "Battle for the Flow GT 2026",
+   "eventUid": "6a5df1c1fe4a6d421e",
+   "numberOfPlayers": 20,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Ahsan Ali",
+   "playerUid": "35dba0c2645e8580e8",
+   "eventName": "STC 40K GT - November 2026",
+   "eventUid": "0a64f8b136dcdc4a40",
+   "numberOfPlayers": 32,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Tom Mitchell",
+   "playerUid": "4cda557c31cdb72367",
+   "eventName": "Warhammer 40,000 Grand Tournament - Kempton Park",
+   "eventUid": "25351ae31762d64bde",
+   "numberOfPlayers": 121,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Iestyn Rollings",
+   "playerUid": "33f990bb5977e4c181",
+   "eventName": "Warhammer 40,000 Grand Tournament - Kempton Park",
+   "eventUid": "25351ae31762d64bde",
+   "numberOfPlayers": 121,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Jarred Beukes",
+   "playerUid": "24a4239773d20639a2",
+   "eventName": "Warhammer 40,000 Grand Tournament - Kempton Park",
+   "eventUid": "25351ae31762d64bde",
+   "numberOfPlayers": 121,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Ramzi Be",
+   "playerUid": "97d47d5460f59f8789",
+   "eventName": "Trinity Hobby - GT 11th 2000pts 40k Tournament - Nov 14th",
+   "eventUid": "592eaf24b9b50c9e4d",
+   "numberOfPlayers": 35,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Lukas Mayer",
+   "playerUid": "688e9b74d3a8953a68",
+   "eventName": "40.Grotkicken",
+   "eventUid": "71ab2cf8b86bc5a733",
+   "numberOfPlayers": 30,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Logan Esler",
+   "playerUid": "6ea52c2c90749af5a2",
+   "eventName": "KnightFall: The Tracy Crusade GT",
+   "eventUid": "d68ef12ce9693c270c",
+   "numberOfPlayers": 27,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Stephen Killen",
+   "playerUid": "73553c00d8044e18a8",
+   "eventName": "Forgeyk 2026",
+   "eventUid": "85752f4c146021080e",
+   "numberOfPlayers": 20,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Brian Daugherty",
+   "playerUid": "7376632abff3e246fe",
+   "eventName": "Rose City Ruckus Singles",
+   "eventUid": "9f7bcef430f2416fdc",
+   "numberOfPlayers": 38,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-07"
+  },
+  {
+   "playerName": "Jimmy Fields",
+   "playerUid": "2725b514ac9991da1d",
+   "eventName": "Turbulent Games Warhammer 40K GT @NanoCon",
+   "eventUid": "e3933d660df2a68837",
+   "numberOfPlayers": 24,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Berzerker Warband | Vessels of Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-07"
+  }
+ ],
+ "listes_total_site": 144
+}

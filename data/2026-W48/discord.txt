@@ -1,0 +1,18 @@
+/// Message auto analyse méta ///
+Semaine 48 (19 tournois, 633 joueurs)
+
+Évolution du WR de nos armées (vs semaine 47) :
+▲ AdMech 65,0 % (+11,4)
+▲ Emperor's Children 50,5 % (+7,7)
+▲ Orks 50,9 % (+3,7)
+▲ Space Marines 57,0 % (+2,7)
+▲ Imperial Knights 44,3 % (+0,6)
+▼ T'au 47,9 % (−2,7)
+▼ Necrons 43,7 % (−3,2)
+
+Les armées qui progressent le plus :
+1. Space Wolves 56,6 % (+5,9)
+2. World Eaters 56,0 % (+5,8)
+3. Orks 50,9 % (+3,7)
+
+Le détail : https://florianmartinezlopez.github.io/meta-hebdo-aja/

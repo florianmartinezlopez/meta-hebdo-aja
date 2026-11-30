@@ -1,0 +1,1047 @@
+{
+ "nom": "Death Guard",
+ "slug": "death-guard",
+ "periode": {
+  "wins": 70,
+  "losses": 79,
+  "total": 149,
+  "winRate": "46.98"
+ },
+ "joueurs": 34,
+ "invaincus": 2,
+ "x1": 4,
+ "victoires_tournoi": 3,
+ "sur_representation": "0.93",
+ "dispositions": {
+  "Disruption": 7,
+  "Priority Assets": 17,
+  "Purge the Foe": 2,
+  "Reconnaissance": 1,
+  "Take and Hold": 7
+ },
+ "combinaisons": [
+  {
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "players": 18,
+   "fieldPercent": 52.94117647058824,
+   "wins": 42,
+   "losses": 32,
+   "total": 74,
+   "winRate": "56.76"
+  },
+  {
+   "detachment": "Virulent Vectorium",
+   "players": 5,
+   "fieldPercent": 14.705882352941178,
+   "wins": 6,
+   "losses": 17,
+   "total": 23,
+   "winRate": "26.09"
+  },
+  {
+   "detachment": "Champions of Contagion | Paragons of Putrescence",
+   "players": 3,
+   "fieldPercent": 8.823529411764707,
+   "wins": 5,
+   "losses": 10,
+   "total": 15,
+   "winRate": "33.33"
+  },
+  {
+   "detachment": "Contagion Engines | Mortarion's Hammer",
+   "players": 2,
+   "fieldPercent": 5.88235294117647,
+   "wins": 2,
+   "losses": 7,
+   "total": 9,
+   "winRate": "22.22"
+  },
+  {
+   "detachment": "Champions of Contagion | Contagion Engines",
+   "players": 1,
+   "fieldPercent": 2.941176470588235,
+   "wins": 4,
+   "losses": 1,
+   "total": 5,
+   "winRate": "80.00"
+  },
+  {
+   "detachment": "Contagion Engines | Death Lord's Chosen",
+   "players": 1,
+   "fieldPercent": 2.941176470588235,
+   "wins": 2,
+   "losses": 3,
+   "total": 5,
+   "winRate": "40.00"
+  },
+  {
+   "detachment": "Contagion Engines | Shamblerot Vectorium",
+   "players": 1,
+   "fieldPercent": 2.941176470588235,
+   "wins": 1,
+   "losses": 4,
+   "total": 5,
+   "winRate": "20.00"
+  },
+  {
+   "detachment": "Death Lord's Chosen | Paragons of Putrescence",
+   "players": 1,
+   "fieldPercent": 2.941176470588235,
+   "wins": 3,
+   "losses": 2,
+   "total": 5,
+   "winRate": "60.00"
+  },
+  {
+   "detachment": "Flyblown Host | Tallyband Summoners",
+   "players": 1,
+   "fieldPercent": 2.941176470588235,
+   "wins": 2,
+   "losses": 2,
+   "total": 4,
+   "winRate": "50.00"
+  },
+  {
+   "detachment": "Paragons of Putrescence | Tallyband Summoners",
+   "players": 1,
+   "fieldPercent": 2.941176470588235,
+   "wins": 3,
+   "losses": 1,
+   "total": 4,
+   "winRate": "75.00"
+  }
+ ],
+ "adversaires": [
+  {
+   "opponentFaction": "Adeptus Custodes",
+   "wins": 6,
+   "losses": 11,
+   "total": 17,
+   "winRate": "35.29",
+   "avgDifferential": -20.647058823529413,
+   "differentialGames": 17,
+   "goingFirst": {
+    "wins": 3,
+    "losses": 4,
+    "total": 7,
+    "winRate": "42.86",
+    "avgDifferential": -18.285714285714285,
+    "differentialGames": 7
+   }
+  },
+  {
+   "opponentFaction": "Adeptus Mechanicus",
+   "wins": 3,
+   "losses": 1,
+   "total": 4,
+   "winRate": "75.00",
+   "avgDifferential": 33.5,
+   "differentialGames": 4,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 0,
+    "total": 2,
+    "winRate": "100.00",
+    "avgDifferential": 55,
+    "differentialGames": 2
+   }
+  },
+  {
+   "opponentFaction": "Black Templars",
+   "wins": 1,
+   "losses": 3,
+   "total": 4,
+   "winRate": "25.00",
+   "avgDifferential": -23.75,
+   "differentialGames": 4,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -31,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Blood Angels",
+   "wins": 5,
+   "losses": 3,
+   "total": 8,
+   "winRate": "62.50",
+   "avgDifferential": -5,
+   "differentialGames": 8,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 2,
+    "total": 6,
+    "winRate": "66.67",
+    "avgDifferential": 0,
+    "differentialGames": 6
+   }
+  },
+  {
+   "opponentFaction": "Chaos Daemons",
+   "wins": 4,
+   "losses": 0,
+   "total": 4,
+   "winRate": "100.00",
+   "avgDifferential": 22.25,
+   "differentialGames": 4,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 0,
+    "total": 4,
+    "winRate": "100.00",
+    "avgDifferential": 22.25,
+    "differentialGames": 4
+   }
+  },
+  {
+   "opponentFaction": "Chaos Knights",
+   "wins": 1,
+   "losses": 1,
+   "total": 2,
+   "winRate": "50.00",
+   "avgDifferential": 5.5,
+   "differentialGames": 2,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  },
+  {
+   "opponentFaction": "Chaos Space Marines",
+   "wins": 2,
+   "losses": 2,
+   "total": 4,
+   "winRate": "50.00",
+   "avgDifferential": 8.25,
+   "differentialGames": 4,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -3,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Dark Angels",
+   "wins": 3,
+   "losses": 9,
+   "total": 12,
+   "winRate": "25.00",
+   "avgDifferential": -3.75,
+   "differentialGames": 12,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 3,
+    "total": 4,
+    "winRate": "25.00",
+    "avgDifferential": 13.5,
+    "differentialGames": 4
+   }
+  },
+  {
+   "opponentFaction": "Drukhari",
+   "wins": 1,
+   "losses": 1,
+   "total": 2,
+   "winRate": "50.00",
+   "avgDifferential": -4,
+   "differentialGames": 2,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 0,
+    "total": 1,
+    "winRate": "100.00",
+    "avgDifferential": 10,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Emperor's Children",
+   "wins": 2,
+   "losses": 1,
+   "total": 3,
+   "winRate": "66.67",
+   "avgDifferential": 4,
+   "differentialGames": 3,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  },
+  {
+   "opponentFaction": "Grey Knights",
+   "wins": 4,
+   "losses": 2,
+   "total": 6,
+   "winRate": "66.67",
+   "avgDifferential": 13.833333333333334,
+   "differentialGames": 6,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 2,
+    "total": 4,
+    "winRate": "50.00",
+    "avgDifferential": -5.25,
+    "differentialGames": 4
+   }
+  },
+  {
+   "opponentFaction": "Imperial Knights",
+   "wins": 1,
+   "losses": 1,
+   "total": 2,
+   "winRate": "50.00",
+   "avgDifferential": 1.5,
+   "differentialGames": 2,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -30,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Leagues of Votann",
+   "wins": 1,
+   "losses": 1,
+   "total": 2,
+   "winRate": "50.00",
+   "avgDifferential": -2.5,
+   "differentialGames": 2,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -21,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Necrons",
+   "wins": 4,
+   "losses": 6,
+   "total": 10,
+   "winRate": "40.00",
+   "avgDifferential": 5.2,
+   "differentialGames": 10,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 4,
+    "total": 5,
+    "winRate": "20.00",
+    "avgDifferential": -2,
+    "differentialGames": 5
+   }
+  },
+  {
+   "opponentFaction": "Orks",
+   "wins": 13,
+   "losses": 6,
+   "total": 19,
+   "winRate": "68.42",
+   "avgDifferential": 9.368421052631579,
+   "differentialGames": 19,
+   "goingFirst": {
+    "wins": 8,
+    "losses": 2,
+    "total": 10,
+    "winRate": "80.00",
+    "avgDifferential": 26.6,
+    "differentialGames": 10
+   }
+  },
+  {
+   "opponentFaction": "Space Marines (Astartes)",
+   "wins": 9,
+   "losses": 7,
+   "total": 16,
+   "winRate": "56.25",
+   "avgDifferential": 7.1875,
+   "differentialGames": 16,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 1,
+    "total": 5,
+    "winRate": "80.00",
+    "avgDifferential": 34.4,
+    "differentialGames": 5
+   }
+  },
+  {
+   "opponentFaction": "Space Wolves",
+   "wins": 4,
+   "losses": 4,
+   "total": 8,
+   "winRate": "50.00",
+   "avgDifferential": 2.375,
+   "differentialGames": 8,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 2,
+    "total": 4,
+    "winRate": "50.00",
+    "avgDifferential": -3.25,
+    "differentialGames": 4
+   }
+  },
+  {
+   "opponentFaction": "T'au Empire",
+   "wins": 1,
+   "losses": 0,
+   "total": 1,
+   "winRate": "100.00",
+   "avgDifferential": 57,
+   "differentialGames": 1,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 0,
+    "total": 1,
+    "winRate": "100.00",
+    "avgDifferential": 57,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Tyranids",
+   "wins": 3,
+   "losses": 3,
+   "total": 6,
+   "winRate": "50.00",
+   "avgDifferential": -15.333333333333334,
+   "differentialGames": 6,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 2,
+    "total": 2,
+    "winRate": "0.00",
+    "avgDifferential": -46,
+    "differentialGames": 2
+   }
+  },
+  {
+   "opponentFaction": "World Eaters",
+   "wins": 2,
+   "losses": 8,
+   "total": 10,
+   "winRate": "20.00",
+   "avgDifferential": -17.4,
+   "differentialGames": 10,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 4,
+    "total": 4,
+    "winRate": "0.00",
+    "avgDifferential": -29,
+    "differentialGames": 4
+   }
+  },
+  {
+   "opponentFaction": "Adepta Sororitas",
+   "wins": 0,
+   "losses": 3,
+   "total": 3,
+   "winRate": "0.00",
+   "avgDifferential": -42,
+   "differentialGames": 3,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -12,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Aeldari",
+   "wins": 0,
+   "losses": 3,
+   "total": 3,
+   "winRate": "0.00",
+   "avgDifferential": -32.333333333333336,
+   "differentialGames": 3,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 2,
+    "total": 2,
+    "winRate": "0.00",
+    "avgDifferential": -30,
+    "differentialGames": 2
+   }
+  },
+  {
+   "opponentFaction": "Astra Militarum",
+   "wins": 0,
+   "losses": 2,
+   "total": 2,
+   "winRate": "0.00",
+   "avgDifferential": -24.5,
+   "differentialGames": 2,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -33,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Thousand Sons",
+   "wins": 0,
+   "losses": 1,
+   "total": 1,
+   "winRate": "0.00",
+   "avgDifferential": -4,
+   "differentialGames": 1,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  }
+ ],
+ "tendance": [
+  {
+   "week": "2026-06-21",
+   "wins": 2,
+   "losses": 2,
+   "total": 4,
+   "winRate": "50.00"
+  },
+  {
+   "week": "2026-06-28",
+   "wins": 40,
+   "losses": 55,
+   "total": 95,
+   "winRate": "42.11"
+  },
+  {
+   "week": "2026-07-05",
+   "wins": 62,
+   "losses": 57,
+   "total": 119,
+   "winRate": "52.10"
+  },
+  {
+   "week": "2026-07-12",
+   "wins": 58,
+   "losses": 80,
+   "total": 138,
+   "winRate": "42.03"
+  },
+  {
+   "week": "2026-07-19",
+   "wins": 129,
+   "losses": 173,
+   "total": 302,
+   "winRate": "42.72"
+  },
+  {
+   "week": "2026-07-26",
+   "wins": 72,
+   "losses": 101,
+   "total": 173,
+   "winRate": "41.62"
+  },
+  {
+   "week": "2026-08-02",
+   "wins": 103,
+   "losses": 155,
+   "total": 258,
+   "winRate": "39.92"
+  },
+  {
+   "week": "2026-08-09",
+   "wins": 40,
+   "losses": 38,
+   "total": 78,
+   "winRate": "51.28"
+  },
+  {
+   "week": "2026-08-16",
+   "wins": 139,
+   "losses": 191,
+   "total": 330,
+   "winRate": "42.12"
+  },
+  {
+   "week": "2026-08-23",
+   "wins": 69,
+   "losses": 82,
+   "total": 151,
+   "winRate": "45.70"
+  },
+  {
+   "week": "2026-08-30",
+   "wins": 77,
+   "losses": 75,
+   "total": 152,
+   "winRate": "50.66"
+  },
+  {
+   "week": "2026-09-06",
+   "wins": 99,
+   "losses": 129,
+   "total": 228,
+   "winRate": "43.42"
+  },
+  {
+   "week": "2026-09-13",
+   "wins": 118,
+   "losses": 120,
+   "total": 238,
+   "winRate": "49.58"
+  },
+  {
+   "week": "2026-09-20",
+   "wins": 52,
+   "losses": 54,
+   "total": 106,
+   "winRate": "49.06"
+  },
+  {
+   "week": "2026-09-27",
+   "wins": 169,
+   "losses": 162,
+   "total": 331,
+   "winRate": "51.06"
+  },
+  {
+   "week": "2026-10-04",
+   "wins": 109,
+   "losses": 110,
+   "total": 219,
+   "winRate": "49.77"
+  },
+  {
+   "week": "2026-10-11",
+   "wins": 119,
+   "losses": 131,
+   "total": 250,
+   "winRate": "47.60"
+  },
+  {
+   "week": "2026-10-18",
+   "wins": 181,
+   "losses": 179,
+   "total": 360,
+   "winRate": "50.28"
+  },
+  {
+   "week": "2026-10-25",
+   "wins": 142,
+   "losses": 120,
+   "total": 262,
+   "winRate": "54.20"
+  },
+  {
+   "week": "2026-11-01",
+   "wins": 3,
+   "losses": 3,
+   "total": 6,
+   "winRate": "50.00"
+  },
+  {
+   "week": "2026-11-08",
+   "wins": 179,
+   "losses": 165,
+   "total": 344,
+   "winRate": "52.03"
+  },
+  {
+   "week": "2026-11-15",
+   "wins": 93,
+   "losses": 79,
+   "total": 172,
+   "winRate": "54.07"
+  },
+  {
+   "week": "2026-11-22",
+   "wins": 181,
+   "losses": 172,
+   "total": 353,
+   "winRate": "51.27"
+  },
+  {
+   "week": "2026-11-29",
+   "wins": 70,
+   "losses": 79,
+   "total": 149,
+   "winRate": "46.98"
+  }
+ ],
+ "listes_recentes": [
+  {
+   "playerName": "Peter Steiner",
+   "playerUid": "8e1145249236b0ab03",
+   "eventName": "Leoben Kev's Birthday Special 40K Singles 2026 - Alpine Cup",
+   "eventUid": "998923b49b562bf7b5",
+   "numberOfPlayers": 38,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-28"
+  },
+  {
+   "playerName": "Dimitar Donev",
+   "playerUid": "24c4f19edbbc06dbe9",
+   "eventName": "WARPStorm 2026 - 40k GT",
+   "eventUid": "c0d41d2667c4cc4c59",
+   "numberOfPlayers": 28,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-28"
+  },
+  {
+   "playerName": "James Baker",
+   "playerUid": "7de757d9ae96877867",
+   "eventName": "The YYC Friendship 40K GT",
+   "eventUid": "18ea0497e009957380",
+   "numberOfPlayers": 55,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Disruption",
+   "startDate": "2026-11-28"
+  },
+  {
+   "playerName": "Kelson Broatch",
+   "playerUid": "c823a6de29b94b793d",
+   "eventName": "The YYC Friendship 40K GT",
+   "eventUid": "18ea0497e009957380",
+   "numberOfPlayers": 55,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Contagion Engines | Champions of Contagion",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-28"
+  },
+  {
+   "playerName": "Jan Tlustý",
+   "playerUid": "edd3226893c5a69c72",
+   "eventName": "Legion GT",
+   "eventUid": "ddaf18b476ad43ae75",
+   "numberOfPlayers": 28,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-28"
+  },
+  {
+   "playerName": "Cthulhulhu",
+   "playerUid": "7fb700c509d1ab6b48",
+   "eventName": "Ultimate Bolteure Confrontation UBC",
+   "eventUid": "0749027f8e1b66f91b",
+   "numberOfPlayers": 28,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Disruption",
+   "startDate": "2026-11-28"
+  },
+  {
+   "playerName": "Marc Roberts",
+   "playerUid": "fd491edf9dd5b1a3e3",
+   "eventName": "40k Iron Man",
+   "eventUid": "b8c850e0deb9d6df02",
+   "numberOfPlayers": 32,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Disruption",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Dalton Keyes",
+   "playerUid": "60ee662aac75e263ce",
+   "eventName": "NORTHERN MICHIGAN GT",
+   "eventUid": "c380c64e01e6ac309a",
+   "numberOfPlayers": 27,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Joseph Mcgrath",
+   "playerUid": "aceeafb3b12c65c25b",
+   "eventName": "Canes Belli War ",
+   "eventUid": "e94f2c398dd2a93118",
+   "numberOfPlayers": 114,
+   "numberOfRounds": 6,
+   "wins": 5,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Disruption",
+   "startDate": "2026-11-20"
+  },
+  {
+   "playerName": "Mats Weingård",
+   "playerUid": "4156fb80f3b82bd662",
+   "eventName": "Fantasia Fanatic L 40k",
+   "eventUid": "732b373082c4b8d29e",
+   "numberOfPlayers": 160,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Virulent Vectorium",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "David Delviken",
+   "playerUid": "0b02505cfc19cd5374",
+   "eventName": "Fantasia Fanatic L 40k",
+   "eventUid": "732b373082c4b8d29e",
+   "numberOfPlayers": 160,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Stewart Davis",
+   "playerUid": "e05607ff4dcddd632f",
+   "eventName": "Broadsword Wargaming 40K Seasonal Major X",
+   "eventUid": "b233c417a6384628fe",
+   "numberOfPlayers": 99,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Disruption",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Matthew Mills",
+   "playerUid": "147ef2c71ac000d0aa",
+   "eventName": "The Standoff 2026",
+   "eventUid": "1415d92f1e5857f7ac",
+   "numberOfPlayers": 87,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Disruption",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Nikhil Talwar",
+   "playerUid": "51e64d5a643014de5d",
+   "eventName": "Art of War UK Winter GT",
+   "eventUid": "21b1cfb27c87387d55",
+   "numberOfPlayers": 70,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Justin Signer-Delorme",
+   "playerUid": "5fb235a74d89715453",
+   "eventName": "GUTI Majestic Beasties VI (2026)",
+   "eventUid": "72d20cc22c78a5fb28",
+   "numberOfPlayers": 54,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Willow Weeks",
+   "playerUid": "66c0d33239fd3babdb",
+   "eventName": "Geekfest - Arc's of Fire- 40K GT",
+   "eventUid": "eb4ebfe2ca79ebef01",
+   "numberOfPlayers": 52,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Courtney Thomson",
+   "playerUid": "fdb7af2ac366e275d9",
+   "eventName": "Manawatu Maelstrom 2026",
+   "eventUid": "0e638aa73b811031b1",
+   "numberOfPlayers": 47,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-13"
+  },
+  {
+   "playerName": "Thomas Mills",
+   "playerUid": "96909d4bd95b4dbc49",
+   "eventName": "Da Boyz GT 40k Singles",
+   "eventUid": "8af048e36b6186ed26",
+   "numberOfPlayers": 59,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Alexander Göransson",
+   "playerUid": "835a9f9108ff7e1e55",
+   "eventName": "Exterminatus 2k26",
+   "eventUid": "d88f56a9e6f9061a00",
+   "numberOfPlayers": 48,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Paragons of Putrescence | Champions of Contagion",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Hamish NAUGHTON-NOEL",
+   "playerUid": "6da0a8a70cba757c65",
+   "eventName": "Gonghammer 2026",
+   "eventUid": "c49850b7596018c4df",
+   "numberOfPlayers": 39,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-13"
+  },
+  {
+   "playerName": "Sam Anderson",
+   "playerUid": "726d998d0bf40c52ca",
+   "eventName": "Orbital Thunder: Operation Dawnhammer - Good Games 40k GT",
+   "eventUid": "019ed3706a61b63e2c",
+   "numberOfPlayers": 32,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-13"
+  },
+  {
+   "playerName": "Aaron Hermstedt",
+   "playerUid": "b490b076c77540fe41",
+   "eventName": "Show Me Showdown Warhammer 40k Championships",
+   "eventUid": "7fc36ad09cc8f7e92b",
+   "numberOfPlayers": 63,
+   "numberOfRounds": 7,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Disruption",
+   "startDate": "2026-11-06"
+  },
+  {
+   "playerName": "Aiden Smalley",
+   "playerUid": "adf8e6dabd74947a2b",
+   "eventName": "Team Stonehammer - The Gravel Pit '26",
+   "eventUid": "1e5498638410a770a4",
+   "numberOfPlayers": 56,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-07"
+  },
+  {
+   "playerName": "Peter Steiner",
+   "playerUid": "224ad78f5221664994",
+   "eventName": "Raccoon Rumble 2026 40K",
+   "eventUid": "0f1e84b350111fff65",
+   "numberOfPlayers": 191,
+   "numberOfRounds": 6,
+   "wins": 5,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Shamblerot Vectorium | Paragons of Putrescence",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-06"
+  },
+  {
+   "playerName": "Andre Fischer",
+   "playerUid": "f8a4426c99c860f2d0",
+   "eventName": "Raccoon Rumble 2026 40K",
+   "eventUid": "0f1e84b350111fff65",
+   "numberOfPlayers": 191,
+   "numberOfRounds": 6,
+   "wins": 5,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Paragons of Putrescence | Shamblerot Vectorium",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-06"
+  }
+ ],
+ "listes_total_site": 119
+}

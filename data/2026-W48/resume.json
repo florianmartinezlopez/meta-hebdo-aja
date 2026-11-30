@@ -1,0 +1,267 @@
+{
+ "semaine": "2026-W48",
+ "creuse": false,
+ "tournois": 19,
+ "joueurs": 633,
+ "aja": {
+  "T'au Empire": 47.89,
+  "Space Marines": 57.03,
+  "Emperor's Children": 50.55,
+  "Necrons": 43.71,
+  "Adeptus Mechanicus": 65.0,
+  "Orks": 50.85,
+  "Imperial Knights": 44.32
+ },
+ "dispositions": {
+  "Reconnaissance": 47.84,
+  "Purge the Foe": 51.44,
+  "Take and Hold": 50.54,
+  "Priority Assets": 48.31,
+  "Disruption": 52.38
+ },
+ "classement": [
+  [
+   "Space Marines",
+   57.03,
+   256
+  ],
+  [
+   "Space Wolves",
+   56.6,
+   106
+  ],
+  [
+   "World Eaters",
+   55.97,
+   159
+  ],
+  [
+   "Adeptus Custodes",
+   52.84,
+   299
+  ],
+  [
+   "Dark Angels",
+   51.05,
+   143
+  ],
+  [
+   "Orks",
+   50.85,
+   236
+  ],
+  [
+   "Death Guard",
+   46.98,
+   149
+  ],
+  [
+   "Necrons",
+   43.71,
+   151
+  ]
+ ],
+ "factions": {
+  "Adepta Sororitas": 51.79,
+  "Adeptus Custodes": 52.84,
+  "Adeptus Mechanicus": 65.0,
+  "Aeldari": 50.0,
+  "Astra Militarum": 39.33,
+  "Black Templars": 48.48,
+  "Blood Angels": 53.06,
+  "Chaos Daemons": 43.9,
+  "Chaos Knights": 44.62,
+  "Chaos Space Marines": 36.9,
+  "Dark Angels": 51.05,
+  "Death Guard": 46.98,
+  "Drukhari": 31.48,
+  "Emperor's Children": 50.55,
+  "Genestealer Cult": 60.0,
+  "Grey Knights": 56.86,
+  "Imperial Knights": 44.32,
+  "Leagues of Votann": 51.67,
+  "Necrons": 43.71,
+  "Orks": 50.85,
+  "Space Marines": 57.03,
+  "Space Wolves": 56.6,
+  "T'au Empire": 47.89,
+  "Thousand Sons": 51.72,
+  "Tyranids": 46.46,
+  "World Eaters": 55.97,
+  "Deathwatch": 0.0,
+  "Imperial Agents": 0.0
+ },
+ "combos": {
+  "Adepta Sororitas | Bringers of Flame + Chorus of Condemnation": 47.83,
+  "Adepta Sororitas | Hallowed Martyrs": 54.55,
+  "Adepta Sororitas | Chorus of Condemnation + Penitent Host": 54.55,
+  "Adeptus Custodes | Emperor's Chosen + Lions of the Emperor + Might of the Moritoi": 63.16,
+  "Adeptus Custodes | Lions of the Emperor + Might of the Moritoi + Solar Watch": 50.0,
+  "Adeptus Custodes | Dread Host + Lions of the Emperor + Might of the Moritoi": 53.23,
+  "Adeptus Custodes | Auric Champions + Might of the Moritoi + Solar Watch": 40.0,
+  "Adeptus Custodes | Auric Champions + Dread Host + Lions of the Emperor": 70.0,
+  "Adeptus Custodes | Emissaries Imperatus + Lions of the Emperor + Might of the Moritoi": 30.0,
+  "Adeptus Mechanicus | Cohort Cybernetica + Eradication Cohort": 65.22,
+  "Adeptus Mechanicus | Cohort Cybernetica + Lords of the Forge": 64.29,
+  "Aeldari | Armoured Warhost + Seer Council": 64.29,
+  "Aeldari | Armoured Warhost + Spirit Conclave": 20.0,
+  "Astra Militarum | Grizzled Company": 44.44,
+  "Astra Militarum | Bridgehead Strike + Combined Arms": 50.0,
+  "Astra Militarum | Designation Force + Steel Hammer": 35.71,
+  "Astra Militarum | Combined Arms + Designation Force": 20.0,
+  "Blood Angels | Assault Brethren + Encarmine Speartip + Ironstorm Spearhead": 47.37,
+  "Blood Angels | Assault Brethren + Ironclad Champions + Tacticus Attack Force": 80.95,
+  "Blood Angels | Assault Brethren + Encarmine Speartip + Terminator Storm Force": 60.0,
+  "Blood Angels | Assault Brethren + Ironstorm Spearhead + Tacticus Attack Force": 40.0,
+  "Chaos Daemons | Blood Legion + Warptide": 66.67,
+  "Chaos Daemons | Blood Legion + Cavalcade of Chaos": 40.0,
+  "Chaos Knights | Houndpack Lance + Hunting Warpack": 59.09,
+  "Chaos Knights | Infernal Lance": 30.43,
+  "Chaos Space Marines | Cabal of Chaos + Veterans of the Long War": 52.63,
+  "Chaos Space Marines | Huron's Marauders": 18.18,
+  "Dark Angels | Assault Brethren + Wrath of the Rock": 48.57,
+  "Dark Angels | Darkflight Pursuit + Ironstorm Spearhead + Stormlance Task Force": 61.11,
+  "Dark Angels | Assault Brethren + Darkflight Pursuit + Stormlance Task Force": 61.11,
+  "Dark Angels | Inner Circle Task Force + Wrath of the Rock": 38.89,
+  "Dark Angels | Assault Brethren + Darkflight Pursuit + Ironstorm Spearhead": 70.0,
+  "Death Guard | Paragons of Putrescence + Shamblerot Vectorium": 56.76,
+  "Death Guard | Virulent Vectorium": 26.09,
+  "Death Guard | Champions of Contagion + Paragons of Putrescence": 33.33,
+  "Drukhari | Exhibition of Slaughter + Skysplinter Assault": 20.0,
+  "Drukhari | Reaper's Wager": 30.0,
+  "Emperor's Children | Coterie of the Conceited": 57.69,
+  "Emperor's Children | Carnival of Excess": 52.94,
+  "Emperor's Children | Peerless Bladesmen + Spectacle of Slaughter": 50.0,
+  "Emperor's Children | Court of the Phoenician + Frenzied Host": 40.0,
+  "Grey Knights | Warpbane Task Force": 58.06,
+  "Imperial Knights | Freeblade Company": 44.44,
+  "Imperial Knights | Dominus Foebreakers + Valourstrike Lance": 45.71,
+  "Leagues of Votann | Hearthguard Covenant + Needgaârd Oathband": 50.0,
+  "Leagues of Votann | Dêlve Assault Shift + Farseekers": 70.0,
+  "Necrons | Awakened Dynasty": 46.34,
+  "Necrons | Cursed Legion + Skyshroud Spearhead": 51.11,
+  "Necrons | Starshatter Arsenal": 25.93,
+  "Necrons | Hand of the Dynasty + Hypercrypt Legion": 38.89,
+  "Orks | Brute Bosses + Bully Boyz + Da Big Hunt": 58.33,
+  "Orks | Blitz Brigade + Runt Swarm + Wreckas": 50.0,
+  "Orks | War Horde": 46.67,
+  "Orks | Blitz Brigade + Dread Mob + Wreckas": 40.0,
+  "Orks | Brute Bosses + Bully Boyz + Green Tide": 80.0,
+  "Orks | Green Tide + Runt Swarm + Wreckas": 80.0,
+  "Space Marines | Devastator Brethren + Medusa's Wrath": 75.0,
+  "Space Marines | Assault Brethren + Deathwatch Support + Terminator Storm Force": 68.97,
+  "Space Marines | Medusa's Wrath + Phobos Shadow Force": 90.0,
+  "Space Marines | Assault Brethren + Ironstorm Spearhead + Terminator Storm Force": 46.15,
+  "Space Marines | Assault Brethren + Shadowmark Talon": 33.33,
+  "Space Marines | Assault Brethren + Tacticus Attack Force + Terminator Storm Force": 35.71,
+  "Space Marines | Forgefather's Seekers + Ironstorm Spearhead": 57.14,
+  "Space Wolves | Assault Brethren + Saga of the Beastslayer + Stormlance Task Force": 62.79,
+  "Space Wolves | Assault Brethren + Saga of the Great Wolf": 50.0,
+  "Space Wolves | Saga of the Beastslayer + Saga of the Great Wolf": 57.89,
+  "T'au Empire | Retaliation Cadre": 38.89,
+  "T'au Empire | Experimental Prototype Cadre + Kauyon": 53.33,
+  "T'au Empire | Advanced Acquisition Cadre + Kroot Hunting Pack": 50.0,
+  "Tyranids | Invasion Fleet": 34.48,
+  "Tyranids | Subterranean Assault": 51.72,
+  "Tyranids | Assimilation Swarm + Talons of the Norn Queen": 45.0,
+  "Tyranids | Synaptic Nexus + Talons of the Norn Queen": 36.36,
+  "World Eaters | Berzerker Warband + Vessels of Wrath": 55.56,
+  "World Eaters | Berzerker Warband + Brazen Engines": 60.0
+ },
+ "prep": [
+  [
+   "Space Marines",
+   10.39,
+   57.03
+  ],
+  [
+   "World Eaters",
+   6.03,
+   55.97
+  ],
+  [
+   "Adeptus Custodes",
+   11.89,
+   52.84
+  ],
+  [
+   "Space Wolves",
+   3.69,
+   56.6
+  ],
+  [
+   "Orks",
+   8.88,
+   50.85
+  ],
+  [
+   "Dark Angels",
+   5.86,
+   51.05
+  ]
+ ],
+ "archetypes": [
+  {
+   "sig": "strong",
+   "faction": "Space Marines",
+   "arch": "Medusa's Wrath + Phobos Shadow Force, Purge the Foe",
+   "n": 4
+  },
+  {
+   "sig": "strong",
+   "faction": "Orks",
+   "arch": "Brute Bosses + Bully Boyz + Green Tide, Take and Hold",
+   "n": 2
+  },
+  {
+   "sig": "watch",
+   "faction": "Orks",
+   "arch": "Dread Mob + Runt Swarm + Wreckas, Purge the Foe",
+   "n": 1
+  },
+  {
+   "sig": "watch",
+   "faction": "Necrons",
+   "arch": "Cursed Legion, Purge the Foe",
+   "n": 1
+  },
+  {
+   "sig": "watch",
+   "faction": "Emperor's Children",
+   "arch": "Court of the Phoenician + Frenzied Host, Purge the Foe",
+   "n": 1
+  },
+  {
+   "sig": "down",
+   "faction": "Adeptus Mechanicus",
+   "arch": "Cohort Cybernetica + Eradication Cohort, Take and Hold",
+   "n": 8
+  }
+ ],
+ "brief": {
+  "AJA": [
+   "Space Marines et AdMech au-dessus de 52 %",
+   "Emperor's Children et Orks à l'équilibre",
+   "T'au, Necrons et Imperial Knights sous 50 %",
+   "Plus forte évolution : AdMech (+11,4 pts depuis la semaine 47)"
+  ],
+  "À préparer": [
+   "Space Marines : 57,0 %, 10 % du field",
+   "World Eaters : 56,0 %, 6 % du field",
+   "Adeptus Custodes : 52,8 %, 12 % du field"
+  ],
+  "Disposition": [
+   "Disruption mène à 52,4 % sur 105 parties",
+   "Reconnaissance ferme la marche à 47,8 %"
+  ],
+  "Meta": [
+   "Space Marines (57,0 %) et Space Wolves (56,6 %) en tête du classement",
+   "Space Marines compte 4 listes invaincues"
+  ],
+  "Émergent": [
+   "Space Marines en Medusa's Wrath + Phobos Shadow Force (Purge the Foe)",
+   "Orks en Brute Bosses + Bully Boyz + Green Tide (Take and Hold)",
+   "Orks en Dread Mob + Runt Swarm + Wreckas (Purge the Foe)"
+  ]
+ }
+}

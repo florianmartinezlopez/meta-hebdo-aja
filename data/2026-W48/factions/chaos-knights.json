@@ -1,0 +1,942 @@
+{
+ "nom": "Chaos Knights",
+ "slug": "chaos-knights",
+ "periode": {
+  "wins": 29,
+  "losses": 36,
+  "total": 65,
+  "winRate": "44.62"
+ },
+ "joueurs": 14,
+ "invaincus": 0,
+ "x1": 3,
+ "victoires_tournoi": 0,
+ "sur_representation": "1.12",
+ "dispositions": {
+  "Priority Assets": 4,
+  "Purge the Foe": 3,
+  "Reconnaissance": 6,
+  "Take and Hold": 1
+ },
+ "combinaisons": [
+  {
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "players": 5,
+   "fieldPercent": 35.714285714285715,
+   "wins": 13,
+   "losses": 9,
+   "total": 22,
+   "winRate": "59.09"
+  },
+  {
+   "detachment": "Infernal Lance",
+   "players": 5,
+   "fieldPercent": 35.714285714285715,
+   "wins": 7,
+   "losses": 16,
+   "total": 23,
+   "winRate": "30.43"
+  },
+  {
+   "detachment": "Bastions of Tyranny | Lords of Dread",
+   "players": 1,
+   "fieldPercent": 7.142857142857142,
+   "wins": 2,
+   "losses": 2,
+   "total": 4,
+   "winRate": "50.00"
+  },
+  {
+   "detachment": "Helhunt Lance | Hunting Warpack",
+   "players": 1,
+   "fieldPercent": 7.142857142857142,
+   "wins": 5,
+   "losses": 1,
+   "total": 6,
+   "winRate": "83.33"
+  },
+  {
+   "detachment": "Hunting Warpack | Lords of Dread",
+   "players": 1,
+   "fieldPercent": 7.142857142857142,
+   "wins": 1,
+   "losses": 5,
+   "total": 6,
+   "winRate": "16.67"
+  },
+  {
+   "detachment": "Hunting Warpack | Traitoris Lance",
+   "players": 1,
+   "fieldPercent": 7.142857142857142,
+   "wins": 1,
+   "losses": 3,
+   "total": 4,
+   "winRate": "25.00"
+  }
+ ],
+ "adversaires": [
+  {
+   "opponentFaction": "Adepta Sororitas",
+   "wins": 1,
+   "losses": 0,
+   "total": 1,
+   "winRate": "100.00",
+   "avgDifferential": 67,
+   "differentialGames": 1,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  },
+  {
+   "opponentFaction": "Adeptus Custodes",
+   "wins": 4,
+   "losses": 4,
+   "total": 8,
+   "winRate": "50.00",
+   "avgDifferential": -4.75,
+   "differentialGames": 8,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 2,
+    "total": 4,
+    "winRate": "50.00",
+    "avgDifferential": 5.25,
+    "differentialGames": 4
+   }
+  },
+  {
+   "opponentFaction": "Black Templars",
+   "wins": 1,
+   "losses": 2,
+   "total": 3,
+   "winRate": "33.33",
+   "avgDifferential": -26.333333333333332,
+   "differentialGames": 3,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  },
+  {
+   "opponentFaction": "Blood Angels",
+   "wins": 1,
+   "losses": 2,
+   "total": 3,
+   "winRate": "33.33",
+   "avgDifferential": -23,
+   "differentialGames": 3,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -64,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Chaos Space Marines",
+   "wins": 1,
+   "losses": 0,
+   "total": 1,
+   "winRate": "100.00",
+   "avgDifferential": 42,
+   "differentialGames": 1,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  },
+  {
+   "opponentFaction": "Dark Angels",
+   "wins": 1,
+   "losses": 1,
+   "total": 2,
+   "winRate": "50.00",
+   "avgDifferential": 0,
+   "differentialGames": 2,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -9,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Death Guard",
+   "wins": 1,
+   "losses": 1,
+   "total": 2,
+   "winRate": "50.00",
+   "avgDifferential": -5.5,
+   "differentialGames": 2,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 0,
+    "total": 1,
+    "winRate": "100.00",
+    "avgDifferential": 59,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Deathwatch",
+   "wins": 1,
+   "losses": 0,
+   "total": 1,
+   "winRate": "100.00",
+   "avgDifferential": 10,
+   "differentialGames": 1,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  },
+  {
+   "opponentFaction": "Emperor's Children",
+   "wins": 1,
+   "losses": 2,
+   "total": 3,
+   "winRate": "33.33",
+   "avgDifferential": -17.666666666666668,
+   "differentialGames": 3,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 1,
+    "total": 2,
+    "winRate": "50.00",
+    "avgDifferential": 1,
+    "differentialGames": 2
+   }
+  },
+  {
+   "opponentFaction": "Imperial Knights",
+   "wins": 4,
+   "losses": 1,
+   "total": 5,
+   "winRate": "80.00",
+   "avgDifferential": 14,
+   "differentialGames": 5,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  },
+  {
+   "opponentFaction": "Necrons",
+   "wins": 4,
+   "losses": 3,
+   "total": 7,
+   "winRate": "57.14",
+   "avgDifferential": 1.1428571428571428,
+   "differentialGames": 7,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 1,
+    "total": 3,
+    "winRate": "66.67",
+    "avgDifferential": 5.666666666666667,
+    "differentialGames": 3
+   }
+  },
+  {
+   "opponentFaction": "Orks",
+   "wins": 2,
+   "losses": 3,
+   "total": 5,
+   "winRate": "40.00",
+   "avgDifferential": -5.4,
+   "differentialGames": 5,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 1,
+    "total": 2,
+    "winRate": "50.00",
+    "avgDifferential": 23.5,
+    "differentialGames": 2
+   }
+  },
+  {
+   "opponentFaction": "Space Marines (Astartes)",
+   "wins": 3,
+   "losses": 3,
+   "total": 6,
+   "winRate": "50.00",
+   "avgDifferential": -7.666666666666667,
+   "differentialGames": 6,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 0,
+    "total": 2,
+    "winRate": "100.00",
+    "avgDifferential": 23.5,
+    "differentialGames": 2
+   }
+  },
+  {
+   "opponentFaction": "Space Wolves",
+   "wins": 2,
+   "losses": 2,
+   "total": 4,
+   "winRate": "50.00",
+   "avgDifferential": 0,
+   "differentialGames": 4,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 1,
+    "total": 2,
+    "winRate": "50.00",
+    "avgDifferential": 4,
+    "differentialGames": 2
+   }
+  },
+  {
+   "opponentFaction": "Tyranids",
+   "wins": 1,
+   "losses": 1,
+   "total": 2,
+   "winRate": "50.00",
+   "avgDifferential": 11,
+   "differentialGames": 2,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 1,
+    "total": 2,
+    "winRate": "50.00",
+    "avgDifferential": 11,
+    "differentialGames": 2
+   }
+  },
+  {
+   "opponentFaction": "World Eaters",
+   "wins": 1,
+   "losses": 3,
+   "total": 4,
+   "winRate": "25.00",
+   "avgDifferential": -28,
+   "differentialGames": 4,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 3,
+    "total": 3,
+    "winRate": "0.00",
+    "avgDifferential": -38.333333333333336,
+    "differentialGames": 3
+   }
+  },
+  {
+   "opponentFaction": "Adeptus Mechanicus",
+   "wins": 0,
+   "losses": 4,
+   "total": 4,
+   "winRate": "0.00",
+   "avgDifferential": -25.5,
+   "differentialGames": 4,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -37,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Astra Militarum",
+   "wins": 0,
+   "losses": 1,
+   "total": 1,
+   "winRate": "0.00",
+   "avgDifferential": -11,
+   "differentialGames": 1,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -11,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Grey Knights",
+   "wins": 0,
+   "losses": 1,
+   "total": 1,
+   "winRate": "0.00",
+   "avgDifferential": -39,
+   "differentialGames": 1,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  },
+  {
+   "opponentFaction": "Leagues of Votann",
+   "wins": 0,
+   "losses": 2,
+   "total": 2,
+   "winRate": "0.00",
+   "avgDifferential": -48.5,
+   "differentialGames": 2,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  }
+ ],
+ "tendance": [
+  {
+   "week": "2026-06-21",
+   "wins": 2,
+   "losses": 11,
+   "total": 13,
+   "winRate": "15.38"
+  },
+  {
+   "week": "2026-06-28",
+   "wins": 13,
+   "losses": 18,
+   "total": 31,
+   "winRate": "41.94"
+  },
+  {
+   "week": "2026-07-05",
+   "wins": 18,
+   "losses": 43,
+   "total": 61,
+   "winRate": "29.51"
+  },
+  {
+   "week": "2026-07-12",
+   "wins": 23,
+   "losses": 40,
+   "total": 63,
+   "winRate": "36.51"
+  },
+  {
+   "week": "2026-07-19",
+   "wins": 80,
+   "losses": 102,
+   "total": 182,
+   "winRate": "43.96"
+  },
+  {
+   "week": "2026-07-26",
+   "wins": 52,
+   "losses": 60,
+   "total": 112,
+   "winRate": "46.43"
+  },
+  {
+   "week": "2026-08-02",
+   "wins": 66,
+   "losses": 90,
+   "total": 156,
+   "winRate": "42.31"
+  },
+  {
+   "week": "2026-08-09",
+   "wins": 22,
+   "losses": 20,
+   "total": 42,
+   "winRate": "52.38"
+  },
+  {
+   "week": "2026-08-16",
+   "wins": 56,
+   "losses": 89,
+   "total": 145,
+   "winRate": "38.62"
+  },
+  {
+   "week": "2026-08-23",
+   "wins": 36,
+   "losses": 45,
+   "total": 81,
+   "winRate": "44.44"
+  },
+  {
+   "week": "2026-08-30",
+   "wins": 60,
+   "losses": 92,
+   "total": 152,
+   "winRate": "39.47"
+  },
+  {
+   "week": "2026-09-06",
+   "wins": 84,
+   "losses": 86,
+   "total": 170,
+   "winRate": "49.41"
+  },
+  {
+   "week": "2026-09-13",
+   "wins": 73,
+   "losses": 91,
+   "total": 164,
+   "winRate": "44.51"
+  },
+  {
+   "week": "2026-09-20",
+   "wins": 45,
+   "losses": 53,
+   "total": 98,
+   "winRate": "45.92"
+  },
+  {
+   "week": "2026-09-27",
+   "wins": 90,
+   "losses": 101,
+   "total": 191,
+   "winRate": "47.12"
+  },
+  {
+   "week": "2026-10-04",
+   "wins": 56,
+   "losses": 64,
+   "total": 120,
+   "winRate": "46.67"
+  },
+  {
+   "week": "2026-10-11",
+   "wins": 78,
+   "losses": 76,
+   "total": 154,
+   "winRate": "50.65"
+  },
+  {
+   "week": "2026-10-18",
+   "wins": 79,
+   "losses": 85,
+   "total": 164,
+   "winRate": "48.17"
+  },
+  {
+   "week": "2026-10-25",
+   "wins": 43,
+   "losses": 60,
+   "total": 103,
+   "winRate": "41.75"
+  },
+  {
+   "week": "2026-11-01",
+   "wins": 14,
+   "losses": 11,
+   "total": 25,
+   "winRate": "56.00"
+  },
+  {
+   "week": "2026-11-08",
+   "wins": 53,
+   "losses": 74,
+   "total": 127,
+   "winRate": "41.73"
+  },
+  {
+   "week": "2026-11-15",
+   "wins": 27,
+   "losses": 45,
+   "total": 72,
+   "winRate": "37.50"
+  },
+  {
+   "week": "2026-11-22",
+   "wins": 66,
+   "losses": 71,
+   "total": 137,
+   "winRate": "48.18"
+  },
+  {
+   "week": "2026-11-29",
+   "wins": 29,
+   "losses": 36,
+   "total": 65,
+   "winRate": "44.62"
+  }
+ ],
+ "listes_recentes": [
+  {
+   "playerName": "Jarred Lohse",
+   "playerUid": "4fd51f33e2acf29b94",
+   "eventName": "12th annual Perth GT - Obsec",
+   "eventUid": "abefcdae2beed99f1d",
+   "numberOfPlayers": 62,
+   "numberOfRounds": 6,
+   "wins": 5,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Helhunt Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-11-28"
+  },
+  {
+   "playerName": "Morgan Smerek",
+   "playerUid": "e65c26b8e7f93acbe3",
+   "eventName": "Commader Farsight's Christmas 2026",
+   "eventUid": "e01e1963f505c5bc1e",
+   "numberOfPlayers": 29,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-11-28"
+  },
+  {
+   "playerName": "simon clayton",
+   "playerUid": "fed1465ea807bed55f",
+   "eventName": "Hobby Henchmen Nov GT",
+   "eventUid": "d6f0bc0f0c4e9f1d15",
+   "numberOfPlayers": 22,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-11-28"
+  },
+  {
+   "playerName": "Wallace O’Donnell",
+   "playerUid": "2f506e2179b4f8f898",
+   "eventName": "Warhammer 40,000 Grand Tournament: Warhammer Open Atlanta",
+   "eventUid": "7b378c80d0b5063bb1",
+   "numberOfPlayers": 175,
+   "numberOfRounds": 8,
+   "wins": 7,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Helhunt Lance | Iconoclast Fiefdom",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-20"
+  },
+  {
+   "playerName": "Shane Porter",
+   "playerUid": "4002d9ac954a3e6630",
+   "eventName": "Broadsword Wargaming 40K Seasonal Major X",
+   "eventUid": "b233c417a6384628fe",
+   "numberOfPlayers": 99,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Ratnu Vaidya",
+   "playerUid": "e3a77aa673beb47dc9",
+   "eventName": "Caledonian Carnage Autumn GT",
+   "eventUid": "e6ae6aac880850991f",
+   "numberOfPlayers": 27,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Infernal Lance",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "simon clayton",
+   "playerUid": "fed1465ea807bed55f",
+   "eventName": "NO QUARTER VIII - 2000 Point 40k Event",
+   "eventUid": "bc1ca8b89b2e450f49",
+   "numberOfPlayers": 18,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Merric Butler",
+   "playerUid": "ea61ecd517afe9f046",
+   "eventName": "Calling the Banners 2026",
+   "eventUid": "ec72160fd4efaf7d15",
+   "numberOfPlayers": 67,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-10-30"
+  },
+  {
+   "playerName": "Sean Reynolds",
+   "playerUid": "05d8e790e2cf940a4e",
+   "eventName": "Halloween Havoc",
+   "eventUid": "a90de724a1c0041d26",
+   "numberOfPlayers": 18,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Infernal Lance",
+   "disposition": "Priority Assets",
+   "startDate": "2026-10-31"
+  },
+  {
+   "playerName": "Gavens Erwan",
+   "playerUid": "15d4dd21505d7dd724",
+   "eventName": "Paris Wargame Expo 2 - Solo 40K",
+   "eventUid": "c0dcf8fb846148ad91",
+   "numberOfPlayers": 221,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Infernal Lance",
+   "disposition": "Priority Assets",
+   "startDate": "2026-10-17"
+  },
+  {
+   "playerName": "Ryan Toddie",
+   "playerUid": "9fdbfdc9cbc5372e83",
+   "eventName": "Ratcon 2026",
+   "eventUid": "5b23ea4c6c026545ad",
+   "numberOfPlayers": 94,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-10-16"
+  },
+  {
+   "playerName": "Adam Davison",
+   "playerUid": "b6022bb6763d0e5264",
+   "eventName": "Auspicious End Game",
+   "eventUid": "c78f6f0985b99a063e",
+   "numberOfPlayers": 24,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Infernal Lance",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-10-16"
+  },
+  {
+   "playerName": "Niklas Nies",
+   "playerUid": "0a415cc288e7244eec",
+   "eventName": "2.Ruhrpott War",
+   "eventUid": "544b7f28f9fad3ef91",
+   "numberOfPlayers": 18,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-10-10"
+  },
+  {
+   "playerName": "Derek Swift",
+   "playerUid": "adbd60eec794dcc4be",
+   "eventName": "BZU 40K 2026",
+   "eventUid": "b5306acfabc2222445",
+   "numberOfPlayers": 48,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-10-10"
+  },
+  {
+   "playerName": "Jonathon Hefner",
+   "playerUid": "909a62cf818edb3d70",
+   "eventName": "Call to Arms Hosted by Away Games",
+   "eventUid": "2aa3c937932ca306da",
+   "numberOfPlayers": 44,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-10-10"
+  },
+  {
+   "playerName": "Peter Duff",
+   "playerUid": "de5717cf7823bf177c",
+   "eventName": "Da Summer Waaagh",
+   "eventUid": "368ddd9e2f176bc809",
+   "numberOfPlayers": 42,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-10-10"
+  },
+  {
+   "playerName": "Alexander Mortensen",
+   "playerUid": "cafcf8a7fe0aaf9c6d",
+   "eventName": "Roskilde Tabletop Gathering - 40k GT",
+   "eventUid": "effce4038e0699b30b",
+   "numberOfPlayers": 30,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-10-10"
+  },
+  {
+   "playerName": "Kade Smrecek",
+   "playerUid": "60c0c147e0b24a4e77",
+   "eventName": "LVO 2026 - Warhammer 40k Championships - Las Vegas Open",
+   "eventUid": "1f5cf8ab5f28571388",
+   "numberOfPlayers": 652,
+   "numberOfRounds": 10,
+   "wins": 6,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-10-02"
+  },
+  {
+   "playerName": "Jonathan Talbot",
+   "playerUid": "61747a65f1c76d2223",
+   "eventName": "Willen Games Warhammer 40,000 October GT",
+   "eventUid": "54eaa4344ab80a6b06",
+   "numberOfPlayers": 21,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-10-03"
+  },
+  {
+   "playerName": "Soki Berisha",
+   "playerUid": "305b0b9ddd7bd2fb0f",
+   "eventName": "The London Grand Tournament - 40k Main Event (LGT 40k GT)",
+   "eventUid": "4848688a4a9990005c",
+   "numberOfPlayers": 1049,
+   "numberOfRounds": 10,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-09-25"
+  },
+  {
+   "playerName": "Alex Lomax",
+   "playerUid": "881fb810ee22febb83",
+   "eventName": "The London Grand Tournament - 40k Main Event (LGT 40k GT)",
+   "eventUid": "4848688a4a9990005c",
+   "numberOfPlayers": 1049,
+   "numberOfRounds": 10,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-09-25"
+  },
+  {
+   "playerName": "Benoit Bonachera",
+   "playerUid": "c5c793e6e162982ac4",
+   "eventName": "Grand Pitounerie 2 Open 40k de Loire Atlantique",
+   "eventUid": "1bc469b11620503166",
+   "numberOfPlayers": 86,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-09-26"
+  },
+  {
+   "playerName": "Joe Shi",
+   "playerUid": "de0370acf90a61499d",
+   "eventName": "STC 40K GT - September 2026",
+   "eventUid": "993c054db471e973d1",
+   "numberOfPlayers": 32,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-09-26"
+  },
+  {
+   "playerName": "Brent Mooney",
+   "playerUid": "13d05d59973f84f753",
+   "eventName": "Vortex VFT GT  Sept 19-20",
+   "eventUid": "da7874e6f2b6308f49",
+   "numberOfPlayers": 52,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-09-19"
+  },
+  {
+   "playerName": "Kenneth Mackenzie",
+   "playerUid": "091f96f05ae5ea68dc",
+   "eventName": "Doonhamer Open 2026",
+   "eventUid": "5574f042700b973dda",
+   "numberOfPlayers": 124,
+   "numberOfRounds": 7,
+   "wins": 5,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Houndpack Lance | Hunting Warpack",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-09-12"
+  }
+ ],
+ "listes_total_site": 40
+}
