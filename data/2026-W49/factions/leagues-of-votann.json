@@ -1,0 +1,1088 @@
+{
+ "nom": "Leagues of Votann",
+ "slug": "leagues-of-votann",
+ "periode": {
+  "wins": 150,
+  "losses": 157,
+  "total": 307,
+  "winRate": "48.86"
+ },
+ "joueurs": 50,
+ "invaincus": 0,
+ "x1": 5,
+ "victoires_tournoi": 0,
+ "sur_representation": "1.71",
+ "dispositions": {
+  "Disruption": 2,
+  "Priority Assets": 35,
+  "Purge the Foe": 3,
+  "Reconnaissance": 8,
+  "Take and Hold": 2
+ },
+ "combinaisons": [
+  {
+   "detachment": "Hearthguard Covenant | Needgaârd Oathband",
+   "players": 30,
+   "fieldPercent": 60,
+   "wins": 91,
+   "losses": 93,
+   "total": 184,
+   "winRate": "49.46"
+  },
+  {
+   "detachment": "Farseekers | Needgaârd Oathband",
+   "players": 5,
+   "fieldPercent": 10,
+   "wins": 13,
+   "losses": 16,
+   "total": 29,
+   "winRate": "44.83"
+  },
+  {
+   "detachment": "Dêlve Assault Shift | Hearthguard Covenant",
+   "players": 4,
+   "fieldPercent": 8,
+   "wins": 17,
+   "losses": 13,
+   "total": 30,
+   "winRate": "56.67"
+  },
+  {
+   "detachment": "Hearthguard Covenant | Mercenary Oathband",
+   "players": 3,
+   "fieldPercent": 6,
+   "wins": 9,
+   "losses": 9,
+   "total": 18,
+   "winRate": "50.00"
+  },
+  {
+   "detachment": "Farseekers | Mercenary Oathband",
+   "players": 2,
+   "fieldPercent": 4,
+   "wins": 3,
+   "losses": 7,
+   "total": 10,
+   "winRate": "30.00"
+  },
+  {
+   "detachment": "Hearthband",
+   "players": 2,
+   "fieldPercent": 4,
+   "wins": 6,
+   "losses": 7,
+   "total": 13,
+   "winRate": "46.15"
+  },
+  {
+   "detachment": "Armoured Trailblazers | Brandfast Oathband",
+   "players": 1,
+   "fieldPercent": 2,
+   "wins": 3,
+   "losses": 2,
+   "total": 5,
+   "winRate": "60.00"
+  },
+  {
+   "detachment": "Armoured Trailblazers | Farseekers | Hearthguard Covenant",
+   "players": 1,
+   "fieldPercent": 2,
+   "wins": 3,
+   "losses": 5,
+   "total": 8,
+   "winRate": "37.50"
+  },
+  {
+   "detachment": "Armoured Trailblazers | Needgaârd Oathband",
+   "players": 1,
+   "fieldPercent": 2,
+   "wins": 5,
+   "losses": 2,
+   "total": 7,
+   "winRate": "71.43"
+  },
+  {
+   "detachment": "Dêlve Assault Shift | Farseekers",
+   "players": 1,
+   "fieldPercent": 2,
+   "wins": 0,
+   "losses": 3,
+   "total": 3,
+   "winRate": "0.00"
+  }
+ ],
+ "adversaires": [
+  {
+   "opponentFaction": "Adepta Sororitas",
+   "wins": 4,
+   "losses": 5,
+   "total": 9,
+   "winRate": "44.44",
+   "avgDifferential": -9.777777777777779,
+   "differentialGames": 9,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 5,
+    "total": 7,
+    "winRate": "28.57",
+    "avgDifferential": -18.571428571428573,
+    "differentialGames": 7
+   }
+  },
+  {
+   "opponentFaction": "Adeptus Custodes",
+   "wins": 11,
+   "losses": 13,
+   "total": 24,
+   "winRate": "45.83",
+   "avgDifferential": -0.875,
+   "differentialGames": 24,
+   "goingFirst": {
+    "wins": 5,
+    "losses": 10,
+    "total": 15,
+    "winRate": "33.33",
+    "avgDifferential": -8,
+    "differentialGames": 15
+   }
+  },
+  {
+   "opponentFaction": "Adeptus Mechanicus",
+   "wins": 7,
+   "losses": 3,
+   "total": 10,
+   "winRate": "70.00",
+   "avgDifferential": -1.1,
+   "differentialGames": 10,
+   "goingFirst": {
+    "wins": 3,
+    "losses": 1,
+    "total": 4,
+    "winRate": "75.00",
+    "avgDifferential": 7.75,
+    "differentialGames": 4
+   }
+  },
+  {
+   "opponentFaction": "Aeldari",
+   "wins": 2,
+   "losses": 9,
+   "total": 11,
+   "winRate": "18.18",
+   "avgDifferential": -12.272727272727273,
+   "differentialGames": 11,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 4,
+    "total": 4,
+    "winRate": "0.00",
+    "avgDifferential": -11.25,
+    "differentialGames": 4
+   }
+  },
+  {
+   "opponentFaction": "Black Templars",
+   "wins": 2,
+   "losses": 4,
+   "total": 6,
+   "winRate": "33.33",
+   "avgDifferential": -11.666666666666666,
+   "differentialGames": 6,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 2,
+    "total": 3,
+    "winRate": "33.33",
+    "avgDifferential": -6,
+    "differentialGames": 3
+   }
+  },
+  {
+   "opponentFaction": "Blood Angels",
+   "wins": 2,
+   "losses": 4,
+   "total": 6,
+   "winRate": "33.33",
+   "avgDifferential": -28.833333333333332,
+   "differentialGames": 6,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  },
+  {
+   "opponentFaction": "Chaos Daemons",
+   "wins": 3,
+   "losses": 4,
+   "total": 7,
+   "winRate": "42.86",
+   "avgDifferential": -7.714285714285714,
+   "differentialGames": 7,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 3,
+    "total": 5,
+    "winRate": "40.00",
+    "avgDifferential": -5,
+    "differentialGames": 5
+   }
+  },
+  {
+   "opponentFaction": "Chaos Knights",
+   "wins": 3,
+   "losses": 1,
+   "total": 4,
+   "winRate": "75.00",
+   "avgDifferential": 14.5,
+   "differentialGames": 4,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 0,
+    "total": 2,
+    "winRate": "100.00",
+    "avgDifferential": 46,
+    "differentialGames": 2
+   }
+  },
+  {
+   "opponentFaction": "Chaos Space Marines",
+   "wins": 13,
+   "losses": 7,
+   "total": 20,
+   "winRate": "65.00",
+   "avgDifferential": 2.1,
+   "differentialGames": 20,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 5,
+    "total": 9,
+    "winRate": "44.44",
+    "avgDifferential": -8.666666666666666,
+    "differentialGames": 9
+   }
+  },
+  {
+   "opponentFaction": "Dark Angels",
+   "wins": 11,
+   "losses": 12,
+   "total": 23,
+   "winRate": "47.83",
+   "avgDifferential": -6.913043478260869,
+   "differentialGames": 23,
+   "goingFirst": {
+    "wins": 6,
+    "losses": 4,
+    "total": 10,
+    "winRate": "60.00",
+    "avgDifferential": 9.6,
+    "differentialGames": 10
+   }
+  },
+  {
+   "opponentFaction": "Death Guard",
+   "wins": 8,
+   "losses": 4,
+   "total": 12,
+   "winRate": "66.67",
+   "avgDifferential": 3.4166666666666665,
+   "differentialGames": 12,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 2,
+    "total": 6,
+    "winRate": "66.67",
+    "avgDifferential": 5.333333333333333,
+    "differentialGames": 6
+   }
+  },
+  {
+   "opponentFaction": "Drukhari",
+   "wins": 1,
+   "losses": 3,
+   "total": 4,
+   "winRate": "25.00",
+   "avgDifferential": -16.5,
+   "differentialGames": 4,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 2,
+    "total": 3,
+    "winRate": "33.33",
+    "avgDifferential": -17.333333333333332,
+    "differentialGames": 3
+   }
+  },
+  {
+   "opponentFaction": "Emperor's Children",
+   "wins": 6,
+   "losses": 2,
+   "total": 8,
+   "winRate": "75.00",
+   "avgDifferential": 22.375,
+   "differentialGames": 8,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 0,
+    "total": 4,
+    "winRate": "100.00",
+    "avgDifferential": 45,
+    "differentialGames": 4
+   }
+  },
+  {
+   "opponentFaction": "Genestealer Cult",
+   "wins": 1,
+   "losses": 1,
+   "total": 2,
+   "winRate": "50.00",
+   "avgDifferential": -9.5,
+   "differentialGames": 2,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -27,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Grey Knights",
+   "wins": 1,
+   "losses": 4,
+   "total": 5,
+   "winRate": "20.00",
+   "avgDifferential": -20.4,
+   "differentialGames": 5,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  },
+  {
+   "opponentFaction": "Imperial Knights",
+   "wins": 4,
+   "losses": 2,
+   "total": 6,
+   "winRate": "66.67",
+   "avgDifferential": 19.166666666666668,
+   "differentialGames": 6,
+   "goingFirst": {
+    "wins": 3,
+    "losses": 2,
+    "total": 5,
+    "winRate": "60.00",
+    "avgDifferential": 20.2,
+    "differentialGames": 5
+   }
+  },
+  {
+   "opponentFaction": "Necrons",
+   "wins": 11,
+   "losses": 15,
+   "total": 26,
+   "winRate": "42.31",
+   "avgDifferential": -4.6923076923076925,
+   "differentialGames": 26,
+   "goingFirst": {
+    "wins": 3,
+    "losses": 5,
+    "total": 8,
+    "winRate": "37.50",
+    "avgDifferential": -5.5,
+    "differentialGames": 8
+   }
+  },
+  {
+   "opponentFaction": "Orks",
+   "wins": 6,
+   "losses": 11,
+   "total": 17,
+   "winRate": "35.29",
+   "avgDifferential": -14.470588235294118,
+   "differentialGames": 17,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 6,
+    "total": 10,
+    "winRate": "40.00",
+    "avgDifferential": -18.2,
+    "differentialGames": 10
+   }
+  },
+  {
+   "opponentFaction": "Space Marines (Astartes)",
+   "wins": 21,
+   "losses": 20,
+   "total": 41,
+   "winRate": "51.22",
+   "avgDifferential": -3.951219512195122,
+   "differentialGames": 41,
+   "goingFirst": {
+    "wins": 12,
+    "losses": 12,
+    "total": 24,
+    "winRate": "50.00",
+    "avgDifferential": -3.125,
+    "differentialGames": 24
+   }
+  },
+  {
+   "opponentFaction": "Space Wolves",
+   "wins": 5,
+   "losses": 9,
+   "total": 14,
+   "winRate": "35.71",
+   "avgDifferential": -6.571428571428571,
+   "differentialGames": 14,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 7,
+    "total": 8,
+    "winRate": "12.50",
+    "avgDifferential": -15.25,
+    "differentialGames": 8
+   }
+  },
+  {
+   "opponentFaction": "T'au Empire",
+   "wins": 3,
+   "losses": 8,
+   "total": 11,
+   "winRate": "27.27",
+   "avgDifferential": -7.454545454545454,
+   "differentialGames": 11,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 3,
+    "total": 4,
+    "winRate": "25.00",
+    "avgDifferential": 6.75,
+    "differentialGames": 4
+   }
+  },
+  {
+   "opponentFaction": "Thousand Sons",
+   "wins": 3,
+   "losses": 1,
+   "total": 4,
+   "winRate": "75.00",
+   "avgDifferential": 14.75,
+   "differentialGames": 4,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 1,
+    "total": 2,
+    "winRate": "50.00",
+    "avgDifferential": 25.5,
+    "differentialGames": 2
+   }
+  },
+  {
+   "opponentFaction": "Tyranids",
+   "wins": 11,
+   "losses": 7,
+   "total": 18,
+   "winRate": "61.11",
+   "avgDifferential": -4.722222222222222,
+   "differentialGames": 18,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 3,
+    "total": 7,
+    "winRate": "57.14",
+    "avgDifferential": -6.714285714285714,
+    "differentialGames": 7
+   }
+  },
+  {
+   "opponentFaction": "World Eaters",
+   "wins": 11,
+   "losses": 6,
+   "total": 17,
+   "winRate": "64.71",
+   "avgDifferential": -1.0588235294117647,
+   "differentialGames": 17,
+   "goingFirst": {
+    "wins": 7,
+    "losses": 1,
+    "total": 8,
+    "winRate": "87.50",
+    "avgDifferential": 18.875,
+    "differentialGames": 8
+   }
+  },
+  {
+   "opponentFaction": "Astra Militarum",
+   "wins": 0,
+   "losses": 1,
+   "total": 1,
+   "winRate": "0.00",
+   "avgDifferential": -28,
+   "differentialGames": 1,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -28,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Deathwatch",
+   "wins": 0,
+   "losses": 1,
+   "total": 1,
+   "winRate": "0.00",
+   "avgDifferential": -25,
+   "differentialGames": 1,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -25,
+    "differentialGames": 1
+   }
+  }
+ ],
+ "tendance": [
+  {
+   "week": "2026-06-21",
+   "wins": 5,
+   "losses": 0,
+   "total": 5,
+   "winRate": "100.00"
+  },
+  {
+   "week": "2026-06-28",
+   "wins": 32,
+   "losses": 29,
+   "total": 61,
+   "winRate": "52.46"
+  },
+  {
+   "week": "2026-07-05",
+   "wins": 75,
+   "losses": 73,
+   "total": 148,
+   "winRate": "50.68"
+  },
+  {
+   "week": "2026-07-12",
+   "wins": 90,
+   "losses": 102,
+   "total": 192,
+   "winRate": "46.88"
+  },
+  {
+   "week": "2026-07-19",
+   "wins": 145,
+   "losses": 106,
+   "total": 251,
+   "winRate": "57.77"
+  },
+  {
+   "week": "2026-07-26",
+   "wins": 93,
+   "losses": 98,
+   "total": 191,
+   "winRate": "48.69"
+  },
+  {
+   "week": "2026-08-02",
+   "wins": 135,
+   "losses": 99,
+   "total": 234,
+   "winRate": "57.69"
+  },
+  {
+   "week": "2026-08-09",
+   "wins": 62,
+   "losses": 45,
+   "total": 107,
+   "winRate": "57.94"
+  },
+  {
+   "week": "2026-08-16",
+   "wins": 181,
+   "losses": 161,
+   "total": 342,
+   "winRate": "52.92"
+  },
+  {
+   "week": "2026-08-23",
+   "wins": 64,
+   "losses": 70,
+   "total": 134,
+   "winRate": "47.76"
+  },
+  {
+   "week": "2026-08-30",
+   "wins": 125,
+   "losses": 109,
+   "total": 234,
+   "winRate": "53.42"
+  },
+  {
+   "week": "2026-09-06",
+   "wins": 118,
+   "losses": 116,
+   "total": 234,
+   "winRate": "50.43"
+  },
+  {
+   "week": "2026-09-13",
+   "wins": 127,
+   "losses": 96,
+   "total": 223,
+   "winRate": "56.95"
+  },
+  {
+   "week": "2026-09-20",
+   "wins": 77,
+   "losses": 63,
+   "total": 140,
+   "winRate": "55.00"
+  },
+  {
+   "week": "2026-09-27",
+   "wins": 155,
+   "losses": 154,
+   "total": 309,
+   "winRate": "50.16"
+  },
+  {
+   "week": "2026-10-04",
+   "wins": 105,
+   "losses": 104,
+   "total": 209,
+   "winRate": "50.24"
+  },
+  {
+   "week": "2026-10-11",
+   "wins": 109,
+   "losses": 90,
+   "total": 199,
+   "winRate": "54.77"
+  },
+  {
+   "week": "2026-10-18",
+   "wins": 129,
+   "losses": 110,
+   "total": 239,
+   "winRate": "53.97"
+  },
+  {
+   "week": "2026-10-25",
+   "wins": 77,
+   "losses": 86,
+   "total": 163,
+   "winRate": "47.24"
+  },
+  {
+   "week": "2026-11-01",
+   "wins": 3,
+   "losses": 5,
+   "total": 8,
+   "winRate": "37.50"
+  },
+  {
+   "week": "2026-11-08",
+   "wins": 118,
+   "losses": 105,
+   "total": 223,
+   "winRate": "52.91"
+  },
+  {
+   "week": "2026-11-15",
+   "wins": 43,
+   "losses": 58,
+   "total": 101,
+   "winRate": "42.57"
+  },
+  {
+   "week": "2026-11-22",
+   "wins": 93,
+   "losses": 85,
+   "total": 178,
+   "winRate": "52.25"
+  },
+  {
+   "week": "2026-11-29",
+   "wins": 31,
+   "losses": 29,
+   "total": 60,
+   "winRate": "51.67"
+  },
+  {
+   "week": "2026-12-06",
+   "wins": 150,
+   "losses": 157,
+   "total": 307,
+   "winRate": "48.86"
+  }
+ ],
+ "listes_recentes": [
+  {
+   "playerName": "William Pierce",
+   "playerUid": "77fdf3979adb80a84b",
+   "eventName": "THE BEDFORDSHIRE 40K SUPER MAJOR",
+   "eventUid": "3ab2300dc2f91b35b9",
+   "numberOfPlayers": 166,
+   "numberOfRounds": 7,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Needgaârd Oathband | Hearthguard Covenant",
+   "disposition": "Priority Assets",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "Connor Beattie",
+   "playerUid": "bc85c6906ab5e48a19",
+   "eventName": "THE BEDFORDSHIRE 40K SUPER MAJOR",
+   "eventUid": "3ab2300dc2f91b35b9",
+   "numberOfPlayers": 166,
+   "numberOfRounds": 7,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Hearthband",
+   "disposition": "Priority Assets",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "Justin Phillips",
+   "playerUid": "1789057fe2897207d9",
+   "eventName": "Iron Cage Winter Whammy 2026",
+   "eventUid": "a286c67a62fb42b7bd",
+   "numberOfPlayers": 42,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Needgaârd Oathband | Hearthguard Covenant",
+   "disposition": "Priority Assets",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "Jim 🔥🎲 Allan",
+   "playerUid": "efa8297440809d5843",
+   "eventName": "Dark Sphere GT - December",
+   "eventUid": "8635fa7ba44073a375",
+   "numberOfPlayers": 28,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Needgaârd Oathband | Hearthguard Covenant",
+   "disposition": "Priority Assets",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "Sebastian Ilfeldt",
+   "playerUid": "e69f107fc557c0c57b",
+   "eventName": "Dukkehammer GT II",
+   "eventUid": "06f4661df523ec04af",
+   "numberOfPlayers": 22,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Dêlve Assault Shift | Hearthguard Covenant",
+   "disposition": "Priority Assets",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "Stephan Rybold",
+   "playerUid": "05c27aadeb30d07b5b",
+   "eventName": "Canes Belli War ",
+   "eventUid": "e94f2c398dd2a93118",
+   "numberOfPlayers": 114,
+   "numberOfRounds": 6,
+   "wins": 5,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Hearthguard Covenant | Mercenary Oathband",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-20"
+  },
+  {
+   "playerName": "Tait D",
+   "playerUid": "1d2ce3c5fdca877d2c",
+   "eventName": "The Standoff 2026",
+   "eventUid": "1415d92f1e5857f7ac",
+   "numberOfPlayers": 87,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Needgaârd Oathband | Armoured Trailblazers",
+   "disposition": "Disruption",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Nathan Hoekstra",
+   "playerUid": "85fba8ce4e2b672160",
+   "eventName": "RenegadeOpen2026 - 40K GT",
+   "eventUid": "5c3190e4d790e3810a",
+   "numberOfPlayers": 84,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Needgaârd Oathband | Hearthguard Covenant",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Greg Chamberlain",
+   "playerUid": "ead8dd09238360e507",
+   "eventName": "Art of War UK Winter GT",
+   "eventUid": "21b1cfb27c87387d55",
+   "numberOfPlayers": 70,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Needgaârd Oathband | Hearthguard Covenant",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "David Clark",
+   "playerUid": "5e491f02eabe027166",
+   "eventName": "Nov 21-22 2026 Gopher GT",
+   "eventUid": "e9bd9ccc5580ca4d18",
+   "numberOfPlayers": 40,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Needgaârd Oathband | Farseekers",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Ryan Morris",
+   "playerUid": "77c3b755a32e8e76ae",
+   "eventName": "Nov 21-22 2026 Gopher GT",
+   "eventUid": "e9bd9ccc5580ca4d18",
+   "numberOfPlayers": 40,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Dêlve Assault Shift | Armoured Trailblazers",
+   "disposition": "Disruption",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Kyle O’Reilly",
+   "playerUid": "62777ec26ee8dbc6cc",
+   "eventName": "40k Iron Man",
+   "eventUid": "b8c850e0deb9d6df02",
+   "numberOfPlayers": 32,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Hearthguard Covenant | Mercenary Oathband",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Martin Niederstein",
+   "playerUid": "374de6ccf9dd2dca65",
+   "eventName": "40.Grotkicken",
+   "eventUid": "71ab2cf8b86bc5a733",
+   "numberOfPlayers": 30,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Hearthguard Covenant | Mercenary Oathband",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Daniel Turner",
+   "playerUid": "dc61f629b259998956",
+   "eventName": "Forgeyk 2026",
+   "eventUid": "85752f4c146021080e",
+   "numberOfPlayers": 20,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Needgaârd Oathband | Hearthguard Covenant",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Tim Schneider",
+   "playerUid": "92efb5e23ab0dfe1c2",
+   "eventName": "124. Bedburger Scheunenkloppen - Zweitagesturnier",
+   "eventUid": "a65930ba13ab2a3fd0",
+   "numberOfPlayers": 42,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Needgaârd Oathband | Hearthguard Covenant",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-07"
+  },
+  {
+   "playerName": "Kane Anderson",
+   "playerUid": "9f597ba017495d110c",
+   "eventName": "Atomic City Warzone 2026",
+   "eventUid": "aa766a91982d643eda",
+   "numberOfPlayers": 34,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Farseekers | Mercenary Oathband",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-07"
+  },
+  {
+   "playerName": "Franco Berti",
+   "playerUid": "0255e3a7d3066e80d8",
+   "eventName": "Torneo a Terni Adeptus Ternanus",
+   "eventUid": "325afd7d0761d7f51a",
+   "numberOfPlayers": 31,
+   "numberOfRounds": 6,
+   "wins": 5,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Needgaârd Oathband | Hearthguard Covenant",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-07"
+  },
+  {
+   "playerName": "James Ramsbottom",
+   "playerUid": "a92cf693baff4fed3d",
+   "eventName": "Team Stonehammer - The Gravel Pit '26",
+   "eventUid": "1e5498638410a770a4",
+   "numberOfPlayers": 56,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Needgaârd Oathband | Hearthguard Covenant",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-07"
+  },
+  {
+   "playerName": "Stephan Rybold",
+   "playerUid": "91933271bb038ef3fe",
+   "eventName": "124. Bedburger Scheunenkloppen - Zweitagesturnier",
+   "eventUid": "a65930ba13ab2a3fd0",
+   "numberOfPlayers": 42,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Hearthguard Covenant | Mercenary Oathband",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-07"
+  },
+  {
+   "playerName": "Ondřej Med",
+   "playerUid": "dd9f9631d18a17cc98",
+   "eventName": "40k Ogr Cubb Singles",
+   "eventUid": "86e5e0399580a8e8f6",
+   "numberOfPlayers": 50,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Needgaârd Oathband | Hearthguard Covenant",
+   "disposition": "Priority Assets",
+   "startDate": "2026-10-24"
+  },
+  {
+   "playerName": "Alex Najdek",
+   "playerUid": "0fb1aded565132da14",
+   "eventName": "Treasure Trove Games - Warhammer 40k Grim Harvest GT 2026",
+   "eventUid": "7cedbcd10a07438819",
+   "numberOfPlayers": 30,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Needgaârd Oathband | Hearthguard Covenant",
+   "disposition": "Priority Assets",
+   "startDate": "2026-10-24"
+  },
+  {
+   "playerName": "Hyun-Young Kim",
+   "playerUid": "06157cfcd8f21367b7",
+   "eventName": "CritCon26 40K GT",
+   "eventUid": "f0a1f6824aab56634c",
+   "numberOfPlayers": 19,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Needgaârd Oathband | Hearthguard Covenant",
+   "disposition": "Priority Assets",
+   "startDate": "2026-10-24"
+  },
+  {
+   "playerName": "Mathieu Clerc",
+   "playerUid": "bb0de91bce46849888",
+   "eventName": "Paris Wargame Expo 2 - Solo 40K",
+   "eventUid": "c0dcf8fb846148ad91",
+   "numberOfPlayers": 221,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Needgaârd Oathband | Farseekers",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-10-17"
+  },
+  {
+   "playerName": "Leonardo Vertuš",
+   "playerUid": "65fcdd59d8ebfe7417",
+   "eventName": "Alba GT 2026",
+   "eventUid": "cf04740b3b9b3d8e89",
+   "numberOfPlayers": 100,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Needgaârd Oathband | Hearthguard Covenant",
+   "disposition": "Priority Assets",
+   "startDate": "2026-10-17"
+  },
+  {
+   "playerName": "Ben Ashton",
+   "playerUid": "ba5afa6bc64259370a",
+   "eventName": "Ratcon 2026",
+   "eventUid": "5b23ea4c6c026545ad",
+   "numberOfPlayers": 94,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Dêlve Assault Shift | Hearthguard Covenant",
+   "disposition": "Priority Assets",
+   "startDate": "2026-10-16"
+  }
+ ],
+ "listes_total_site": 142
+}

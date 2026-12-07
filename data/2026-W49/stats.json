@@ -1,0 +1,932 @@
+{
+ "semaine": "2026-W49",
+ "releve_le": "2026-12-07T21:13+00:00",
+ "fenetre": {
+  "debut": "2026-12-03",
+  "fin": "2026-12-07",
+  "lue_sur_le_site": false
+ },
+ "tournois": [
+  {
+   "id": "ej81ECrIXoRh",
+   "eventUid": "95ce74e35a8b09d7aa",
+   "name": "Warhammer 40,000 - 2026 World Championships of Warhammer",
+   "country": "Spain",
+   "state": "CT",
+   "players": 1009,
+   "started": 1,
+   "ended": 1
+  },
+  {
+   "id": "TRZh954LwUMR",
+   "eventUid": "3ab2300dc2f91b35b9",
+   "name": "THE BEDFORDSHIRE 40K SUPER MAJOR",
+   "country": "United Kingdom",
+   "state": "England",
+   "players": 171,
+   "started": 1,
+   "ended": 1
+  },
+  {
+   "id": "VkUNQsWBtC2K",
+   "eventUid": "7bb8c7e9494b1cf6d3",
+   "name": "Merry Slaaneshmass 2026",
+   "country": "United States",
+   "state": "WA",
+   "players": 115,
+   "started": 1,
+   "ended": 1
+  },
+  {
+   "id": "8PQcPbHH050I",
+   "eventUid": "ee044efbb23cc8b84b",
+   "name": "Feliz Exterminatus V",
+   "country": "United States",
+   "state": "MO",
+   "players": 77,
+   "started": 1,
+   "ended": 1
+  },
+  {
+   "id": "MqBCIsqruVEu",
+   "eventUid": "cf6b9b5acb113a12b4",
+   "name": "Diamond Series GT - December 2026",
+   "country": "United States",
+   "state": "ID",
+   "players": 54,
+   "started": 1,
+   "ended": 1
+  },
+  {
+   "id": "AT8pMv2kkIA3",
+   "eventUid": "a286c67a62fb42b7bd",
+   "name": "Iron Cage Winter Whammy 2026",
+   "country": "United States",
+   "state": "TX",
+   "players": 50,
+   "started": 1,
+   "ended": 1
+  },
+  {
+   "id": "5JHzptDWWofL",
+   "eventUid": "522d717a4b554ed22c",
+   "name": "Warhound GT in December",
+   "country": "United States",
+   "state": "UT",
+   "players": 47,
+   "started": 1,
+   "ended": 1
+  },
+  {
+   "id": "OFfKdyQ9wiqB",
+   "eventUid": "e829bd7a7ed008bb81",
+   "name": "TEO Season Opener 2026-27",
+   "country": "United States",
+   "state": "KY",
+   "players": 44,
+   "started": 1,
+   "ended": 1
+  },
+  {
+   "id": "b94Y9RMgExMR",
+   "eventUid": "4f5d5e80d009595a12",
+   "name": "Fight Before Xmas '26",
+   "country": "New Zealand",
+   "state": "Wellington",
+   "players": 38,
+   "started": 1,
+   "ended": 1
+  },
+  {
+   "id": "mhq:fuseurs-furious-10eme-edition-2026-12-05",
+   "eventUid": "964665048cc1ef5172",
+   "name": "Fuseurs & Furious : 10ème édition",
+   "country": null,
+   "state": null,
+   "players": 34,
+   "started": 1,
+   "ended": 1
+  },
+  {
+   "id": "EbNfvtZHCyk8",
+   "eventUid": "1830c22444f8412810",
+   "name": "Bristol Crusaders Winter GT",
+   "country": "United Kingdom",
+   "state": "England",
+   "players": 32,
+   "started": 1,
+   "ended": 1
+  },
+  {
+   "id": "kepK5OOxsIVS",
+   "eventUid": "eb9ba2c8d4467c7f15",
+   "name": "Winter War Zone 40K GT 2026",
+   "country": "United Kingdom",
+   "state": "Northern Ireland",
+   "players": 30,
+   "started": 1,
+   "ended": 1
+  },
+  {
+   "id": "ysqG267Kn3Vm",
+   "eventUid": "8635fa7ba44073a375",
+   "name": "Dark Sphere GT - December",
+   "country": "United Kingdom",
+   "state": "England",
+   "players": 28,
+   "started": 1,
+   "ended": 1
+  },
+  {
+   "id": "3SKAwxi6HmXk",
+   "eventUid": "06f4661df523ec04af",
+   "name": "Dukkehammer GT II",
+   "country": "Denmark",
+   "state": null,
+   "players": 23,
+   "started": 1,
+   "ended": 1
+  },
+  {
+   "id": "v630YokqYa0w",
+   "eventUid": "a112a03273f4067737",
+   "name": "Gamers Paradise Warhammer 40k 1K Cash Tournament",
+   "country": "United States",
+   "state": "LA",
+   "players": 16,
+   "started": 1,
+   "ended": 1
+  }
+ ],
+ "tournois_en_cours": 0,
+ "factions": [
+  {
+   "faction": "Adepta Sororitas",
+   "wins": 195,
+   "losses": 187,
+   "total": 382,
+   "winRate": "51.05",
+   "players": 63,
+   "undefeated": 0,
+   "xMinus1": 6,
+   "top4": 4,
+   "eventWins": 0,
+   "overrep": "1.81"
+  },
+  {
+   "faction": "Adeptus Custodes",
+   "wins": 428,
+   "losses": 477,
+   "total": 905,
+   "winRate": "47.29",
+   "players": 154,
+   "undefeated": 0,
+   "xMinus1": 7,
+   "top4": 3,
+   "eventWins": 0,
+   "overrep": "0.55"
+  },
+  {
+   "faction": "Adeptus Mechanicus",
+   "wins": 176,
+   "losses": 184,
+   "total": 360,
+   "winRate": "48.89",
+   "players": 55,
+   "undefeated": 1,
+   "xMinus1": 2,
+   "top4": 1,
+   "eventWins": 1,
+   "overrep": "0.52"
+  },
+  {
+   "faction": "Aeldari",
+   "wins": 136,
+   "losses": 133,
+   "total": 269,
+   "winRate": "50.56",
+   "players": 42,
+   "undefeated": 1,
+   "xMinus1": 5,
+   "top4": 4,
+   "eventWins": 1,
+   "overrep": "2.71"
+  },
+  {
+   "faction": "Astra Militarum",
+   "wins": 56,
+   "losses": 72,
+   "total": 128,
+   "winRate": "43.75",
+   "players": 20,
+   "undefeated": 0,
+   "xMinus1": 1,
+   "top4": 0,
+   "eventWins": 0,
+   "overrep": "0.00"
+  },
+  {
+   "faction": "Black Templars",
+   "wins": 80,
+   "losses": 92,
+   "total": 172,
+   "winRate": "46.51",
+   "players": 27,
+   "undefeated": 0,
+   "xMinus1": 0,
+   "top4": 0,
+   "eventWins": 0,
+   "overrep": "0.00"
+  },
+  {
+   "faction": "Blood Angels",
+   "wins": 164,
+   "losses": 132,
+   "total": 296,
+   "winRate": "55.41",
+   "players": 54,
+   "undefeated": 3,
+   "xMinus1": 6,
+   "top4": 3,
+   "eventWins": 1,
+   "overrep": "1.58"
+  },
+  {
+   "faction": "Chaos Daemons",
+   "wins": 108,
+   "losses": 119,
+   "total": 227,
+   "winRate": "47.58",
+   "players": 40,
+   "undefeated": 0,
+   "xMinus1": 2,
+   "top4": 1,
+   "eventWins": 0,
+   "overrep": "0.71"
+  },
+  {
+   "faction": "Chaos Knights",
+   "wins": 45,
+   "losses": 71,
+   "total": 116,
+   "winRate": "38.79",
+   "players": 20,
+   "undefeated": 0,
+   "xMinus1": 2,
+   "top4": 2,
+   "eventWins": 0,
+   "overrep": "2.84"
+  },
+  {
+   "faction": "Chaos Space Marines",
+   "wins": 144,
+   "losses": 222,
+   "total": 366,
+   "winRate": "39.34",
+   "players": 62,
+   "undefeated": 0,
+   "xMinus1": 0,
+   "top4": 0,
+   "eventWins": 0,
+   "overrep": "0.00"
+  },
+  {
+   "faction": "Dark Angels",
+   "wins": 375,
+   "losses": 272,
+   "total": 647,
+   "winRate": "57.96",
+   "players": 105,
+   "undefeated": 3,
+   "xMinus1": 13,
+   "top4": 9,
+   "eventWins": 3,
+   "overrep": "2.44"
+  },
+  {
+   "faction": "Death Guard",
+   "wins": 279,
+   "losses": 289,
+   "total": 568,
+   "winRate": "49.12",
+   "players": 95,
+   "undefeated": 0,
+   "xMinus1": 5,
+   "top4": 4,
+   "eventWins": 0,
+   "overrep": "1.20"
+  },
+  {
+   "faction": "Deathwatch",
+   "wins": 24,
+   "losses": 24,
+   "total": 48,
+   "winRate": "50.00",
+   "players": 7,
+   "undefeated": 0,
+   "xMinus1": 1,
+   "top4": 0,
+   "eventWins": 0,
+   "overrep": "0.00"
+  },
+  {
+   "faction": "Drukhari",
+   "wins": 50,
+   "losses": 67,
+   "total": 117,
+   "winRate": "42.74",
+   "players": 21,
+   "undefeated": 0,
+   "xMinus1": 0,
+   "top4": 0,
+   "eventWins": 0,
+   "overrep": "0.00"
+  },
+  {
+   "faction": "Emperor's Children",
+   "wins": 82,
+   "losses": 143,
+   "total": 225,
+   "winRate": "36.44",
+   "players": 39,
+   "undefeated": 0,
+   "xMinus1": 0,
+   "top4": 0,
+   "eventWins": 0,
+   "overrep": "0.00"
+  },
+  {
+   "faction": "Genestealer Cult",
+   "wins": 44,
+   "losses": 56,
+   "total": 100,
+   "winRate": "44.00",
+   "players": 16,
+   "undefeated": 0,
+   "xMinus1": 1,
+   "top4": 0,
+   "eventWins": 0,
+   "overrep": "0.00"
+  },
+  {
+   "faction": "Grey Knights",
+   "wins": 97,
+   "losses": 101,
+   "total": 198,
+   "winRate": "48.99",
+   "players": 28,
+   "undefeated": 0,
+   "xMinus1": 1,
+   "top4": 0,
+   "eventWins": 0,
+   "overrep": "0.00"
+  },
+  {
+   "faction": "Imperial Agents",
+   "wins": 3,
+   "losses": 9,
+   "total": 12,
+   "winRate": "25.00",
+   "players": 2,
+   "undefeated": 0,
+   "xMinus1": 0,
+   "top4": 0,
+   "eventWins": 0,
+   "overrep": "0.00"
+  },
+  {
+   "faction": "Imperial Knights",
+   "wins": 84,
+   "losses": 91,
+   "total": 175,
+   "winRate": "48.00",
+   "players": 28,
+   "undefeated": 1,
+   "xMinus1": 1,
+   "top4": 2,
+   "eventWins": 1,
+   "overrep": "2.03"
+  },
+  {
+   "faction": "Leagues of Votann",
+   "wins": 150,
+   "losses": 157,
+   "total": 307,
+   "winRate": "48.86",
+   "players": 50,
+   "undefeated": 0,
+   "xMinus1": 5,
+   "top4": 3,
+   "eventWins": 0,
+   "overrep": "1.71"
+  },
+  {
+   "faction": "Necrons",
+   "wins": 278,
+   "losses": 285,
+   "total": 563,
+   "winRate": "49.38",
+   "players": 95,
+   "undefeated": 1,
+   "xMinus1": 5,
+   "top4": 2,
+   "eventWins": 1,
+   "overrep": "0.60"
+  },
+  {
+   "faction": "Orks",
+   "wins": 406,
+   "losses": 340,
+   "total": 746,
+   "winRate": "54.42",
+   "players": 124,
+   "undefeated": 3,
+   "xMinus1": 12,
+   "top4": 5,
+   "eventWins": 3,
+   "overrep": "1.15"
+  },
+  {
+   "faction": "Space Marines",
+   "wins": 683,
+   "losses": 446,
+   "total": 1129,
+   "winRate": "60.50",
+   "players": 199,
+   "undefeated": 5,
+   "xMinus1": 24,
+   "top4": 10,
+   "eventWins": 3,
+   "overrep": "1.43"
+  },
+  {
+   "faction": "Space Wolves",
+   "wins": 266,
+   "losses": 243,
+   "total": 509,
+   "winRate": "52.26",
+   "players": 78,
+   "undefeated": 0,
+   "xMinus1": 4,
+   "top4": 1,
+   "eventWins": 0,
+   "overrep": "0.36"
+  },
+  {
+   "faction": "T'au Empire",
+   "wins": 209,
+   "losses": 234,
+   "total": 443,
+   "winRate": "47.18",
+   "players": 72,
+   "undefeated": 0,
+   "xMinus1": 5,
+   "top4": 1,
+   "eventWins": 0,
+   "overrep": "0.40"
+  },
+  {
+   "faction": "Thousand Sons",
+   "wins": 55,
+   "losses": 100,
+   "total": 155,
+   "winRate": "35.48",
+   "players": 25,
+   "undefeated": 0,
+   "xMinus1": 1,
+   "top4": 0,
+   "eventWins": 0,
+   "overrep": "0.00"
+  },
+  {
+   "faction": "Tyranids",
+   "wins": 211,
+   "losses": 278,
+   "total": 489,
+   "winRate": "43.15",
+   "players": 85,
+   "undefeated": 0,
+   "xMinus1": 1,
+   "top4": 0,
+   "eventWins": 0,
+   "overrep": "0.00"
+  },
+  {
+   "faction": "World Eaters",
+   "wins": 307,
+   "losses": 311,
+   "total": 618,
+   "winRate": "49.68",
+   "players": 101,
+   "undefeated": 2,
+   "xMinus1": 9,
+   "top4": 5,
+   "eventWins": 1,
+   "overrep": "1.41"
+  }
+ ],
+ "dispositions": [
+  {
+   "disposition": "Disruption",
+   "wins": 176,
+   "losses": 216,
+   "total": 392,
+   "winRate": "44.90",
+   "players": 68
+  },
+  {
+   "disposition": "Priority Assets",
+   "wins": 923,
+   "losses": 1001,
+   "total": 1924,
+   "winRate": "47.97",
+   "players": 387
+  },
+  {
+   "disposition": "Purge the Foe",
+   "wins": 1136,
+   "losses": 979,
+   "total": 2115,
+   "winRate": "53.71",
+   "players": 483
+  },
+  {
+   "disposition": "Reconnaissance",
+   "wins": 387,
+   "losses": 478,
+   "total": 865,
+   "winRate": "44.74",
+   "players": 158
+  },
+  {
+   "disposition": "Take and Hold",
+   "wins": 1268,
+   "losses": 1216,
+   "total": 2484,
+   "winRate": "51.05",
+   "players": 614
+  }
+ ],
+ "matrice": [
+  {
+   "disposition": "Disruption",
+   "opponentDisposition": "Priority Assets",
+   "wins": 43,
+   "losses": 56,
+   "total": 99,
+   "winRate": "43.43",
+   "avgDifferential": -1.6767676767676767,
+   "differentialGames": 99,
+   "goingFirst": {
+    "wins": 20,
+    "losses": 26,
+    "total": 46,
+    "winRate": "43.48",
+    "avgDifferential": 4.804347826086956,
+    "differentialGames": 46
+   }
+  },
+  {
+   "disposition": "Disruption",
+   "opponentDisposition": "Purge the Foe",
+   "wins": 50,
+   "losses": 52,
+   "total": 102,
+   "winRate": "49.02",
+   "avgDifferential": -3.633663366336634,
+   "differentialGames": 101,
+   "goingFirst": {
+    "wins": 26,
+    "losses": 27,
+    "total": 53,
+    "winRate": "49.06",
+    "avgDifferential": 1.471698113207547,
+    "differentialGames": 53
+   }
+  },
+  {
+   "disposition": "Disruption",
+   "opponentDisposition": "Reconnaissance",
+   "wins": 14,
+   "losses": 21,
+   "total": 35,
+   "winRate": "40.00",
+   "avgDifferential": -11.942857142857143,
+   "differentialGames": 35,
+   "goingFirst": {
+    "wins": 5,
+    "losses": 13,
+    "total": 18,
+    "winRate": "27.78",
+    "avgDifferential": -14.5,
+    "differentialGames": 18
+   }
+  },
+  {
+   "disposition": "Disruption",
+   "opponentDisposition": "Take and Hold",
+   "wins": 69,
+   "losses": 87,
+   "total": 156,
+   "winRate": "44.23",
+   "avgDifferential": -4.019230769230769,
+   "differentialGames": 156,
+   "goingFirst": {
+    "wins": 36,
+    "losses": 37,
+    "total": 73,
+    "winRate": "49.32",
+    "avgDifferential": 1.4794520547945205,
+    "differentialGames": 73
+   }
+  },
+  {
+   "disposition": "Priority Assets",
+   "opponentDisposition": "Disruption",
+   "wins": 56,
+   "losses": 43,
+   "total": 99,
+   "winRate": "56.57",
+   "avgDifferential": 1.6767676767676767,
+   "differentialGames": 99,
+   "goingFirst": {
+    "wins": 29,
+    "losses": 23,
+    "total": 52,
+    "winRate": "55.77",
+    "avgDifferential": 6.5,
+    "differentialGames": 52
+   }
+  },
+  {
+   "disposition": "Priority Assets",
+   "opponentDisposition": "Purge the Foe",
+   "wins": 326,
+   "losses": 363,
+   "total": 689,
+   "winRate": "47.31",
+   "avgDifferential": -5.451378809869376,
+   "differentialGames": 689,
+   "goingFirst": {
+    "wins": 144,
+    "losses": 159,
+    "total": 303,
+    "winRate": "47.52",
+    "avgDifferential": -2.4917491749174916,
+    "differentialGames": 303
+   }
+  },
+  {
+   "disposition": "Priority Assets",
+   "opponentDisposition": "Reconnaissance",
+   "wins": 108,
+   "losses": 113,
+   "total": 221,
+   "winRate": "48.87",
+   "avgDifferential": 0.33031674208144796,
+   "differentialGames": 221,
+   "goingFirst": {
+    "wins": 55,
+    "losses": 57,
+    "total": 112,
+    "winRate": "49.11",
+    "avgDifferential": 4.214285714285714,
+    "differentialGames": 112
+   }
+  },
+  {
+   "disposition": "Priority Assets",
+   "opponentDisposition": "Take and Hold",
+   "wins": 433,
+   "losses": 482,
+   "total": 915,
+   "winRate": "47.32",
+   "avgDifferential": -2.6382513661202185,
+   "differentialGames": 915,
+   "goingFirst": {
+    "wins": 217,
+    "losses": 234,
+    "total": 451,
+    "winRate": "48.12",
+    "avgDifferential": 0.8381374722838137,
+    "differentialGames": 451
+   }
+  },
+  {
+   "disposition": "Purge the Foe",
+   "opponentDisposition": "Disruption",
+   "wins": 52,
+   "losses": 50,
+   "total": 102,
+   "winRate": "50.98",
+   "avgDifferential": 3.633663366336634,
+   "differentialGames": 101,
+   "goingFirst": {
+    "wins": 23,
+    "losses": 23,
+    "total": 46,
+    "winRate": "50.00",
+    "avgDifferential": 6.913043478260869,
+    "differentialGames": 46
+   }
+  },
+  {
+   "disposition": "Purge the Foe",
+   "opponentDisposition": "Priority Assets",
+   "wins": 363,
+   "losses": 326,
+   "total": 689,
+   "winRate": "52.69",
+   "avgDifferential": 5.451378809869376,
+   "differentialGames": 689,
+   "goingFirst": {
+    "wins": 199,
+    "losses": 172,
+    "total": 371,
+    "winRate": "53.64",
+    "avgDifferential": 8.54177897574124,
+    "differentialGames": 371
+   }
+  },
+  {
+   "disposition": "Purge the Foe",
+   "opponentDisposition": "Reconnaissance",
+   "wins": 152,
+   "losses": 108,
+   "total": 260,
+   "winRate": "58.46",
+   "avgDifferential": 7.4192307692307695,
+   "differentialGames": 260,
+   "goingFirst": {
+    "wins": 69,
+    "losses": 49,
+    "total": 118,
+    "winRate": "58.47",
+    "avgDifferential": 12.44915254237288,
+    "differentialGames": 118
+   }
+  },
+  {
+   "disposition": "Purge the Foe",
+   "opponentDisposition": "Take and Hold",
+   "wins": 569,
+   "losses": 495,
+   "total": 1064,
+   "winRate": "53.48",
+   "avgDifferential": 4.760828625235405,
+   "differentialGames": 1062,
+   "goingFirst": {
+    "wins": 292,
+    "losses": 246,
+    "total": 538,
+    "winRate": "54.28",
+    "avgDifferential": 7.182156133828996,
+    "differentialGames": 538
+   }
+  },
+  {
+   "disposition": "Reconnaissance",
+   "opponentDisposition": "Disruption",
+   "wins": 21,
+   "losses": 14,
+   "total": 35,
+   "winRate": "60.00",
+   "avgDifferential": 11.942857142857143,
+   "differentialGames": 35,
+   "goingFirst": {
+    "wins": 8,
+    "losses": 9,
+    "total": 17,
+    "winRate": "47.06",
+    "avgDifferential": 9.235294117647058,
+    "differentialGames": 17
+   }
+  },
+  {
+   "disposition": "Reconnaissance",
+   "opponentDisposition": "Priority Assets",
+   "wins": 113,
+   "losses": 108,
+   "total": 221,
+   "winRate": "51.13",
+   "avgDifferential": -0.33031674208144796,
+   "differentialGames": 221,
+   "goingFirst": {
+    "wins": 55,
+    "losses": 49,
+    "total": 104,
+    "winRate": "52.88",
+    "avgDifferential": 4.875,
+    "differentialGames": 104
+   }
+  },
+  {
+   "disposition": "Reconnaissance",
+   "opponentDisposition": "Purge the Foe",
+   "wins": 108,
+   "losses": 152,
+   "total": 260,
+   "winRate": "41.54",
+   "avgDifferential": -7.4192307692307695,
+   "differentialGames": 260,
+   "goingFirst": {
+    "wins": 56,
+    "losses": 80,
+    "total": 136,
+    "winRate": "41.18",
+    "avgDifferential": -3.3455882352941178,
+    "differentialGames": 136
+   }
+  },
+  {
+   "disposition": "Reconnaissance",
+   "opponentDisposition": "Take and Hold",
+   "wins": 145,
+   "losses": 204,
+   "total": 349,
+   "winRate": "41.55",
+   "avgDifferential": -7.140401146131805,
+   "differentialGames": 349,
+   "goingFirst": {
+    "wins": 67,
+    "losses": 95,
+    "total": 162,
+    "winRate": "41.36",
+    "avgDifferential": -4.716049382716049,
+    "differentialGames": 162
+   }
+  },
+  {
+   "disposition": "Take and Hold",
+   "opponentDisposition": "Disruption",
+   "wins": 87,
+   "losses": 69,
+   "total": 156,
+   "winRate": "55.77",
+   "avgDifferential": 4.019230769230769,
+   "differentialGames": 156,
+   "goingFirst": {
+    "wins": 48,
+    "losses": 33,
+    "total": 81,
+    "winRate": "59.26",
+    "avgDifferential": 8.419753086419753,
+    "differentialGames": 81
+   }
+  },
+  {
+   "disposition": "Take and Hold",
+   "opponentDisposition": "Priority Assets",
+   "wins": 482,
+   "losses": 433,
+   "total": 915,
+   "winRate": "52.68",
+   "avgDifferential": 2.6382513661202185,
+   "differentialGames": 915,
+   "goingFirst": {
+    "wins": 243,
+    "losses": 208,
+    "total": 451,
+    "winRate": "53.88",
+    "avgDifferential": 6.388026607538802,
+    "differentialGames": 451
+   }
+  },
+  {
+   "disposition": "Take and Hold",
+   "opponentDisposition": "Purge the Foe",
+   "wins": 495,
+   "losses": 569,
+   "total": 1064,
+   "winRate": "46.52",
+   "avgDifferential": -4.760828625235405,
+   "differentialGames": 1062,
+   "goingFirst": {
+    "wins": 238,
+    "losses": 269,
+    "total": 507,
+    "winRate": "46.94",
+    "avgDifferential": -2.037475345167653,
+    "differentialGames": 507
+   }
+  },
+  {
+   "disposition": "Take and Hold",
+   "opponentDisposition": "Reconnaissance",
+   "wins": 204,
+   "losses": 145,
+   "total": 349,
+   "winRate": "58.45",
+   "avgDifferential": 7.140401146131805,
+   "differentialGames": 349,
+   "goingFirst": {
+    "wins": 107,
+    "losses": 77,
+    "total": 184,
+    "winRate": "58.15",
+    "avgDifferential": 8.809782608695652,
+    "differentialGames": 184
+   }
+  }
+ ]
+}

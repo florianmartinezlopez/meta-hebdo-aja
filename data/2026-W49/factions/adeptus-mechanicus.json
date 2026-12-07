@@ -1,0 +1,1042 @@
+{
+ "nom": "Adeptus Mechanicus",
+ "slug": "adeptus-mechanicus",
+ "periode": {
+  "wins": 176,
+  "losses": 184,
+  "total": 360,
+  "winRate": "48.89"
+ },
+ "joueurs": 55,
+ "invaincus": 1,
+ "x1": 2,
+ "victoires_tournoi": 1,
+ "sur_representation": "0.52",
+ "dispositions": {
+  "Priority Assets": 11,
+  "Purge the Foe": 6,
+  "Reconnaissance": 1,
+  "Take and Hold": 37
+ },
+ "combinaisons": [
+  {
+   "detachment": "Cohort Cybernetica | Eradication Cohort",
+   "players": 37,
+   "fieldPercent": 67.27272727272727,
+   "wins": 116,
+   "losses": 120,
+   "total": 236,
+   "winRate": "49.15"
+  },
+  {
+   "detachment": "Cohort Cybernetica | Lords of the Forge",
+   "players": 14,
+   "fieldPercent": 25.454545454545453,
+   "wins": 52,
+   "losses": 49,
+   "total": 101,
+   "winRate": "51.49"
+  },
+  {
+   "detachment": "Cohort Cybernetica | Explorator Maniple",
+   "players": 2,
+   "fieldPercent": 3.6363636363636362,
+   "wins": 4,
+   "losses": 9,
+   "total": 13,
+   "winRate": "30.77"
+  },
+  {
+   "detachment": "Cohort Cybernetica | Rad-Zone Corps",
+   "players": 1,
+   "fieldPercent": 1.8181818181818181,
+   "wins": 2,
+   "losses": 3,
+   "total": 5,
+   "winRate": "40.00"
+  },
+  {
+   "detachment": "Cohort Cybernetica | Skitarii Hunter Cohort",
+   "players": 1,
+   "fieldPercent": 1.8181818181818181,
+   "wins": 2,
+   "losses": 3,
+   "total": 5,
+   "winRate": "40.00"
+  }
+ ],
+ "adversaires": [
+  {
+   "opponentFaction": "Adepta Sororitas",
+   "wins": 6,
+   "losses": 12,
+   "total": 18,
+   "winRate": "33.33",
+   "avgDifferential": -13.722222222222221,
+   "differentialGames": 18,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 9,
+    "total": 13,
+    "winRate": "30.77",
+    "avgDifferential": -16.923076923076923,
+    "differentialGames": 13
+   }
+  },
+  {
+   "opponentFaction": "Adeptus Custodes",
+   "wins": 21,
+   "losses": 18,
+   "total": 39,
+   "winRate": "53.85",
+   "avgDifferential": 1.7435897435897436,
+   "differentialGames": 39,
+   "goingFirst": {
+    "wins": 9,
+    "losses": 11,
+    "total": 20,
+    "winRate": "45.00",
+    "avgDifferential": -0.05,
+    "differentialGames": 20
+   }
+  },
+  {
+   "opponentFaction": "Aeldari",
+   "wins": 6,
+   "losses": 2,
+   "total": 8,
+   "winRate": "75.00",
+   "avgDifferential": 17.125,
+   "differentialGames": 8,
+   "goingFirst": {
+    "wins": 5,
+    "losses": 0,
+    "total": 5,
+    "winRate": "100.00",
+    "avgDifferential": 29.6,
+    "differentialGames": 5
+   }
+  },
+  {
+   "opponentFaction": "Astra Militarum",
+   "wins": 1,
+   "losses": 0,
+   "total": 1,
+   "winRate": "100.00",
+   "avgDifferential": 10,
+   "differentialGames": 1,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  },
+  {
+   "opponentFaction": "Black Templars",
+   "wins": 5,
+   "losses": 3,
+   "total": 8,
+   "winRate": "62.50",
+   "avgDifferential": 0.25,
+   "differentialGames": 8,
+   "goingFirst": {
+    "wins": 3,
+    "losses": 2,
+    "total": 5,
+    "winRate": "60.00",
+    "avgDifferential": 10.8,
+    "differentialGames": 5
+   }
+  },
+  {
+   "opponentFaction": "Blood Angels",
+   "wins": 4,
+   "losses": 2,
+   "total": 6,
+   "winRate": "66.67",
+   "avgDifferential": 11.666666666666666,
+   "differentialGames": 6,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 0,
+    "total": 2,
+    "winRate": "100.00",
+    "avgDifferential": 43.5,
+    "differentialGames": 2
+   }
+  },
+  {
+   "opponentFaction": "Chaos Daemons",
+   "wins": 5,
+   "losses": 2,
+   "total": 7,
+   "winRate": "71.43",
+   "avgDifferential": 12.142857142857142,
+   "differentialGames": 7,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 1,
+    "total": 3,
+    "winRate": "66.67",
+    "avgDifferential": 3,
+    "differentialGames": 3
+   }
+  },
+  {
+   "opponentFaction": "Chaos Knights",
+   "wins": 1,
+   "losses": 0,
+   "total": 1,
+   "winRate": "100.00",
+   "avgDifferential": 22,
+   "differentialGames": 1,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  },
+  {
+   "opponentFaction": "Chaos Space Marines",
+   "wins": 7,
+   "losses": 5,
+   "total": 12,
+   "winRate": "58.33",
+   "avgDifferential": 1.5,
+   "differentialGames": 12,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 2,
+    "total": 6,
+    "winRate": "66.67",
+    "avgDifferential": -0.8333333333333334,
+    "differentialGames": 6
+   }
+  },
+  {
+   "opponentFaction": "Dark Angels",
+   "wins": 9,
+   "losses": 13,
+   "total": 22,
+   "winRate": "40.91",
+   "avgDifferential": -14.454545454545455,
+   "differentialGames": 22,
+   "goingFirst": {
+    "wins": 6,
+    "losses": 8,
+    "total": 14,
+    "winRate": "42.86",
+    "avgDifferential": -10.785714285714286,
+    "differentialGames": 14
+   }
+  },
+  {
+   "opponentFaction": "Death Guard",
+   "wins": 8,
+   "losses": 13,
+   "total": 21,
+   "winRate": "38.10",
+   "avgDifferential": -7.761904761904762,
+   "differentialGames": 21,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 7,
+    "total": 11,
+    "winRate": "36.36",
+    "avgDifferential": -7.090909090909091,
+    "differentialGames": 11
+   }
+  },
+  {
+   "opponentFaction": "Deathwatch",
+   "wins": 1,
+   "losses": 1,
+   "total": 2,
+   "winRate": "50.00",
+   "avgDifferential": 11,
+   "differentialGames": 2,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 0,
+    "total": 1,
+    "winRate": "100.00",
+    "avgDifferential": 25,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Drukhari",
+   "wins": 2,
+   "losses": 1,
+   "total": 3,
+   "winRate": "66.67",
+   "avgDifferential": 18.666666666666668,
+   "differentialGames": 3,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -49,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Emperor's Children",
+   "wins": 3,
+   "losses": 1,
+   "total": 4,
+   "winRate": "75.00",
+   "avgDifferential": 7,
+   "differentialGames": 4,
+   "goingFirst": {
+    "wins": 1,
+    "losses": 0,
+    "total": 1,
+    "winRate": "100.00",
+    "avgDifferential": 66,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Genestealer Cult",
+   "wins": 3,
+   "losses": 0,
+   "total": 3,
+   "winRate": "100.00",
+   "avgDifferential": 31,
+   "differentialGames": 3,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  },
+  {
+   "opponentFaction": "Grey Knights",
+   "wins": 3,
+   "losses": 2,
+   "total": 5,
+   "winRate": "60.00",
+   "avgDifferential": 10.8,
+   "differentialGames": 5,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 1,
+    "total": 3,
+    "winRate": "66.67",
+    "avgDifferential": 25.666666666666668,
+    "differentialGames": 3
+   }
+  },
+  {
+   "opponentFaction": "Imperial Knights",
+   "wins": 1,
+   "losses": 1,
+   "total": 2,
+   "winRate": "50.00",
+   "avgDifferential": -9.5,
+   "differentialGames": 2,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 1,
+    "total": 1,
+    "winRate": "0.00",
+    "avgDifferential": -27,
+    "differentialGames": 1
+   }
+  },
+  {
+   "opponentFaction": "Leagues of Votann",
+   "wins": 3,
+   "losses": 7,
+   "total": 10,
+   "winRate": "30.00",
+   "avgDifferential": 1.1,
+   "differentialGames": 10,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 4,
+    "total": 6,
+    "winRate": "33.33",
+    "avgDifferential": 7,
+    "differentialGames": 6
+   }
+  },
+  {
+   "opponentFaction": "Necrons",
+   "wins": 11,
+   "losses": 8,
+   "total": 19,
+   "winRate": "57.89",
+   "avgDifferential": 0.47368421052631576,
+   "differentialGames": 19,
+   "goingFirst": {
+    "wins": 5,
+    "losses": 5,
+    "total": 10,
+    "winRate": "50.00",
+    "avgDifferential": -5,
+    "differentialGames": 10
+   }
+  },
+  {
+   "opponentFaction": "Orks",
+   "wins": 16,
+   "losses": 17,
+   "total": 33,
+   "winRate": "48.48",
+   "avgDifferential": -9.636363636363637,
+   "differentialGames": 33,
+   "goingFirst": {
+    "wins": 5,
+    "losses": 4,
+    "total": 9,
+    "winRate": "55.56",
+    "avgDifferential": -13.333333333333334,
+    "differentialGames": 9
+   }
+  },
+  {
+   "opponentFaction": "Space Marines (Astartes)",
+   "wins": 18,
+   "losses": 31,
+   "total": 49,
+   "winRate": "36.73",
+   "avgDifferential": -15.673469387755102,
+   "differentialGames": 49,
+   "goingFirst": {
+    "wins": 12,
+    "losses": 15,
+    "total": 27,
+    "winRate": "44.44",
+    "avgDifferential": -10.037037037037036,
+    "differentialGames": 27
+   }
+  },
+  {
+   "opponentFaction": "Space Wolves",
+   "wins": 11,
+   "losses": 13,
+   "total": 24,
+   "winRate": "45.83",
+   "avgDifferential": -7.333333333333333,
+   "differentialGames": 24,
+   "goingFirst": {
+    "wins": 5,
+    "losses": 5,
+    "total": 10,
+    "winRate": "50.00",
+    "avgDifferential": -0.5,
+    "differentialGames": 10
+   }
+  },
+  {
+   "opponentFaction": "T'au Empire",
+   "wins": 5,
+   "losses": 11,
+   "total": 16,
+   "winRate": "31.25",
+   "avgDifferential": -14.4375,
+   "differentialGames": 16,
+   "goingFirst": {
+    "wins": 3,
+    "losses": 2,
+    "total": 5,
+    "winRate": "60.00",
+    "avgDifferential": 10.2,
+    "differentialGames": 5
+   }
+  },
+  {
+   "opponentFaction": "Thousand Sons",
+   "wins": 4,
+   "losses": 3,
+   "total": 7,
+   "winRate": "57.14",
+   "avgDifferential": 7.428571428571429,
+   "differentialGames": 7,
+   "goingFirst": {
+    "wins": 3,
+    "losses": 2,
+    "total": 5,
+    "winRate": "60.00",
+    "avgDifferential": 11.6,
+    "differentialGames": 5
+   }
+  },
+  {
+   "opponentFaction": "Tyranids",
+   "wins": 11,
+   "losses": 5,
+   "total": 16,
+   "winRate": "68.75",
+   "avgDifferential": 17.125,
+   "differentialGames": 16,
+   "goingFirst": {
+    "wins": 7,
+    "losses": 1,
+    "total": 8,
+    "winRate": "87.50",
+    "avgDifferential": 31.625,
+    "differentialGames": 8
+   }
+  },
+  {
+   "opponentFaction": "World Eaters",
+   "wins": 11,
+   "losses": 13,
+   "total": 24,
+   "winRate": "45.83",
+   "avgDifferential": -4.458333333333333,
+   "differentialGames": 24,
+   "goingFirst": {
+    "wins": 5,
+    "losses": 6,
+    "total": 11,
+    "winRate": "45.45",
+    "avgDifferential": -10,
+    "differentialGames": 11
+   }
+  }
+ ],
+ "tendance": [
+  {
+   "week": "2026-06-21",
+   "wins": 5,
+   "losses": 3,
+   "total": 8,
+   "winRate": "62.50"
+  },
+  {
+   "week": "2026-06-28",
+   "wins": 29,
+   "losses": 27,
+   "total": 56,
+   "winRate": "51.79"
+  },
+  {
+   "week": "2026-07-05",
+   "wins": 43,
+   "losses": 41,
+   "total": 84,
+   "winRate": "51.19"
+  },
+  {
+   "week": "2026-07-12",
+   "wins": 33,
+   "losses": 31,
+   "total": 64,
+   "winRate": "51.56"
+  },
+  {
+   "week": "2026-07-19",
+   "wins": 63,
+   "losses": 105,
+   "total": 168,
+   "winRate": "37.50"
+  },
+  {
+   "week": "2026-07-26",
+   "wins": 91,
+   "losses": 85,
+   "total": 176,
+   "winRate": "51.70"
+  },
+  {
+   "week": "2026-08-02",
+   "wins": 63,
+   "losses": 64,
+   "total": 127,
+   "winRate": "49.61"
+  },
+  {
+   "week": "2026-08-09",
+   "wins": 42,
+   "losses": 41,
+   "total": 83,
+   "winRate": "50.60"
+  },
+  {
+   "week": "2026-08-16",
+   "wins": 94,
+   "losses": 113,
+   "total": 207,
+   "winRate": "45.41"
+  },
+  {
+   "week": "2026-08-23",
+   "wins": 58,
+   "losses": 70,
+   "total": 128,
+   "winRate": "45.31"
+  },
+  {
+   "week": "2026-08-30",
+   "wins": 60,
+   "losses": 61,
+   "total": 121,
+   "winRate": "49.59"
+  },
+  {
+   "week": "2026-09-06",
+   "wins": 78,
+   "losses": 76,
+   "total": 154,
+   "winRate": "50.65"
+  },
+  {
+   "week": "2026-09-13",
+   "wins": 71,
+   "losses": 71,
+   "total": 142,
+   "winRate": "50.00"
+  },
+  {
+   "week": "2026-09-20",
+   "wins": 31,
+   "losses": 33,
+   "total": 64,
+   "winRate": "48.44"
+  },
+  {
+   "week": "2026-09-27",
+   "wins": 121,
+   "losses": 89,
+   "total": 210,
+   "winRate": "57.62"
+  },
+  {
+   "week": "2026-10-04",
+   "wins": 98,
+   "losses": 93,
+   "total": 191,
+   "winRate": "51.31"
+  },
+  {
+   "week": "2026-10-11",
+   "wins": 66,
+   "losses": 73,
+   "total": 139,
+   "winRate": "47.48"
+  },
+  {
+   "week": "2026-10-18",
+   "wins": 143,
+   "losses": 115,
+   "total": 258,
+   "winRate": "55.43"
+  },
+  {
+   "week": "2026-10-25",
+   "wins": 106,
+   "losses": 79,
+   "total": 185,
+   "winRate": "57.30"
+  },
+  {
+   "week": "2026-11-01",
+   "wins": 11,
+   "losses": 9,
+   "total": 20,
+   "winRate": "55.00"
+  },
+  {
+   "week": "2026-11-08",
+   "wins": 84,
+   "losses": 77,
+   "total": 161,
+   "winRate": "52.17"
+  },
+  {
+   "week": "2026-11-15",
+   "wins": 58,
+   "losses": 47,
+   "total": 105,
+   "winRate": "55.24"
+  },
+  {
+   "week": "2026-11-22",
+   "wins": 90,
+   "losses": 78,
+   "total": 168,
+   "winRate": "53.57"
+  },
+  {
+   "week": "2026-11-29",
+   "wins": 39,
+   "losses": 21,
+   "total": 60,
+   "winRate": "65.00"
+  },
+  {
+   "week": "2026-12-06",
+   "wins": 176,
+   "losses": 184,
+   "total": 360,
+   "winRate": "48.89"
+  }
+ ],
+ "listes_recentes": [
+  {
+   "playerName": "Malik Amin Rubio",
+   "playerUid": "f2f01324534dd486af",
+   "eventName": "Dark Sphere GT - December",
+   "eventUid": "8635fa7ba44073a375",
+   "numberOfPlayers": 28,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Cohort Cybernetica | Eradication Cohort",
+   "disposition": "Take and Hold",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "Max Bouche",
+   "playerUid": "b8c3b8f0711a0945e3",
+   "eventName": "THE BEDFORDSHIRE 40K SUPER MAJOR",
+   "eventUid": "3ab2300dc2f91b35b9",
+   "numberOfPlayers": 166,
+   "numberOfRounds": 7,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Lords of the Forge | Cohort Cybernetica",
+   "disposition": "Priority Assets",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "Ethan Pettibone",
+   "playerUid": "85775586e4e96b77b6",
+   "eventName": "Warhound GT in December",
+   "eventUid": "522d717a4b554ed22c",
+   "numberOfPlayers": 46,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Cohort Cybernetica | Explorator Maniple",
+   "disposition": "Take and Hold",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "Brett Keable",
+   "playerUid": "9717d3dcacd60e0978",
+   "eventName": "Hobby Henchmen Nov GT",
+   "eventUid": "d6f0bc0f0c4e9f1d15",
+   "numberOfPlayers": 22,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Cohort Cybernetica | Eradication Cohort",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-28"
+  },
+  {
+   "playerName": "Tobias Osterhaug",
+   "playerUid": "5334540da143552261",
+   "eventName": "Commader Farsight's Christmas 2026",
+   "eventUid": "e01e1963f505c5bc1e",
+   "numberOfPlayers": 29,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Cohort Cybernetica | Eradication Cohort",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-28"
+  },
+  {
+   "playerName": "Rickard Wallin",
+   "playerUid": "c8557ed70575221682",
+   "eventName": "Fantasia Fanatic L 40k",
+   "eventUid": "732b373082c4b8d29e",
+   "numberOfPlayers": 160,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Lords of the Forge | Cohort Cybernetica",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Richard Cozart",
+   "playerUid": "6767e8636c95777291",
+   "eventName": "RT 66 @ 2d6 Fall GT 2026",
+   "eventUid": "8584d69c4ffc6df4a5",
+   "numberOfPlayers": 22,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Unknown",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Linus Lindgren",
+   "playerUid": "83e65df7fa2004d047",
+   "eventName": "Fantasia Fanatic L 40k",
+   "eventUid": "732b373082c4b8d29e",
+   "numberOfPlayers": 160,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 1,
+   "losses": 0,
+   "detachment": "Cohort Acquisitus | Eradication Cohort",
+   "disposition": "Reconnaissance",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Andreas Domeij",
+   "playerUid": "856fd1415e4f1e5347",
+   "eventName": "Fantasia Fanatic L 40k",
+   "eventUid": "732b373082c4b8d29e",
+   "numberOfPlayers": 160,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Cohort Cybernetica | Eradication Cohort",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Gavin Hamilton",
+   "playerUid": "eb86acdba68d0efadb",
+   "eventName": "Broadsword Wargaming 40K Seasonal Major X",
+   "eventUid": "b233c417a6384628fe",
+   "numberOfPlayers": 99,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Cohort Cybernetica | Eradication Cohort",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Mr. Beef",
+   "playerUid": "1f95736931e7c6e47e",
+   "eventName": "Nov 21-22 2026 Gopher GT",
+   "eventUid": "e9bd9ccc5580ca4d18",
+   "numberOfPlayers": 40,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Cohort Cybernetica | Eradication Cohort",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Alec Harrelson",
+   "playerUid": "837df8bfb2d1870263",
+   "eventName": "RT 66 @ 2d6 Fall GT 2026",
+   "eventUid": "8584d69c4ffc6df4a5",
+   "numberOfPlayers": 22,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Unknown",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-21"
+  },
+  {
+   "playerName": "Malik Amin Rubio",
+   "playerUid": "f2f01324534dd486af",
+   "eventName": "Warhammer 40,000 Grand Tournament - Kempton Park",
+   "eventUid": "25351ae31762d64bde",
+   "numberOfPlayers": 121,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Cohort Cybernetica | Eradication Cohort",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Patricio Campos",
+   "playerUid": "07bc8064dae1eadc84",
+   "eventName": "Manawatu Maelstrom 2026",
+   "eventUid": "0e638aa73b811031b1",
+   "numberOfPlayers": 47,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Lords of the Forge | Cohort Cybernetica",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-13"
+  },
+  {
+   "playerName": "Edward Molnar",
+   "playerUid": "47cbf6f86b14991c54",
+   "eventName": "KnightFall: The Tracy Crusade GT",
+   "eventUid": "d68ef12ce9693c270c",
+   "numberOfPlayers": 27,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Cohort Cybernetica | Eradication Cohort",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Clay Edging",
+   "playerUid": "1ae40a018b71b9d216",
+   "eventName": "Forgeyk 2026",
+   "eventUid": "85752f4c146021080e",
+   "numberOfPlayers": 20,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Lords of the Forge | Cohort Cybernetica",
+   "disposition": "Priority Assets",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Doudou",
+   "playerUid": "9e6c0cafa3ac16ee4b",
+   "eventName": "Evry Figz 2026",
+   "eventUid": "57bc5d97519ad9fbce",
+   "numberOfPlayers": 17,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Cohort Cybernetica | Eradication Cohort",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-14"
+  },
+  {
+   "playerName": "Nikolai Stocks",
+   "playerUid": "378b89aca44e31d912",
+   "eventName": "Raccoon Rumble 2026 40K",
+   "eventUid": "0f1e84b350111fff65",
+   "numberOfPlayers": 191,
+   "numberOfRounds": 6,
+   "wins": 5,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Cohort Cybernetica | Eradication Cohort",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-06"
+  },
+  {
+   "playerName": "Thomas (Ymrik)",
+   "playerUid": "1f1a5abd879d4f0f1c",
+   "eventName": "OGRE 2026, Open du Grand Est 4ème EDITION",
+   "eventUid": "b37cce4ba8de6efa23",
+   "numberOfPlayers": 100,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Cohort Cybernetica | Eradication Cohort",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-07"
+  },
+  {
+   "playerName": "Mr. Beef",
+   "playerUid": "1f95736931e7c6e47e",
+   "eventName": "Show Me Showdown Warhammer 40k Championships",
+   "eventUid": "7fc36ad09cc8f7e92b",
+   "numberOfPlayers": 63,
+   "numberOfRounds": 7,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Cohort Cybernetica | Eradication Cohort",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-06"
+  },
+  {
+   "playerName": "Scotty Bee",
+   "playerUid": "53056ad5628fad5d68",
+   "eventName": "Nemesis Fall 2026 - The Movie - The Game",
+   "eventUid": "749df5589d071e32d4",
+   "numberOfPlayers": 32,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Cohort Cybernetica | Eradication Cohort",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-07"
+  },
+  {
+   "playerName": "Edward Molnar",
+   "playerUid": "47cbf6f86b14991c54",
+   "eventName": "Bunker Down GT 2026 RBBR",
+   "eventUid": "9f6818fdd53e219e1e",
+   "numberOfPlayers": 28,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Cohort Cybernetica | Eradication Cohort",
+   "disposition": "Take and Hold",
+   "startDate": "2026-11-07"
+  },
+  {
+   "playerName": "Luke Beveridge",
+   "playerUid": "3b75075e244b8d9fdb",
+   "eventName": "Calling the Banners 2026",
+   "eventUid": "ec72160fd4efaf7d15",
+   "numberOfPlayers": 67,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Cohort Cybernetica | Eradication Cohort",
+   "disposition": "Take and Hold",
+   "startDate": "2026-10-30"
+  },
+  {
+   "playerName": "Sam Nash",
+   "playerUid": "fed669e1fa4018c88a",
+   "eventName": "THE COVENTRY 40K : 3-Day",
+   "eventUid": "25b07168ad3821edef",
+   "numberOfPlayers": 142,
+   "numberOfRounds": 8,
+   "wins": 8,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Cohort Cybernetica | Eradication Cohort",
+   "disposition": "Take and Hold",
+   "startDate": "2026-10-23"
+  },
+  {
+   "playerName": "danny evison",
+   "playerUid": "622ab86196c5d108f0",
+   "eventName": "THE COVENTRY 40K : 2-Day",
+   "eventUid": "a5048c9937fc23b9ad",
+   "numberOfPlayers": 110,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Cohort Cybernetica | Eradication Cohort",
+   "disposition": "Take and Hold",
+   "startDate": "2026-10-24"
+  }
+ ],
+ "listes_total_site": 105
+}

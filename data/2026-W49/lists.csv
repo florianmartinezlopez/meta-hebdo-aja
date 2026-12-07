@@ -1,0 +1,136 @@
+faction,playerName,playerUid,eventName,eventUid,numberOfPlayers,numberOfRounds,wins,draws,losses,detachment,disposition,startDate
+Adepta Sororitas,Harry Thorn,47b56679b5f8c329e7,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Chorus of Condemnation | Bringers of Flame,Priority Assets,2026-12-05
+Adepta Sororitas,Martin Ellis,8276e073f25f206af6,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Chorus of Condemnation | Bringers of Flame,Priority Assets,2026-12-05
+Adepta Sororitas,Jake Morgan,089b37f623424db22f,TEO Season Opener 2026-27,e829bd7a7ed008bb81,35,5,4,0,1,Sanctified Orators | Bringers of Flame,Disruption,2026-12-05
+Adepta Sororitas,Ephemerophyte,d2b09d3b81d61a48ca,Fuseurs & Furious : 10ème édition,964665048cc1ef5172,34,5,4,0,1,Sacred Champions,Take and Hold,2026-12-05
+Adepta Sororitas,Kaldran,755755ff6880cc4de5,Fuseurs & Furious : 10ème édition,964665048cc1ef5172,34,5,4,0,1,Chorus of Condemnation | Bringers of Flame,Priority Assets,2026-12-05
+Adepta Sororitas,Kian Tan,27248bc7ea0b08dfdb,Dark Sphere GT - December,8635fa7ba44073a375,28,5,4,0,1,Chorus of Condemnation | Bringers of Flame,Priority Assets,2026-12-05
+Adeptus Custodes,Martin Bræmer Nielsen,32f0e26af9fc8e2ad2,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,7,0,1,Emperor's Chosen | Might of the Moritoi | Auric Champions,Purge the Foe,2026-12-03
+Adeptus Custodes,Robert Clarke,cda62450313c691c28,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Grav‑Assault Force | Emperor's Chosen | Lions of the Emperor,Reconnaissance,2026-12-05
+Adeptus Custodes,Ben Taylor,cb18faef1bb81c244b,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Might of the Moritoi | Lions of the Emperor | Solar Watch,Take and Hold,2026-12-05
+Adeptus Custodes,James Lee,c5f9b6d2a27f3ab551,Merry Slaaneshmass 2026,7bb8c7e9494b1cf6d3,91,5,4,0,1,Might of the Moritoi | Lions of the Emperor | Solar Watch,Take and Hold,2026-12-05
+Adeptus Custodes,Alex Kostiuk,32bb1de9e142a6b1bf,Merry Slaaneshmass 2026,7bb8c7e9494b1cf6d3,91,5,4,0,1,Might of the Moritoi | Lions of the Emperor | Solar Watch,Take and Hold,2026-12-05
+Adeptus Custodes,Karris Fleming,ec0d8ee3b4029939f4,Fight Before Xmas '26,4f5d5e80d009595a12,38,5,4,0,1,Might of the Moritoi | Lions of the Emperor | Dread Host,Purge the Foe,2026-12-04
+Adeptus Custodes,Peter Pratt,75e8876ea342dc29b1,Winter War Zone 40K GT 2026,eb9ba2c8d4467c7f15,30,5,4,0,1,Emperor's Chosen | Might of the Moritoi | Lions of the Emperor,Take and Hold,2026-12-05
+Adeptus Mechanicus,Malik Amin Rubio,f2f01324534dd486af,Dark Sphere GT - December,8635fa7ba44073a375,28,5,5,0,0,Cohort Cybernetica | Eradication Cohort,Take and Hold,2026-12-05
+Adeptus Mechanicus,Max Bouche,b8c3b8f0711a0945e3,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Lords of the Forge | Cohort Cybernetica,Priority Assets,2026-12-05
+Adeptus Mechanicus,Ethan Pettibone,85775586e4e96b77b6,Warhound GT in December,522d717a4b554ed22c,46,5,4,0,1,Cohort Cybernetica | Explorator Maniple,Take and Hold,2026-12-05
+Aeldari,Reece Knight,97b2c2c9fde35abe10,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,7,0,0,Armoured Warhost | Seer Council,Priority Assets,2026-12-05
+Aeldari,Garrett Sandusky,4e8a88258c57e57139,Diamond Series GT - December 2026,cf6b9b5acb113a12b4,53,5,4,0,1,Armoured Warhost | Seer Council,Priority Assets,2026-12-05
+Aeldari,Richard Holman,3e434369a115db3ed5,Fight Before Xmas '26,4f5d5e80d009595a12,38,5,4,0,1,Twilight Flickers | Eldritch Raiders,Take and Hold,2026-12-04
+Aeldari,Niba,85313c54a8e0083654,Fuseurs & Furious : 10ème édition,964665048cc1ef5172,34,5,4,0,1,Armoured Warhost | Seer Council,Priority Assets,2026-12-05
+Aeldari,Jay Allen,015ac5aa91fffa6ec1,Bristol Crusaders Winter GT,1830c22444f8412810,32,5,4,0,1,Armoured Warhost | Seer Council,Priority Assets,2026-12-05
+Aeldari,Tim Lowes,b744dbe72ac4b95c0b,Dark Sphere GT - December,8635fa7ba44073a375,28,5,4,0,1,Armoured Warhost | Seer Council,Priority Assets,2026-12-05
+Astra Militarum,Kieron Hayman,e126a79c226ff44869,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Combined Arms | Bridgehead Strike,Take and Hold,2026-12-05
+Blood Angels,Niklas Frerichs,6f166c732218ef32c0,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,7,0,1,Assault Brethren | Ironstorm Spearhead | Encarmine Speartip,Take and Hold,2026-12-03
+Blood Angels,Chris Green,3c971f90b7adb0155c,Feliz Exterminatus V,ee044efbb23cc8b84b,77,5,5,0,0,Assault Brethren | Ironstorm Spearhead | Encarmine Speartip,Take and Hold,2026-12-05
+Blood Angels,Erik Rostamo,262bf2a156bb3a9263,Feliz Exterminatus V,ee044efbb23cc8b84b,77,5,5,0,0,Tactical Brethren | Ironstorm Spearhead | Encarmine Speartip,Purge the Foe,2026-12-05
+Blood Angels,Brady Mueller,04aebabeb8493fded5,Diamond Series GT - December 2026,cf6b9b5acb113a12b4,53,5,5,0,0,Stormlance Task Force | Assault Brethren | Tacticus Attack Force,Take and Hold,2026-12-05
+Blood Angels,Alex Porter,1badbf34b9147c86c5,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Assault Brethren | Tacticus Attack Force | Encarmine Speartip,Take and Hold,2026-12-05
+Blood Angels,Glen Ray,c37a5b4b757586f607,Merry Slaaneshmass 2026,7bb8c7e9494b1cf6d3,91,5,4,0,1,Assault Brethren | Ironstorm Spearhead | Encarmine Speartip,Take and Hold,2026-12-05
+Blood Angels,Levi Plumb,463f6ff63348a3c86a,Merry Slaaneshmass 2026,7bb8c7e9494b1cf6d3,91,5,4,0,1,Assault Brethren | Ironstorm Spearhead | Encarmine Speartip,Take and Hold,2026-12-05
+Blood Angels,Sam Powers,eac0b4c2efbf97dc67,TEO Season Opener 2026-27,e829bd7a7ed008bb81,35,5,4,0,1,Assault Brethren | Ironstorm Spearhead | Encarmine Speartip,Purge the Foe,2026-12-05
+Blood Angels,Magepuant,90f10e95939eac8d1a,Fuseurs & Furious : 10ème édition,964665048cc1ef5172,34,5,4,0,1,Stormlance Task Force | Assault Brethren | Ironstorm Spearhead,Purge the Foe,2026-12-05
+Chaos Daemons,Byron 🔥🎲 Sidhu,f975683f225800eac2,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Daemonic Incursion,Take and Hold,2026-12-05
+Chaos Daemons,Vincent Dion,2cab08210916f4a7f9,Fight Before Xmas '26,4f5d5e80d009595a12,38,5,4,0,1,Plague Legion | Warptide,Take and Hold,2026-12-04
+Chaos Knights,Chase Chappell,85bad0f6da4b9f8f81,Warhound GT in December,522d717a4b554ed22c,46,5,4,0,1,Lords of Dread | Iconoclast Fiefdom,Take and Hold,2026-12-05
+Chaos Knights,Matt van Wijk,e61bab6fdbe335f8a6,Fight Before Xmas '26,4f5d5e80d009595a12,38,5,4,0,1,Helhunt Lance | Hunting Warpack,Reconnaissance,2026-12-04
+Dark Angels,Nicolo Gili,78843fb6392e4d44ce,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,9,0,1,Assault Brethren | Ironstorm Spearhead | Darkflight Pursuit,Purge the Foe,2026-12-03
+Dark Angels,Dan Meloro,88f19b2037f5a6ed43,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,8,0,1,Stormlance Task Force | Ironstorm Spearhead | Darkflight Pursuit,Purge the Foe,2026-12-03
+Dark Angels,Jay Seebarun,a6bb228e97c0314d49,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,6,0,1,Assault Brethren | Ironstorm Spearhead | Darkflight Pursuit,Take and Hold,2026-12-05
+Dark Angels,Michael Boyle,85a01f9cb520b88b6c,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,5,0,0,Assault Brethren | Ironstorm Spearhead | Darkflight Pursuit,Purge the Foe,2026-12-05
+Dark Angels,Raul Valencia,f164a56639d8fa287b,Iron Cage Winter Whammy 2026,a286c67a62fb42b7bd,42,5,5,0,0,Tactical Brethren | Tacticus Firestorm Force | Inner Circle Task Force,Priority Assets,2026-12-05
+Dark Angels,Alastair Helm,4402981e41114690e2,Fight Before Xmas '26,4f5d5e80d009595a12,38,5,5,0,0,Assault Brethren | Ironstorm Spearhead | Darkflight Pursuit,Purge the Foe,2026-12-04
+Dark Angels,Alan Percival,56222fa0e201d1414c,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,5,0,1,Terminator Storm Force | Assault Brethren | Darkflight Pursuit,Take and Hold,2026-12-05
+Dark Angels,Jack Wolthers,6320e0a2810c0ec946,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Stormlance Task Force | Ironstorm Spearhead | Darkflight Pursuit,Purge the Foe,2026-12-05
+Dark Angels,Chris Taylor,b08c73f80d1513eaae,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Stormlance Task Force | Assault Brethren | Darkflight Pursuit,Reconnaissance,2026-12-05
+Dark Angels,Eric Darais,43c3409012e43a4a3e,Feliz Exterminatus V,ee044efbb23cc8b84b,77,5,4,0,1,Assault Brethren | Wrath of the Rock,Take and Hold,2026-12-05
+Dark Angels,Derek Hecker,36427edfc3299ef08e,Diamond Series GT - December 2026,cf6b9b5acb113a12b4,53,5,4,0,1,Assault Brethren | Ironstorm Spearhead | Darkflight Pursuit,Take and Hold,2026-12-05
+Dark Angels,Porter Nelson,26c0fd8b3a3ac1d8f1,Diamond Series GT - December 2026,cf6b9b5acb113a12b4,53,5,4,0,1,Devastator Brethren | Tacticus Firestorm Force | Ironstorm Spearhead,Purge the Foe,2026-12-05
+Dark Angels,Jordan Gledhill,b21858eb0a7cf8b7aa,Warhound GT in December,522d717a4b554ed22c,46,5,4,0,1,Stormlance Task Force | Assault Brethren | Darkflight Pursuit,Take and Hold,2026-12-05
+Dark Angels,brutus,69e0a9c2319bdc40dc,Fuseurs & Furious : 10ème édition,964665048cc1ef5172,34,5,4,0,1,Stormlance Task Force | Terminator Storm Force | Assault Brethren,Priority Assets,2026-12-05
+Dark Angels,Mike Spencer,f94fafc3f9a3007521,Bristol Crusaders Winter GT,1830c22444f8412810,32,5,4,0,1,Assault Brethren | Wrath of the Rock,Take and Hold,2026-12-05
+Dark Angels,Patrick Carroll,5877aefad6bf8ddbdf,Bristol Crusaders Winter GT,1830c22444f8412810,32,5,4,0,1,Terminator Storm Force | Deathwatch Support | Assault Brethren,Take and Hold,2026-12-05
+Death Guard,Falco .,01e7156b25c2afe6c8,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,7,0,1,Paragons of Putrescence | Shamblerot Vectorium,Priority Assets,2026-12-03
+Death Guard,Matt Neeley,9657d16b4d37fc0080,Feliz Exterminatus V,ee044efbb23cc8b84b,77,5,4,1,0,Paragons of Putrescence | Shamblerot Vectorium,Priority Assets,2026-12-05
+Death Guard,Benjamin Hills,6ecb0f3ffcf35b97d7,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Paragons of Putrescence | Shamblerot Vectorium,Priority Assets,2026-12-05
+Death Guard,Trent Bultsma,a448bb1cec99c0d67a,Merry Slaaneshmass 2026,7bb8c7e9494b1cf6d3,91,5,4,0,1,Paragons of Putrescence | Shamblerot Vectorium,Priority Assets,2026-12-05
+Death Guard,Darion Parman,5d87e119be9a945c1d,TEO Season Opener 2026-27,e829bd7a7ed008bb81,35,5,4,0,1,Contagion Engines | Shamblerot Vectorium,Reconnaissance,2026-12-05
+Deathwatch,Guy Miscampbell,3da9be40725867f8d9,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Black Spear Task Force,Purge the Foe,2026-12-05
+Genestealer Cult,Gabriel Evans,58a187a947ed1ccfed,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Biosanctic Broodsurge | Heroes of the Uprising,Disruption,2026-12-05
+Grey Knights,Parker Dixon,70b5b8c4f2a0e06016,Merry Slaaneshmass 2026,7bb8c7e9494b1cf6d3,91,5,4,0,1,Warpbane Task Force,Purge the Foe,2026-12-05
+Imperial Knights,Danny Atkinson,0a7d992298a3f785e1,TEO Season Opener 2026-27,e829bd7a7ed008bb81,35,5,5,0,0,Freeblade Company,Purge the Foe,2026-12-05
+Imperial Knights,Scott Palmer,0167ff10e26e40ba15,Winter War Zone 40K GT 2026,eb9ba2c8d4467c7f15,30,5,4,0,1,Freeblade Company,Priority Assets,2026-12-05
+Leagues of Votann,William Pierce,77fdf3979adb80a84b,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Needgaârd Oathband | Hearthguard Covenant,Priority Assets,2026-12-05
+Leagues of Votann,Connor Beattie,bc85c6906ab5e48a19,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Hearthband,Priority Assets,2026-12-05
+Leagues of Votann,Justin Phillips,1789057fe2897207d9,Iron Cage Winter Whammy 2026,a286c67a62fb42b7bd,42,5,4,0,1,Needgaârd Oathband | Hearthguard Covenant,Priority Assets,2026-12-05
+Leagues of Votann,Jim 🔥🎲 Allan,efa8297440809d5843,Dark Sphere GT - December,8635fa7ba44073a375,28,5,4,0,1,Needgaârd Oathband | Hearthguard Covenant,Priority Assets,2026-12-05
+Leagues of Votann,Sebastian Ilfeldt,e69f107fc557c0c57b,Dukkehammer GT II,06f4661df523ec04af,22,5,4,0,1,Dêlve Assault Shift | Hearthguard Covenant,Priority Assets,2026-12-05
+Necrons,Vhalekiel,fb03990e42bbdec765,Fuseurs & Furious : 10ème édition,964665048cc1ef5172,34,5,5,0,0,Awakened Dynasty,Take and Hold,2026-12-05
+Necrons,Stanley Peddle,f56fd8709f307d3624,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Awakened Dynasty,Take and Hold,2026-12-05
+Necrons,Wesley Hale,18d851d3bfc71d34a1,Warhound GT in December,522d717a4b554ed22c,46,5,4,0,1,Hand of the Dynasty | Canoptek Court,Take and Hold,2026-12-05
+Necrons,Joe Cottrell,043231011acea4d57f,TEO Season Opener 2026-27,e829bd7a7ed008bb81,35,5,4,0,1,Starshatter Arsenal,Purge the Foe,2026-12-05
+Necrons,Jonty Bhumbra,356ba32aa389a48797,Dark Sphere GT - December,8635fa7ba44073a375,28,5,4,0,1,Cursed Legion | Skyshroud Spearhead,Purge the Foe,2026-12-05
+Necrons,Christian Purkaer,44ba2b76eff32485e7,Dukkehammer GT II,06f4661df523ec04af,22,5,4,0,1,The Phaeron's Armoury | Obeisance Phalanx,Priority Assets,2026-12-05
+Orks,Daniel Xerri,27b14e506ebb5f612f,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,7,0,1,Blitz Brigade | Flyboyz | Wreckas,Take and Hold,2026-12-03
+Orks,Torin Holmes,4383f4894d6ef2e663,Merry Slaaneshmass 2026,7bb8c7e9494b1cf6d3,91,5,5,0,0,Blitz Brigade | Flyboyz | Da Big Hunt,Purge the Foe,2026-12-05
+Orks,Damien Owen,3c9f103eaffff39150,Diamond Series GT - December 2026,cf6b9b5acb113a12b4,53,5,5,0,0,Bully Boyz | Wreckas | Shoota Boyz,Priority Assets,2026-12-05
+Orks,Mark Morrow,ec30e439aa499c125d,Winter War Zone 40K GT 2026,eb9ba2c8d4467c7f15,30,5,5,0,0,Blitz Brigade | Bully Boyz | Wreckas,Take and Hold,2026-12-05
+Orks,Dan Sammons,863148b13359f2731e,Feliz Exterminatus V,ee044efbb23cc8b84b,77,5,4,1,0,Blitz Brigade | Wreckas | Da Big Hunt,Priority Assets,2026-12-05
+Orks,Jack Turner,7ff3ad74b792700df8,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Bully Boyz | Runt Swarm | Shoota Boyz,Purge the Foe,2026-12-05
+Orks,Chris Jung,6da49f54ff9f6014b6,Merry Slaaneshmass 2026,7bb8c7e9494b1cf6d3,91,5,4,0,1,War Horde,Take and Hold,2026-12-05
+Orks,Chase Campbell,57ef256f3dfc2d5adf,Feliz Exterminatus V,ee044efbb23cc8b84b,77,5,4,0,1,Blitz Brigade | Flyboyz | Da Big Hunt,Take and Hold,2026-12-05
+Orks,Nathan Blankenship,7033d26f49aea5e882,Feliz Exterminatus V,ee044efbb23cc8b84b,77,5,4,0,1,War Horde,Take and Hold,2026-12-05
+Orks,Josh Lewis,1f8f7ebede4baf5a43,Feliz Exterminatus V,ee044efbb23cc8b84b,77,5,4,0,1,Taktikal Brigade | Runt Swarm | Green Tide,Priority Assets,2026-12-05
+Orks,Kyle Cleveland,8aae0aa3f86b492ecb,Diamond Series GT - December 2026,cf6b9b5acb113a12b4,53,5,4,0,1,War Horde,Take and Hold,2026-12-05
+Orks,Steven Hall,6ccd2915b3c1da5986,Warhound GT in December,522d717a4b554ed22c,46,5,4,0,1,Blitz Brigade | Da Big Hunt | Dread Mob,Purge the Foe,2026-12-05
+Orks,Richard Kilton,c437de91f205f96666,Warhound GT in December,522d717a4b554ed22c,46,5,4,0,1,Brute Bosses | Runt Swarm | Green Tide,Take and Hold,2026-12-05
+Orks,Bob Fischbeck,9b79681250065cad42,Iron Cage Winter Whammy 2026,a286c67a62fb42b7bd,42,5,4,0,1,Blitz Brigade | Brute Bosses | Bully Boyz,Take and Hold,2026-12-05
+Orks,James Parker,8b1c89d59fd8383001,Bristol Crusaders Winter GT,1830c22444f8412810,32,5,4,0,1,Brute Bosses | Bully Boyz | Da Big Hunt,Purge the Foe,2026-12-05
+Space Marines,Gustavo José Branco Varandas de Sousa,b040b5b0f7b4d98e04,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,10,0,0,Medusa's Wrath | Phobos Shadow Force,Purge the Foe,2026-12-03
+Space Marines,John Lennon,334048f8dfe8f79d5a,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,9,0,1,Ironclad Champions | Medusa's Wrath,Purge the Foe,2026-12-03
+Space Marines,Jack Tite,db1df1c915def09f1d,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,9,0,1,Medusa's Wrath | Phobos Shadow Force,Purge the Foe,2026-12-03
+Space Marines,Nassim Fouchane,6d0722ca468b938204,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,8,0,1,Medusa's Wrath | Phobos Shadow Force,Purge the Foe,2026-12-03
+Space Marines,Lachlan Rigg,ba78f89c23486df26d,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,8,0,1,Medusa's Wrath | Phobos Shadow Force,Purge the Foe,2026-12-03
+Space Marines,Toby Bennett,2c509411ff859c1049,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,8,0,1,Ironclad Champions | Medusa's Wrath,Priority Assets,2026-12-03
+Space Marines,Jack Murphy,187869583df9f9b9cc,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,7,0,1,Ironclad Champions | Medusa's Wrath,Purge the Foe,2026-12-03
+Space Marines,Darek Nik,14fc77480c24797d42,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,7,0,1,Devastator Brethren | Medusa's Wrath,Purge the Foe,2026-12-03
+Space Marines,Theo Hayat,ba927496bde04c6e67,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,7,0,1,Medusa's Wrath | Phobos Shadow Force,Purge the Foe,2026-12-03
+Space Marines,Arne Zerndt,5549daf11fd8eb664b,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,7,0,1,Tactical Brethren | Medusa's Wrath,Purge the Foe,2026-12-03
+Space Marines,Zach Point,69cfb09a4385a21e8a,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,7,0,1,Ironclad Champions | Medusa's Wrath,Purge the Foe,2026-12-03
+Space Marines,Tom Maher,462d199d4d1153c076,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,6,0,1,Devastator Brethren | Medusa's Wrath,Purge the Foe,2026-12-03
+Space Marines,Jaden Iwaasa,9bd1bfb9a4e3a06f01,Merry Slaaneshmass 2026,7bb8c7e9494b1cf6d3,91,5,5,0,0,Ironstorm Spearhead | Forgefather's Seekers,Priority Assets,2026-12-05
+Space Marines,Evan Stump,d2c45159f4ec41766a,Warhound GT in December,522d717a4b554ed22c,46,5,5,0,0,Medusa's Wrath | Phobos Shadow Force,Purge the Foe,2026-12-05
+Space Marines,Murat Can Cobanoglu,466c5a9382a8d2ce92,Iron Cage Winter Whammy 2026,a286c67a62fb42b7bd,42,5,5,0,0,Ironclad Champions | Medusa's Wrath,Purge the Foe,2026-12-05
+Space Marines,chloe chippindale,4d53a6ef072769cd0e,Bristol Crusaders Winter GT,1830c22444f8412810,32,5,5,0,0,Ironclad Champions | Medusa's Wrath,Purge the Foe,2026-12-05
+Space Marines,Jordan Penning,83bbe699a19a570503,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Ceramite Sentinels | Assault Brethren,Take and Hold,2026-12-05
+Space Marines,Kris Owen,858de1ff2a5541d3c5,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Medusa's Wrath | Phobos Shadow Force,Disruption,2026-12-05
+Space Marines,Max DeBarr,26f49ec92ce1eb079c,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Terminator Storm Force | Assault Brethren | Ironstorm Spearhead,Take and Hold,2026-12-05
+Space Marines,Tim Russell,8cc3802be17dbcf419,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Assault Brethren | Phobos Shadow Force | Ironstorm Spearhead,Take and Hold,2026-12-05
+Space Marines,Paul Bridge,edd9e9787bd8434de5,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Terminator Storm Force | Deathwatch Support | Assault Brethren,Take and Hold,2026-12-05
+Space Marines,Timothy Grant,c05d9391c5fd5a8c0e,Merry Slaaneshmass 2026,7bb8c7e9494b1cf6d3,91,5,4,0,1,Ironstorm Spearhead | Forgefather's Seekers,Priority Assets,2026-12-05
+Space Marines,Andrew Correale,76c7ff14a7e36d48ef,Feliz Exterminatus V,ee044efbb23cc8b84b,77,5,4,0,1,Assault Brethren | Medusa's Wrath,Take and Hold,2026-12-05
+Space Marines,kyle lamperez,4e0e5348abef50d39b,Feliz Exterminatus V,ee044efbb23cc8b84b,77,5,4,0,1,Terminator Storm Force | Deathwatch Support | Assault Brethren,Take and Hold,2026-12-05
+Space Marines,Cameron Hardin,95f92d8575d24e85b0,Iron Cage Winter Whammy 2026,a286c67a62fb42b7bd,42,5,4,0,1,Devastator Brethren | Medusa's Wrath,Purge the Foe,2026-12-05
+Space Wolves,Mani Cheema,cc0f93bb3512cc8e5e,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,8,0,1,Terminator Storm Force | Saga of the Great Wolf,Take and Hold,2026-12-03
+Space Wolves,Borja FM,899fd3a20ff139f006,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,8,0,1,Stormlance Task Force | Ironstorm Spearhead | Saga of the Beastslayer,Purge the Foe,2026-12-03
+Space Wolves,Mario Titz,15d8d603c51407e7a4,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,7,0,1,Stormlance Task Force | Assault Brethren | Saga of the Beastslayer,Take and Hold,2026-12-03
+Space Wolves,Many CL,7d3bb63f379e756eab,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,7,0,1,Stormlance Task Force | Assault Brethren | Saga of the Beastslayer,Take and Hold,2026-12-03
+T'au Empire,Brent Martin,e2572cdcfc42b59047,Diamond Series GT - December 2026,cf6b9b5acb113a12b4,53,5,4,0,1,Retaliation Cadre,Purge the Foe,2026-12-05
+T'au Empire,Scott Wallin,163eece9989242db5a,Diamond Series GT - December 2026,cf6b9b5acb113a12b4,53,5,4,0,1,Experimental Prototype Cadre | Kauyon,Priority Assets,2026-12-05
+T'au Empire,Ashton Glodowski,b6f68abeb37e74ad7a,Warhound GT in December,522d717a4b554ed22c,46,5,4,0,1,Retaliation Cadre,Purge the Foe,2026-12-05
+T'au Empire,Ryan Pike,17ffe4ad5b5a55af86,Fight Before Xmas '26,4f5d5e80d009595a12,38,5,4,0,1,Experimental Prototype Cadre | Kauyon,Reconnaissance,2026-12-04
+T'au Empire,William Griffiths,89f42836cc99fdcf32,Bristol Crusaders Winter GT,1830c22444f8412810,32,5,4,0,1,Experimental Prototype Cadre | Kauyon,Reconnaissance,2026-12-05
+Thousand Sons,Connor Johnson,42906c64fc571f8b5a,Feliz Exterminatus V,ee044efbb23cc8b84b,77,5,4,0,1,Grand Coven,Priority Assets,2026-12-05
+Tyranids,Tyler Peed,9d8825a1697e2e060b,TEO Season Opener 2026-27,e829bd7a7ed008bb81,35,5,4,0,1,Subterranean Assault,Reconnaissance,2026-12-05
+World Eaters,Brian Daugherty,7376632abff3e246fe,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,7,1,0,Berzerker Warband | Vessels of Wrath,Purge the Foe,2026-12-03
+World Eaters,Jack Harpster,c6c9b77f3b8613f10e,"Warhammer 40,000 - 2026 World Championships of Warhammer",95ce74e35a8b09d7aa,1002,8,7,0,1,Berzerker Warband | Vessels of Wrath,Purge the Foe,2026-12-03
+World Eaters,Ian Swallow,83eb5c4e27a178f5eb,Merry Slaaneshmass 2026,7bb8c7e9494b1cf6d3,91,5,5,0,0,Berzerker Warband | Vessels of Wrath,Purge the Foe,2026-12-05
+World Eaters,Alexandre Cavagnaro,c2045bf6e541f31bc8,Dukkehammer GT II,06f4661df523ec04af,22,5,5,0,0,Berzerker Warband | Vessels of Wrath,Purge the Foe,2026-12-05
+World Eaters,Aidan Sutherley-Gilmour,f0c1235b3a00875a52,THE BEDFORDSHIRE 40K SUPER MAJOR,3ab2300dc2f91b35b9,166,7,4,0,1,Khorne Daemonkin | Vessels of Wrath,Priority Assets,2026-12-05
+World Eaters,Sam Anderson,b03fd9eccaf8cf2526,Feliz Exterminatus V,ee044efbb23cc8b84b,77,5,4,0,1,Berzerker Warband | Vessels of Wrath,Purge the Foe,2026-12-05
+World Eaters,Caleb Bauder,7a98dd73ea9b25cf44,Feliz Exterminatus V,ee044efbb23cc8b84b,77,5,4,0,1,Berzerker Warband | Vessels of Wrath,Purge the Foe,2026-12-05
+World Eaters,C.J Wayment,369cafea7a38b5ed94,Diamond Series GT - December 2026,cf6b9b5acb113a12b4,53,5,4,0,1,Berzerker Warband | Vessels of Wrath,Priority Assets,2026-12-05
+World Eaters,Rick Moiler,4ab8ad077de8302f1e,Diamond Series GT - December 2026,cf6b9b5acb113a12b4,53,5,4,0,1,Berzerker Warband | Vessels of Wrath,Purge the Foe,2026-12-05
+World Eaters,Isaih Serna,4f1696a775951726a8,Iron Cage Winter Whammy 2026,a286c67a62fb42b7bd,42,5,4,0,1,Possessed Slaughterband | Brazen Engines,Purge the Foe,2026-12-05
+World Eaters,Simon Solis,0182da3c3941cc0408,Iron Cage Winter Whammy 2026,a286c67a62fb42b7bd,42,5,4,0,1,Berzerker Warband | Brazen Engines,Purge the Foe,2026-12-05

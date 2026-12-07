@@ -1,0 +1,1375 @@
+{
+ "nom": "Space Marines",
+ "slug": "space-marines",
+ "periode": {
+  "wins": 683,
+  "losses": 446,
+  "total": 1129,
+  "winRate": "60.50"
+ },
+ "joueurs": 199,
+ "invaincus": 5,
+ "x1": 24,
+ "victoires_tournoi": 3,
+ "sur_representation": "1.43",
+ "dispositions": {
+  "Disruption": 6,
+  "Priority Assets": 27,
+  "Purge the Foe": 78,
+  "Reconnaissance": 6,
+  "Take and Hold": 82
+ },
+ "combinaisons": [
+  {
+   "detachment": "Assault Brethren | Deathwatch Support | Terminator Storm Force",
+   "players": 46,
+   "fieldPercent": 23.115577889447238,
+   "wins": 171,
+   "losses": 114,
+   "total": 285,
+   "winRate": "60.00"
+  },
+  {
+   "detachment": "Devastator Brethren | Medusa's Wrath",
+   "players": 25,
+   "fieldPercent": 12.562814070351758,
+   "wins": 106,
+   "losses": 49,
+   "total": 155,
+   "winRate": "68.39"
+  },
+  {
+   "detachment": "Medusa's Wrath | Phobos Shadow Force",
+   "players": 25,
+   "fieldPercent": 12.562814070351758,
+   "wins": 97,
+   "losses": 37,
+   "total": 134,
+   "winRate": "72.39"
+  },
+  {
+   "detachment": "Ironclad Champions | Medusa's Wrath",
+   "players": 20,
+   "fieldPercent": 10.050251256281408,
+   "wins": 74,
+   "losses": 36,
+   "total": 110,
+   "winRate": "67.27"
+  },
+  {
+   "detachment": "Medusa's Wrath | Tactical Brethren",
+   "players": 10,
+   "fieldPercent": 5.025125628140704,
+   "wins": 44,
+   "losses": 20,
+   "total": 64,
+   "winRate": "68.75"
+  },
+  {
+   "detachment": "Forgefather's Seekers | Ironstorm Spearhead",
+   "players": 9,
+   "fieldPercent": 4.522613065326634,
+   "wins": 30,
+   "losses": 22,
+   "total": 52,
+   "winRate": "57.69"
+  },
+  {
+   "detachment": "Assault Brethren | Ironstorm Spearhead | Stormlance Task Force",
+   "players": 7,
+   "fieldPercent": 3.5175879396984926,
+   "wins": 21,
+   "losses": 21,
+   "total": 42,
+   "winRate": "50.00"
+  },
+  {
+   "detachment": "Assault Brethren | Ironstorm Spearhead | Terminator Storm Force",
+   "players": 7,
+   "fieldPercent": 3.5175879396984926,
+   "wins": 16,
+   "losses": 21,
+   "total": 37,
+   "winRate": "43.24"
+  },
+  {
+   "detachment": "Assault Brethren | Forgefather's Seekers",
+   "players": 4,
+   "fieldPercent": 2.0100502512562812,
+   "wins": 10,
+   "losses": 14,
+   "total": 24,
+   "winRate": "41.67"
+  },
+  {
+   "detachment": "Assault Brethren | Phobos Shadow Force | Terminator Storm Force",
+   "players": 4,
+   "fieldPercent": 2.0100502512562812,
+   "wins": 9,
+   "losses": 8,
+   "total": 17,
+   "winRate": "52.94"
+  },
+  {
+   "detachment": "Ceramite Sentinels | Terminator Storm Force",
+   "players": 4,
+   "fieldPercent": 2.0100502512562812,
+   "wins": 11,
+   "losses": 13,
+   "total": 24,
+   "winRate": "45.83"
+  },
+  {
+   "detachment": "Assault Brethren | Ceramite Sentinels",
+   "players": 3,
+   "fieldPercent": 1.507537688442211,
+   "wins": 9,
+   "losses": 8,
+   "total": 17,
+   "winRate": "52.94"
+  },
+  {
+   "detachment": "Assault Brethren | Tacticus Attack Force | Terminator Storm Force",
+   "players": 3,
+   "fieldPercent": 1.507537688442211,
+   "wins": 6,
+   "losses": 6,
+   "total": 12,
+   "winRate": "50.00"
+  },
+  {
+   "detachment": "Assault Brethren | Ironclad Champions | Terminator Storm Force",
+   "players": 2,
+   "fieldPercent": 1.0050251256281406,
+   "wins": 6,
+   "losses": 5,
+   "total": 11,
+   "winRate": "54.55"
+  },
+  {
+   "detachment": "Assault Brethren | Spearpoint Task Force",
+   "players": 2,
+   "fieldPercent": 1.0050251256281406,
+   "wins": 6,
+   "losses": 6,
+   "total": 12,
+   "winRate": "50.00"
+  },
+  {
+   "detachment": "Ceramite Sentinels | Devastator Brethren",
+   "players": 2,
+   "fieldPercent": 1.0050251256281406,
+   "wins": 4,
+   "losses": 9,
+   "total": 13,
+   "winRate": "30.77"
+  },
+  {
+   "detachment": "Ceramite Sentinels | Ironstorm Spearhead",
+   "players": 2,
+   "fieldPercent": 1.0050251256281406,
+   "wins": 8,
+   "losses": 3,
+   "total": 11,
+   "winRate": "72.73"
+  },
+  {
+   "detachment": "Medusa's Wrath | Terminator Storm Force",
+   "players": 2,
+   "fieldPercent": 1.0050251256281406,
+   "wins": 3,
+   "losses": 6,
+   "total": 9,
+   "winRate": "33.33"
+  },
+  {
+   "detachment": "Assault Brethren | Gauntlet Task Force | Terminator Storm Force",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 4,
+   "losses": 0,
+   "total": 4,
+   "winRate": "100.00"
+  },
+  {
+   "detachment": "Assault Brethren | Gravis Siege Force | Terminator Storm Force",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 2,
+   "losses": 2,
+   "total": 4,
+   "winRate": "50.00"
+  },
+  {
+   "detachment": "Assault Brethren | Ironclad Champions | Tacticus Attack Force",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 3,
+   "losses": 1,
+   "total": 4,
+   "winRate": "75.00"
+  },
+  {
+   "detachment": "Assault Brethren | Ironstorm Spearhead | Phobos Shadow Force",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 4,
+   "losses": 1,
+   "total": 5,
+   "winRate": "80.00"
+  },
+  {
+   "detachment": "Assault Brethren | Ironstorm Spearhead | Tacticus Attack Force",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 3,
+   "losses": 4,
+   "total": 7,
+   "winRate": "42.86"
+  },
+  {
+   "detachment": "Assault Brethren | Medusa's Wrath",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 4,
+   "losses": 1,
+   "total": 5,
+   "winRate": "80.00"
+  },
+  {
+   "detachment": "Assault Brethren | Phobos Shadow Force | Tacticus Firestorm Force",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 0,
+   "losses": 0,
+   "total": 0,
+   "winRate": "0"
+  },
+  {
+   "detachment": "Ceramite Sentinels | Gravis Siege Force",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 0,
+   "losses": 0,
+   "total": 0,
+   "winRate": "0"
+  },
+  {
+   "detachment": "Ceramite Sentinels | Tactical Brethren",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 1,
+   "losses": 2,
+   "total": 3,
+   "winRate": "33.33"
+  },
+  {
+   "detachment": "Deathwatch Support | Devastator Brethren | Ironstorm Spearhead",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 4,
+   "losses": 2,
+   "total": 6,
+   "winRate": "66.67"
+  },
+  {
+   "detachment": "Deathwatch Support | Devastator Brethren | Tacticus Firestorm Force",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 0,
+   "losses": 1,
+   "total": 1,
+   "winRate": "0.00"
+  },
+  {
+   "detachment": "Deathwatch Support | Shadowmark Talon",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 1,
+   "losses": 1,
+   "total": 2,
+   "winRate": "50.00"
+  },
+  {
+   "detachment": "Devastator Brethren | Gravis Siege Force | Ironclad Champions",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 2,
+   "losses": 2,
+   "total": 4,
+   "winRate": "50.00"
+  },
+  {
+   "detachment": "Devastator Brethren | Ironclad Champions | Ironstorm Spearhead",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 3,
+   "losses": 5,
+   "total": 8,
+   "winRate": "37.50"
+  },
+  {
+   "detachment": "Devastator Brethren | Spearpoint Task Force",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 2,
+   "losses": 3,
+   "total": 5,
+   "winRate": "40.00"
+  },
+  {
+   "detachment": "Forgefather's Seekers | Stormlance Task Force",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 4,
+   "losses": 3,
+   "total": 7,
+   "winRate": "57.14"
+  },
+  {
+   "detachment": "Forgefather's Seekers | Tacticus Firestorm Force",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 0,
+   "losses": 4,
+   "total": 4,
+   "winRate": "0.00"
+  },
+  {
+   "detachment": "Ironstorm Spearhead | Phobos Shadow Force | Tactical Brethren",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 4,
+   "losses": 3,
+   "total": 7,
+   "winRate": "57.14"
+  },
+  {
+   "detachment": "Ironstorm Spearhead | Tactical Brethren | Terminator Storm Force",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 3,
+   "losses": 5,
+   "total": 8,
+   "winRate": "37.50"
+  },
+  {
+   "detachment": "Medusa's Wrath | Tacticus Attack Force",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 2,
+   "losses": 1,
+   "total": 3,
+   "winRate": "66.67"
+  },
+  {
+   "detachment": "Phobos Shadow Force | Spearpoint Task Force",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 2,
+   "losses": 3,
+   "total": 5,
+   "winRate": "40.00"
+  },
+  {
+   "detachment": "Stormlance Task Force",
+   "players": 1,
+   "fieldPercent": 0.5025125628140703,
+   "wins": 4,
+   "losses": 4,
+   "total": 8,
+   "winRate": "50.00"
+  }
+ ],
+ "adversaires": [
+  {
+   "opponentFaction": "Adepta Sororitas",
+   "wins": 39,
+   "losses": 18,
+   "total": 57,
+   "winRate": "68.42",
+   "avgDifferential": 19.719298245614034,
+   "differentialGames": 57,
+   "goingFirst": {
+    "wins": 22,
+    "losses": 11,
+    "total": 33,
+    "winRate": "66.67",
+    "avgDifferential": 21.09090909090909,
+    "differentialGames": 33
+   }
+  },
+  {
+   "opponentFaction": "Adeptus Custodes",
+   "wins": 73,
+   "losses": 40,
+   "total": 113,
+   "winRate": "64.60",
+   "avgDifferential": 13.026548672566372,
+   "differentialGames": 113,
+   "goingFirst": {
+    "wins": 36,
+    "losses": 18,
+    "total": 54,
+    "winRate": "66.67",
+    "avgDifferential": 19.25925925925926,
+    "differentialGames": 54
+   }
+  },
+  {
+   "opponentFaction": "Adeptus Mechanicus",
+   "wins": 31,
+   "losses": 18,
+   "total": 49,
+   "winRate": "63.27",
+   "avgDifferential": 15.673469387755102,
+   "differentialGames": 49,
+   "goingFirst": {
+    "wins": 15,
+    "losses": 6,
+    "total": 21,
+    "winRate": "71.43",
+    "avgDifferential": 22.523809523809526,
+    "differentialGames": 21
+   }
+  },
+  {
+   "opponentFaction": "Aeldari",
+   "wins": 16,
+   "losses": 13,
+   "total": 29,
+   "winRate": "55.17",
+   "avgDifferential": 11.10344827586207,
+   "differentialGames": 29,
+   "goingFirst": {
+    "wins": 9,
+    "losses": 7,
+    "total": 16,
+    "winRate": "56.25",
+    "avgDifferential": 15.25,
+    "differentialGames": 16
+   }
+  },
+  {
+   "opponentFaction": "Astra Militarum",
+   "wins": 10,
+   "losses": 2,
+   "total": 12,
+   "winRate": "83.33",
+   "avgDifferential": 16.416666666666668,
+   "differentialGames": 12,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 1,
+    "total": 5,
+    "winRate": "80.00",
+    "avgDifferential": 26.2,
+    "differentialGames": 5
+   }
+  },
+  {
+   "opponentFaction": "Black Templars",
+   "wins": 12,
+   "losses": 9,
+   "total": 21,
+   "winRate": "57.14",
+   "avgDifferential": -1.55,
+   "differentialGames": 20,
+   "goingFirst": {
+    "wins": 5,
+    "losses": 3,
+    "total": 8,
+    "winRate": "62.50",
+    "avgDifferential": -4.5,
+    "differentialGames": 8
+   }
+  },
+  {
+   "opponentFaction": "Blood Angels",
+   "wins": 21,
+   "losses": 20,
+   "total": 41,
+   "winRate": "51.22",
+   "avgDifferential": 5.853658536585366,
+   "differentialGames": 41,
+   "goingFirst": {
+    "wins": 9,
+    "losses": 7,
+    "total": 16,
+    "winRate": "56.25",
+    "avgDifferential": 8.875,
+    "differentialGames": 16
+   }
+  },
+  {
+   "opponentFaction": "Chaos Daemons",
+   "wins": 10,
+   "losses": 13,
+   "total": 23,
+   "winRate": "43.48",
+   "avgDifferential": 7.521739130434782,
+   "differentialGames": 23,
+   "goingFirst": {
+    "wins": 7,
+    "losses": 4,
+    "total": 11,
+    "winRate": "63.64",
+    "avgDifferential": 23.454545454545453,
+    "differentialGames": 11
+   }
+  },
+  {
+   "opponentFaction": "Chaos Knights",
+   "wins": 9,
+   "losses": 5,
+   "total": 14,
+   "winRate": "64.29",
+   "avgDifferential": 24.357142857142858,
+   "differentialGames": 14,
+   "goingFirst": {
+    "wins": 6,
+    "losses": 4,
+    "total": 10,
+    "winRate": "60.00",
+    "avgDifferential": 18.2,
+    "differentialGames": 10
+   }
+  },
+  {
+   "opponentFaction": "Chaos Space Marines",
+   "wins": 31,
+   "losses": 13,
+   "total": 44,
+   "winRate": "70.45",
+   "avgDifferential": 16.795454545454547,
+   "differentialGames": 44,
+   "goingFirst": {
+    "wins": 14,
+    "losses": 6,
+    "total": 20,
+    "winRate": "70.00",
+    "avgDifferential": 17.05,
+    "differentialGames": 20
+   }
+  },
+  {
+   "opponentFaction": "Dark Angels",
+   "wins": 56,
+   "losses": 37,
+   "total": 93,
+   "winRate": "60.22",
+   "avgDifferential": 5.978494623655914,
+   "differentialGames": 93,
+   "goingFirst": {
+    "wins": 29,
+    "losses": 14,
+    "total": 43,
+    "winRate": "67.44",
+    "avgDifferential": 16.27906976744186,
+    "differentialGames": 43
+   }
+  },
+  {
+   "opponentFaction": "Death Guard",
+   "wins": 42,
+   "losses": 26,
+   "total": 68,
+   "winRate": "61.76",
+   "avgDifferential": 9.485294117647058,
+   "differentialGames": 68,
+   "goingFirst": {
+    "wins": 22,
+    "losses": 11,
+    "total": 33,
+    "winRate": "66.67",
+    "avgDifferential": 16.484848484848484,
+    "differentialGames": 33
+   }
+  },
+  {
+   "opponentFaction": "Deathwatch",
+   "wins": 3,
+   "losses": 3,
+   "total": 6,
+   "winRate": "50.00",
+   "avgDifferential": -6.666666666666667,
+   "differentialGames": 6,
+   "goingFirst": {
+    "wins": 2,
+    "losses": 0,
+    "total": 2,
+    "winRate": "100.00",
+    "avgDifferential": 21,
+    "differentialGames": 2
+   }
+  },
+  {
+   "opponentFaction": "Drukhari",
+   "wins": 10,
+   "losses": 2,
+   "total": 12,
+   "winRate": "83.33",
+   "avgDifferential": 24,
+   "differentialGames": 12,
+   "goingFirst": {
+    "wins": 6,
+    "losses": 1,
+    "total": 7,
+    "winRate": "85.71",
+    "avgDifferential": 26.714285714285715,
+    "differentialGames": 7
+   }
+  },
+  {
+   "opponentFaction": "Emperor's Children",
+   "wins": 14,
+   "losses": 9,
+   "total": 23,
+   "winRate": "60.87",
+   "avgDifferential": 15.434782608695652,
+   "differentialGames": 23,
+   "goingFirst": {
+    "wins": 8,
+    "losses": 5,
+    "total": 13,
+    "winRate": "61.54",
+    "avgDifferential": 23.46153846153846,
+    "differentialGames": 13
+   }
+  },
+  {
+   "opponentFaction": "Genestealer Cult",
+   "wins": 9,
+   "losses": 5,
+   "total": 14,
+   "winRate": "64.29",
+   "avgDifferential": 12.428571428571429,
+   "differentialGames": 14,
+   "goingFirst": {
+    "wins": 3,
+    "losses": 2,
+    "total": 5,
+    "winRate": "60.00",
+    "avgDifferential": 12,
+    "differentialGames": 5
+   }
+  },
+  {
+   "opponentFaction": "Grey Knights",
+   "wins": 15,
+   "losses": 11,
+   "total": 26,
+   "winRate": "57.69",
+   "avgDifferential": 16.192307692307693,
+   "differentialGames": 26,
+   "goingFirst": {
+    "wins": 8,
+    "losses": 6,
+    "total": 14,
+    "winRate": "57.14",
+    "avgDifferential": 16.071428571428573,
+    "differentialGames": 14
+   }
+  },
+  {
+   "opponentFaction": "Imperial Knights",
+   "wins": 8,
+   "losses": 9,
+   "total": 17,
+   "winRate": "47.06",
+   "avgDifferential": -1.7058823529411764,
+   "differentialGames": 17,
+   "goingFirst": {
+    "wins": 5,
+    "losses": 3,
+    "total": 8,
+    "winRate": "62.50",
+    "avgDifferential": 10.25,
+    "differentialGames": 8
+   }
+  },
+  {
+   "opponentFaction": "Leagues of Votann",
+   "wins": 20,
+   "losses": 21,
+   "total": 41,
+   "winRate": "48.78",
+   "avgDifferential": 3.951219512195122,
+   "differentialGames": 41,
+   "goingFirst": {
+    "wins": 8,
+    "losses": 9,
+    "total": 17,
+    "winRate": "47.06",
+    "avgDifferential": 5.117647058823529,
+    "differentialGames": 17
+   }
+  },
+  {
+   "opponentFaction": "Necrons",
+   "wins": 38,
+   "losses": 27,
+   "total": 65,
+   "winRate": "58.46",
+   "avgDifferential": 2.75,
+   "differentialGames": 64,
+   "goingFirst": {
+    "wins": 19,
+    "losses": 15,
+    "total": 34,
+    "winRate": "55.88",
+    "avgDifferential": 3.0588235294117645,
+    "differentialGames": 34
+   }
+  },
+  {
+   "opponentFaction": "Orks",
+   "wins": 64,
+   "losses": 45,
+   "total": 109,
+   "winRate": "58.72",
+   "avgDifferential": 6.743119266055046,
+   "differentialGames": 109,
+   "goingFirst": {
+    "wins": 34,
+    "losses": 18,
+    "total": 52,
+    "winRate": "65.38",
+    "avgDifferential": 15.057692307692308,
+    "differentialGames": 52
+   }
+  },
+  {
+   "opponentFaction": "Space Wolves",
+   "wins": 33,
+   "losses": 25,
+   "total": 58,
+   "winRate": "56.90",
+   "avgDifferential": 0.3793103448275862,
+   "differentialGames": 58,
+   "goingFirst": {
+    "wins": 17,
+    "losses": 10,
+    "total": 27,
+    "winRate": "62.96",
+    "avgDifferential": 13.88888888888889,
+    "differentialGames": 27
+   }
+  },
+  {
+   "opponentFaction": "T'au Empire",
+   "wins": 35,
+   "losses": 20,
+   "total": 55,
+   "winRate": "63.64",
+   "avgDifferential": 16.09090909090909,
+   "differentialGames": 55,
+   "goingFirst": {
+    "wins": 20,
+    "losses": 9,
+    "total": 29,
+    "winRate": "68.97",
+    "avgDifferential": 25.344827586206897,
+    "differentialGames": 29
+   }
+  },
+  {
+   "opponentFaction": "Thousand Sons",
+   "wins": 10,
+   "losses": 5,
+   "total": 15,
+   "winRate": "66.67",
+   "avgDifferential": 15.666666666666666,
+   "differentialGames": 15,
+   "goingFirst": {
+    "wins": 4,
+    "losses": 3,
+    "total": 7,
+    "winRate": "57.14",
+    "avgDifferential": 16.571428571428573,
+    "differentialGames": 7
+   }
+  },
+  {
+   "opponentFaction": "Tyranids",
+   "wins": 30,
+   "losses": 19,
+   "total": 49,
+   "winRate": "61.22",
+   "avgDifferential": 12.612244897959183,
+   "differentialGames": 49,
+   "goingFirst": {
+    "wins": 16,
+    "losses": 12,
+    "total": 28,
+    "winRate": "57.14",
+    "avgDifferential": 14.785714285714286,
+    "differentialGames": 28
+   }
+  },
+  {
+   "opponentFaction": "World Eaters",
+   "wins": 44,
+   "losses": 30,
+   "total": 74,
+   "winRate": "59.46",
+   "avgDifferential": 8.486486486486486,
+   "differentialGames": 74,
+   "goingFirst": {
+    "wins": 21,
+    "losses": 12,
+    "total": 33,
+    "winRate": "63.64",
+    "avgDifferential": 19.757575757575758,
+    "differentialGames": 33
+   }
+  },
+  {
+   "opponentFaction": "Imperial Agents",
+   "wins": 0,
+   "losses": 1,
+   "total": 1,
+   "winRate": "0.00",
+   "avgDifferential": -2,
+   "differentialGames": 1,
+   "goingFirst": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "winRate": "0",
+    "avgDifferential": null,
+    "differentialGames": 0
+   }
+  }
+ ],
+ "tendance": [
+  {
+   "week": "2026-06-21",
+   "wins": 5,
+   "losses": 8,
+   "total": 13,
+   "winRate": "38.46"
+  },
+  {
+   "week": "2026-06-28",
+   "wins": 89,
+   "losses": 106,
+   "total": 195,
+   "winRate": "45.64"
+  },
+  {
+   "week": "2026-07-05",
+   "wins": 109,
+   "losses": 87,
+   "total": 196,
+   "winRate": "55.61"
+  },
+  {
+   "week": "2026-07-12",
+   "wins": 178,
+   "losses": 155,
+   "total": 333,
+   "winRate": "53.45"
+  },
+  {
+   "week": "2026-07-19",
+   "wins": 391,
+   "losses": 367,
+   "total": 758,
+   "winRate": "51.58"
+  },
+  {
+   "week": "2026-07-26",
+   "wins": 196,
+   "losses": 210,
+   "total": 406,
+   "winRate": "48.28"
+  },
+  {
+   "week": "2026-08-02",
+   "wins": 171,
+   "losses": 193,
+   "total": 364,
+   "winRate": "46.98"
+  },
+  {
+   "week": "2026-08-09",
+   "wins": 100,
+   "losses": 104,
+   "total": 204,
+   "winRate": "49.02"
+  },
+  {
+   "week": "2026-08-16",
+   "wins": 272,
+   "losses": 285,
+   "total": 557,
+   "winRate": "48.83"
+  },
+  {
+   "week": "2026-08-23",
+   "wins": 128,
+   "losses": 132,
+   "total": 260,
+   "winRate": "49.23"
+  },
+  {
+   "week": "2026-08-30",
+   "wins": 196,
+   "losses": 189,
+   "total": 385,
+   "winRate": "50.91"
+  },
+  {
+   "week": "2026-09-06",
+   "wins": 189,
+   "losses": 247,
+   "total": 436,
+   "winRate": "43.35"
+  },
+  {
+   "week": "2026-09-13",
+   "wins": 233,
+   "losses": 285,
+   "total": 518,
+   "winRate": "44.98"
+  },
+  {
+   "week": "2026-09-20",
+   "wins": 94,
+   "losses": 110,
+   "total": 204,
+   "winRate": "46.08"
+  },
+  {
+   "week": "2026-09-27",
+   "wins": 225,
+   "losses": 265,
+   "total": 490,
+   "winRate": "45.92"
+  },
+  {
+   "week": "2026-10-04",
+   "wins": 164,
+   "losses": 180,
+   "total": 344,
+   "winRate": "47.67"
+  },
+  {
+   "week": "2026-10-11",
+   "wins": 272,
+   "losses": 237,
+   "total": 509,
+   "winRate": "53.44"
+  },
+  {
+   "week": "2026-10-18",
+   "wins": 380,
+   "losses": 369,
+   "total": 749,
+   "winRate": "50.73"
+  },
+  {
+   "week": "2026-10-25",
+   "wins": 289,
+   "losses": 256,
+   "total": 545,
+   "winRate": "53.03"
+  },
+  {
+   "week": "2026-11-01",
+   "wins": 12,
+   "losses": 11,
+   "total": 23,
+   "winRate": "52.17"
+  },
+  {
+   "week": "2026-11-08",
+   "wins": 307,
+   "losses": 261,
+   "total": 568,
+   "winRate": "54.05"
+  },
+  {
+   "week": "2026-11-15",
+   "wins": 264,
+   "losses": 237,
+   "total": 501,
+   "winRate": "52.69"
+  },
+  {
+   "week": "2026-11-22",
+   "wins": 393,
+   "losses": 333,
+   "total": 726,
+   "winRate": "54.13"
+  },
+  {
+   "week": "2026-11-29",
+   "wins": 146,
+   "losses": 110,
+   "total": 256,
+   "winRate": "57.03"
+  },
+  {
+   "week": "2026-12-06",
+   "wins": 683,
+   "losses": 446,
+   "total": 1129,
+   "winRate": "60.50"
+  }
+ ],
+ "listes_recentes": [
+  {
+   "playerName": "Gustavo José Branco Varandas de Sousa",
+   "playerUid": "b040b5b0f7b4d98e04",
+   "eventName": "Warhammer 40,000 - 2026 World Championships of Warhammer",
+   "eventUid": "95ce74e35a8b09d7aa",
+   "numberOfPlayers": 1002,
+   "numberOfRounds": 8,
+   "wins": 10,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Medusa's Wrath | Phobos Shadow Force",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-12-03"
+  },
+  {
+   "playerName": "John Lennon",
+   "playerUid": "334048f8dfe8f79d5a",
+   "eventName": "Warhammer 40,000 - 2026 World Championships of Warhammer",
+   "eventUid": "95ce74e35a8b09d7aa",
+   "numberOfPlayers": 1002,
+   "numberOfRounds": 8,
+   "wins": 9,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Ironclad Champions | Medusa's Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-12-03"
+  },
+  {
+   "playerName": "Jack Tite",
+   "playerUid": "db1df1c915def09f1d",
+   "eventName": "Warhammer 40,000 - 2026 World Championships of Warhammer",
+   "eventUid": "95ce74e35a8b09d7aa",
+   "numberOfPlayers": 1002,
+   "numberOfRounds": 8,
+   "wins": 9,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Medusa's Wrath | Phobos Shadow Force",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-12-03"
+  },
+  {
+   "playerName": "Nassim Fouchane",
+   "playerUid": "6d0722ca468b938204",
+   "eventName": "Warhammer 40,000 - 2026 World Championships of Warhammer",
+   "eventUid": "95ce74e35a8b09d7aa",
+   "numberOfPlayers": 1002,
+   "numberOfRounds": 8,
+   "wins": 8,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Medusa's Wrath | Phobos Shadow Force",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-12-03"
+  },
+  {
+   "playerName": "Lachlan Rigg",
+   "playerUid": "ba78f89c23486df26d",
+   "eventName": "Warhammer 40,000 - 2026 World Championships of Warhammer",
+   "eventUid": "95ce74e35a8b09d7aa",
+   "numberOfPlayers": 1002,
+   "numberOfRounds": 8,
+   "wins": 8,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Medusa's Wrath | Phobos Shadow Force",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-12-03"
+  },
+  {
+   "playerName": "Toby Bennett",
+   "playerUid": "2c509411ff859c1049",
+   "eventName": "Warhammer 40,000 - 2026 World Championships of Warhammer",
+   "eventUid": "95ce74e35a8b09d7aa",
+   "numberOfPlayers": 1002,
+   "numberOfRounds": 8,
+   "wins": 8,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Ironclad Champions | Medusa's Wrath",
+   "disposition": "Priority Assets",
+   "startDate": "2026-12-03"
+  },
+  {
+   "playerName": "Jack Murphy",
+   "playerUid": "187869583df9f9b9cc",
+   "eventName": "Warhammer 40,000 - 2026 World Championships of Warhammer",
+   "eventUid": "95ce74e35a8b09d7aa",
+   "numberOfPlayers": 1002,
+   "numberOfRounds": 8,
+   "wins": 7,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Ironclad Champions | Medusa's Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-12-03"
+  },
+  {
+   "playerName": "Darek Nik",
+   "playerUid": "14fc77480c24797d42",
+   "eventName": "Warhammer 40,000 - 2026 World Championships of Warhammer",
+   "eventUid": "95ce74e35a8b09d7aa",
+   "numberOfPlayers": 1002,
+   "numberOfRounds": 8,
+   "wins": 7,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Devastator Brethren | Medusa's Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-12-03"
+  },
+  {
+   "playerName": "Theo Hayat",
+   "playerUid": "ba927496bde04c6e67",
+   "eventName": "Warhammer 40,000 - 2026 World Championships of Warhammer",
+   "eventUid": "95ce74e35a8b09d7aa",
+   "numberOfPlayers": 1002,
+   "numberOfRounds": 8,
+   "wins": 7,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Medusa's Wrath | Phobos Shadow Force",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-12-03"
+  },
+  {
+   "playerName": "Arne Zerndt",
+   "playerUid": "5549daf11fd8eb664b",
+   "eventName": "Warhammer 40,000 - 2026 World Championships of Warhammer",
+   "eventUid": "95ce74e35a8b09d7aa",
+   "numberOfPlayers": 1002,
+   "numberOfRounds": 8,
+   "wins": 7,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Tactical Brethren | Medusa's Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-12-03"
+  },
+  {
+   "playerName": "Zach Point",
+   "playerUid": "69cfb09a4385a21e8a",
+   "eventName": "Warhammer 40,000 - 2026 World Championships of Warhammer",
+   "eventUid": "95ce74e35a8b09d7aa",
+   "numberOfPlayers": 1002,
+   "numberOfRounds": 8,
+   "wins": 7,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Ironclad Champions | Medusa's Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-12-03"
+  },
+  {
+   "playerName": "Tom Maher",
+   "playerUid": "462d199d4d1153c076",
+   "eventName": "Warhammer 40,000 - 2026 World Championships of Warhammer",
+   "eventUid": "95ce74e35a8b09d7aa",
+   "numberOfPlayers": 1002,
+   "numberOfRounds": 8,
+   "wins": 6,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Devastator Brethren | Medusa's Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-12-03"
+  },
+  {
+   "playerName": "Jaden Iwaasa",
+   "playerUid": "9bd1bfb9a4e3a06f01",
+   "eventName": "Merry Slaaneshmass 2026",
+   "eventUid": "7bb8c7e9494b1cf6d3",
+   "numberOfPlayers": 91,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Ironstorm Spearhead | Forgefather's Seekers",
+   "disposition": "Priority Assets",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "Evan Stump",
+   "playerUid": "d2c45159f4ec41766a",
+   "eventName": "Warhound GT in December",
+   "eventUid": "522d717a4b554ed22c",
+   "numberOfPlayers": 46,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Medusa's Wrath | Phobos Shadow Force",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "Murat Can Cobanoglu",
+   "playerUid": "466c5a9382a8d2ce92",
+   "eventName": "Iron Cage Winter Whammy 2026",
+   "eventUid": "a286c67a62fb42b7bd",
+   "numberOfPlayers": 42,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Ironclad Champions | Medusa's Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "chloe chippindale",
+   "playerUid": "4d53a6ef072769cd0e",
+   "eventName": "Bristol Crusaders Winter GT",
+   "eventUid": "1830c22444f8412810",
+   "numberOfPlayers": 32,
+   "numberOfRounds": 5,
+   "wins": 5,
+   "draws": 0,
+   "losses": 0,
+   "detachment": "Ironclad Champions | Medusa's Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "Jordan Penning",
+   "playerUid": "83bbe699a19a570503",
+   "eventName": "THE BEDFORDSHIRE 40K SUPER MAJOR",
+   "eventUid": "3ab2300dc2f91b35b9",
+   "numberOfPlayers": 166,
+   "numberOfRounds": 7,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Ceramite Sentinels | Assault Brethren",
+   "disposition": "Take and Hold",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "Kris Owen",
+   "playerUid": "858de1ff2a5541d3c5",
+   "eventName": "THE BEDFORDSHIRE 40K SUPER MAJOR",
+   "eventUid": "3ab2300dc2f91b35b9",
+   "numberOfPlayers": 166,
+   "numberOfRounds": 7,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Medusa's Wrath | Phobos Shadow Force",
+   "disposition": "Disruption",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "Max DeBarr",
+   "playerUid": "26f49ec92ce1eb079c",
+   "eventName": "THE BEDFORDSHIRE 40K SUPER MAJOR",
+   "eventUid": "3ab2300dc2f91b35b9",
+   "numberOfPlayers": 166,
+   "numberOfRounds": 7,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Terminator Storm Force | Assault Brethren | Ironstorm Spearhead",
+   "disposition": "Take and Hold",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "Tim Russell",
+   "playerUid": "8cc3802be17dbcf419",
+   "eventName": "THE BEDFORDSHIRE 40K SUPER MAJOR",
+   "eventUid": "3ab2300dc2f91b35b9",
+   "numberOfPlayers": 166,
+   "numberOfRounds": 7,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Assault Brethren | Phobos Shadow Force | Ironstorm Spearhead",
+   "disposition": "Take and Hold",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "Paul Bridge",
+   "playerUid": "edd9e9787bd8434de5",
+   "eventName": "THE BEDFORDSHIRE 40K SUPER MAJOR",
+   "eventUid": "3ab2300dc2f91b35b9",
+   "numberOfPlayers": 166,
+   "numberOfRounds": 7,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Terminator Storm Force | Deathwatch Support | Assault Brethren",
+   "disposition": "Take and Hold",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "Timothy Grant",
+   "playerUid": "c05d9391c5fd5a8c0e",
+   "eventName": "Merry Slaaneshmass 2026",
+   "eventUid": "7bb8c7e9494b1cf6d3",
+   "numberOfPlayers": 91,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Ironstorm Spearhead | Forgefather's Seekers",
+   "disposition": "Priority Assets",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "Andrew Correale",
+   "playerUid": "76c7ff14a7e36d48ef",
+   "eventName": "Feliz Exterminatus V",
+   "eventUid": "ee044efbb23cc8b84b",
+   "numberOfPlayers": 77,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Assault Brethren | Medusa's Wrath",
+   "disposition": "Take and Hold",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "kyle lamperez",
+   "playerUid": "4e0e5348abef50d39b",
+   "eventName": "Feliz Exterminatus V",
+   "eventUid": "ee044efbb23cc8b84b",
+   "numberOfPlayers": 77,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Terminator Storm Force | Deathwatch Support | Assault Brethren",
+   "disposition": "Take and Hold",
+   "startDate": "2026-12-05"
+  },
+  {
+   "playerName": "Cameron Hardin",
+   "playerUid": "95f92d8575d24e85b0",
+   "eventName": "Iron Cage Winter Whammy 2026",
+   "eventUid": "a286c67a62fb42b7bd",
+   "numberOfPlayers": 42,
+   "numberOfRounds": 5,
+   "wins": 4,
+   "draws": 0,
+   "losses": 1,
+   "detachment": "Devastator Brethren | Medusa's Wrath",
+   "disposition": "Purge the Foe",
+   "startDate": "2026-12-05"
+  }
+ ],
+ "listes_total_site": 397
+}
