@@ -1,0 +1,18 @@
+/// Message auto analyse méta ///
+Semaine 50 (20 tournois, 968 joueurs)
+
+Évolution du WR de nos armées (vs semaine 49) :
+▲ Emperor's Children 55,1 % (+18,7)
+▲ T'au 54,4 % (+7,2)
+▲ Orks 55,6 % (+1,2)
+▼ AdMech 47,3 % (−1,6)
+▼ Necrons 46,5 % (−2,9)
+▼ Imperial Knights 41,2 % (−6,8)
+▼ Space Marines 49,5 % (−11,0)
+
+Les armées qui progressent le plus :
+1. Emperor's Children 55,1 % (+18,7)
+2. Chaos Knights 51,1 % (+12,3)
+3. Chaos Space Marines 51,5 % (+12,2)
+
+Le détail : https://florianmartinezlopez.github.io/meta-hebdo-aja/

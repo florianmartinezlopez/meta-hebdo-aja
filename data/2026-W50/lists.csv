@@ -1,0 +1,138 @@
+faction,playerName,playerUid,eventName,eventUid,numberOfPlayers,numberOfRounds,wins,draws,losses,detachment,disposition,startDate
+Adepta Sororitas,Brian Benn,2f1123ad880af06be3,Mad Alpacalypse 2026 Warhammer 40k Major,8db6f61d9d0c3948a5,81,6,5,0,1,Hallowed Martyrs,Priority Assets,2026-12-12
+Adepta Sororitas,Erik LaFountain,a48eb37960cc42620a,Jingle Bombz 6,29cbf41da12c390a38,56,5,4,0,1,Chorus of Condemnation | Bringers of Flame,Priority Assets,2026-12-12
+Adepta Sororitas,Christian Harless,9c5ae1c9b95a237c67,1Up Games' Annual GET A LIFE GT,2cda5e178b6fd81cb3,38,5,4,0,1,Hallowed Martyrs,Priority Assets,2026-12-12
+Adeptus Custodes,Georgios Floros,69d41c7487abb94fab,Athens Warlord 2026,af44e4f0db64bbbd1f,64,5,5,0,0,Emperor's Chosen | Lions of the Emperor | Auric Champions,Purge the Foe,2026-12-12
+Adeptus Custodes,Deena Addams,99cd1fe22c64d8c8d1,Jingle Bombz 6,29cbf41da12c390a38,56,5,5,0,0,Emperor's Chosen | Might of the Moritoi | Lions of the Emperor,Take and Hold,2026-12-12
+Adeptus Custodes,Rory Andrew,1c764f9db3b633cbb7,Team Wales 2 day GT 40k,6d0c86ab9397bfdc52,28,5,5,0,0,Lions of the Emperor | Auric Champions | Emissaries Imperatus,Purge the Foe,2026-12-12
+Adeptus Custodes,Jared Bennison,10867a20fba7b83599,Team NSW GT,d76df9be3e2b559756,22,5,5,0,0,Might of the Moritoi | Lions of the Emperor | Solar Watch,Take and Hold,2026-12-11
+Adeptus Custodes,Patiparn Kungtrakul,6b15b3b4f61d905e45,"Warhammer 40,000 Bangkok Grand Tournament Winter 2026",5e9f34cf10ffa96b7a,95,5,4,0,1,Emperor's Chosen | Might of the Moritoi | Lions of the Emperor,Take and Hold,2026-12-12
+Adeptus Custodes,Matupadon Burananaryok,8ed91a808d05251c43,"Warhammer 40,000 Bangkok Grand Tournament Winter 2026",5e9f34cf10ffa96b7a,95,5,4,0,1,Emperor's Chosen | Might of the Moritoi | Lions of the Emperor,Take and Hold,2026-12-12
+Adeptus Custodes,Chatpon Srisittidecharak,217c547f100f908ccc,"Warhammer 40,000 Bangkok Grand Tournament Winter 2026",5e9f34cf10ffa96b7a,95,5,4,0,1,Might of the Moritoi | Lions of the Emperor | Dread Host,Take and Hold,2026-12-12
+Adeptus Custodes,Dominic Pitassi,6afa09a48b971e780a,Rise of the Empire 2026,8585e8b793a3529ef7,74,6,4,0,1,Might of the Moritoi | Lions of the Emperor | Dread Host,Purge the Foe,2026-12-12
+Adeptus Custodes,George Petsaros,68c1baebd742da7503,Athens Warlord 2026,af44e4f0db64bbbd1f,64,5,4,0,1,Might of the Moritoi | Lions of the Emperor | Solar Watch,Take and Hold,2026-12-12
+Adeptus Custodes,Miloš Popović,1cc26e9e875492fd18,Athens Warlord 2026,af44e4f0db64bbbd1f,64,5,4,0,1,Might of the Moritoi | Lions of the Emperor | Dread Host,Purge the Foe,2026-12-12
+Adeptus Custodes,Greg Maginnity,d30dac92a3ec863183,Team NSW GT,d76df9be3e2b559756,22,5,4,0,1,Grav‑Assault Force | Emperor's Chosen | Lions of the Emperor,Disruption,2026-12-11
+Aeldari,Cam Stuart,2695463cb6f75b66aa,Everwinter 2026: Warhammer 40K,a11cb6b83914bb283d,127,7,6,0,1,Armoured Warhost | Seer Council,Priority Assets,2026-12-11
+Aeldari,Erik Sousa,7c21a3f70fc9ce34c6,Mad Alpacalypse 2026 Warhammer 40k Major,8db6f61d9d0c3948a5,81,6,5,0,1,Twilight Flickers | Seer Council,Priority Assets,2026-12-12
+Aeldari,Thanawat Pichagonakesit,a4b0d7599d42674952,"Warhammer 40,000 Bangkok Grand Tournament Winter 2026",5e9f34cf10ffa96b7a,95,5,4,0,1,Corsair Coterie | Path of the Outcast,Priority Assets,2026-12-12
+Aeldari,Kaleb Wagar,0c3c35632b161a6759,Merry Wytchmas,e353a5cb2d430c9a66,51,5,4,0,1,Fateful Performance | Seer Council,Disruption,2026-12-12
+Aeldari,"Mike ""Kage"" Ecclestone",a5b3e975a449c79121,Da Winter Waaagh 2026,5f2c4457a42f0e1787,43,5,4,0,1,Corsair Coterie | Path of the Outcast,Priority Assets,2026-12-12
+Aeldari,Skyler Taylor,85e23c82cfa80da9e5,1Up Games' Annual GET A LIFE GT,2cda5e178b6fd81cb3,38,5,4,0,1,Serpent's Brood | Twilight Flickers,Purge the Foe,2026-12-12
+Aeldari,Alex Hughes,b7189e78d108d5470d,"The Winter War III - Two Day Warhammer 40,000 Tournament",290003c7ae06ff9d95,17,5,4,0,1,Windrider Host | Armoured Warhost,Reconnaissance,2026-12-12
+Astra Militarum,Pichayut 'StriKE' Prasertwit,ed81f3d4e4d3c8e201,"Warhammer 40,000 Bangkok Grand Tournament Winter 2026",5e9f34cf10ffa96b7a,95,5,5,0,0,Grizzled Company,Priority Assets,2026-12-12
+Astra Militarum,Scott McCutcheon,1a3ecee7d8692c9080,Da Winter Waaagh 2026,5f2c4457a42f0e1787,43,5,4,1,0,Combined Arms | Bridgehead Strike,Take and Hold,2026-12-12
+Astra Militarum,Anthony Lamonica,8e7de3c11180228936,Jingle Bombz 6,29cbf41da12c390a38,56,5,4,0,1,Grizzled Company,Priority Assets,2026-12-12
+Astra Militarum,Dale Preuss,b7126160646291a5ff,Jingle Bombz 6,29cbf41da12c390a38,56,5,4,0,1,Combined Arms | Designation Force,Take and Hold,2026-12-12
+Astra Militarum,Ryan Brown,c1e915fc8a3e24e3b3,1Up Games' Annual GET A LIFE GT,2cda5e178b6fd81cb3,38,5,4,0,1,Combined Arms | Abhuman Auxiliaries,Take and Hold,2026-12-12
+Black Templars,Clint Ozbirn,afedd1b4663770c956,Mad Alpacalypse 2026 Warhammer 40k Major,8db6f61d9d0c3948a5,81,6,6,0,0,Fist of the God-Emperor | Vow-sworn Crusaders,Take and Hold,2026-12-12
+Black Templars,Garrett Befera,2180468bd76f4b4b96,Twin Dragons Championship Cup,034e13f881625527d8,26,5,4,0,1,Assault Brethren | Ironstorm Spearhead | Marshal's Household,Priority Assets,2026-12-12
+Blood Angels,Jake Brunette,042e1b580809595496,Ben Mackay Memorial Tournament 2026,879a9286e3634cda25,18,5,5,0,0,Angelic Inheritors,Purge the Foe,2026-12-12
+Blood Angels,Matt Charles,e5973c170bcd3825fa,Da Winter Waaagh 2026,5f2c4457a42f0e1787,43,5,4,0,1,Ironclad Champions | Assault Brethren | Tacticus Attack Force,Priority Assets,2026-12-12
+Blood Angels,Jack Watkins,d3ac19c48afdf44e70,Team Wales 2 day GT 40k,6d0c86ab9397bfdc52,28,5,4,0,1,Angelic Inheritors,Priority Assets,2026-12-12
+Chaos Daemons,Alec Geno,de1964209b2bc019ac,"GorgonCon 2026 - Warhammer: 40,000 Charity Grand Tournament",e80e42f5f1fc284d5e,42,5,5,0,0,Plague Legion | Cavalcade of Chaos,Take and Hold,2026-12-12
+Chaos Daemons,Corey Chestnut,270a7dbdabdcabb268,Mad Alpacalypse 2026 Warhammer 40k Major,8db6f61d9d0c3948a5,81,6,5,0,1,Plague Legion | Warptide,Take and Hold,2026-12-12
+Chaos Daemons,Devin Roser,58511b56dcf6776dbf,King of Blades Part III 40k GT,93271ecb8f913ee303,45,6,5,0,1,Scintillating Legion | Lords of the Warp,Priority Assets,2026-12-12
+Chaos Daemons,Matt Wellman,25090820c55b99f973,Rise of the Empire 2026,8585e8b793a3529ef7,74,6,4,0,1,Warptide | Scintillating Legion,Priority Assets,2026-12-12
+Chaos Knights,Charlie Morman,6b95e5d4cf5fa46d97,Rise of the Empire 2026,8585e8b793a3529ef7,74,6,4,0,1,Houndpack Lance | Hunting Warpack,Reconnaissance,2026-12-12
+Chaos Knights,Kit Smith Hanna,d2007329df2ecec5f1,Rise of the Empire 2026,8585e8b793a3529ef7,74,6,4,0,1,Helhunt Lance | Hunting Warpack,Disruption,2026-12-12
+Chaos Knights,Nathan  Brown,5f0ff92d730ca70e47,Da Winter Waaagh 2026,5f2c4457a42f0e1787,43,5,4,0,1,Houndpack Lance | Hunting Warpack,Reconnaissance,2026-12-12
+Chaos Knights,Gareth Jones,9fece65b68e1a436c0,Team Wales 2 day GT 40k,6d0c86ab9397bfdc52,28,5,4,0,1,Helhunt Lance | Iconoclast Fiefdom,Take and Hold,2026-12-12
+Chaos Knights,David DeFrancesco,ae44bffc3de1e0a32b,Ben Mackay Memorial Tournament 2026,879a9286e3634cda25,18,5,4,0,1,Houndpack Lance | Hunting Warpack,Reconnaissance,2026-12-12
+Chaos Space Marines,Mike (SynCaine) N,96f34eca22508b64b4,Everwinter 2026: Warhammer 40K,a11cb6b83914bb283d,127,7,6,0,1,Fellhammer Siege-host | Cabal of Chaos,Take and Hold,2026-12-11
+Chaos Space Marines,Kyle Trayah,54f937932abb94c5f9,Merry Wytchmas,e353a5cb2d430c9a66,51,5,5,0,0,Renegade Raiders | Murdertalon Raiders,Reconnaissance,2026-12-12
+Chaos Space Marines,Marcus Utsey,21c87015cf8ca7c69e,Mad Alpacalypse 2026 Warhammer 40k Major,8db6f61d9d0c3948a5,81,6,5,0,1,Renegade Raiders | Cabal of Chaos,Disruption,2026-12-12
+Chaos Space Marines,Tyler Hayes,7f3232cb14063d7901,King of Blades Part III 40k GT,93271ecb8f913ee303,45,6,5,0,1,Fellhammer Siege-host | Cabal of Chaos,Take and Hold,2026-12-12
+Chaos Space Marines,Nachai Limsettho,6e04520addf3802f7f,"Warhammer 40,000 Bangkok Grand Tournament Winter 2026",5e9f34cf10ffa96b7a,95,5,4,0,1,Murdertalon Raiders | Renegade Warband,Reconnaissance,2026-12-12
+Chaos Space Marines,Devin Bailey,2d89a5688147a49f9b,Rise of the Empire 2026,8585e8b793a3529ef7,74,6,4,0,1,Huron's Marauders | Cabal of Chaos,Purge the Foe,2026-12-12
+Chaos Space Marines,Ioannis Choulis,15e33a06ad2783a7bd,Athens Warlord 2026,af44e4f0db64bbbd1f,64,5,4,0,1,Renegade Raiders | Devotees of Destruction,Priority Assets,2026-12-12
+Chaos Space Marines,Patrick Baillargeon,f88694a632506b37ed,"GorgonCon 2026 - Warhammer: 40,000 Charity Grand Tournament",e80e42f5f1fc284d5e,42,5,4,0,1,Pactbound Zealots,Disruption,2026-12-12
+Chaos Space Marines,Collin Cochran,6722de79b3c5be3e33,1Up Games' Annual GET A LIFE GT,2cda5e178b6fd81cb3,38,5,4,0,1,Veterans of the Long War | Cabal of Chaos,Take and Hold,2026-12-12
+Chaos Space Marines,Liam Keane,3a6e5b81802d4d3b1b,Team Wales 2 day GT 40k,6d0c86ab9397bfdc52,28,5,4,0,1,Renegade Raiders | Cabal of Chaos,Disruption,2026-12-12
+Dark Angels,Vincent Siracusa,7b7cf9e13706146e66,Everwinter 2026: Warhammer 40K,a11cb6b83914bb283d,127,7,6,0,1,Stormlance Task Force | Assault Brethren | Darkflight Pursuit,Take and Hold,2026-12-11
+Dark Angels,Ake Sakwarit,504c301725e1931782,"Warhammer 40,000 Bangkok Grand Tournament Winter 2026",5e9f34cf10ffa96b7a,95,5,4,0,1,Stormlance Task Force | Assault Brethren | Darkflight Pursuit,Take and Hold,2026-12-12
+Dark Angels,Vasileios Apostolopoulos,a61cf925246a4d7f2d,Athens Warlord 2026,af44e4f0db64bbbd1f,64,5,4,0,1,Stormlance Task Force | Wrath of the Rock,Take and Hold,2026-12-12
+Dark Angels,Liam Grosbridge,aa7ed0c4402cb36f37,Hobart GT - 2026,47a875502793a4457a,39,5,4,0,1,Stormlance Task Force | Devastator Brethren | Darkflight Pursuit,Reconnaissance,2026-12-11
+Dark Angels,Evan Terrell,b2048710aa468be445,Twin Dragons Championship Cup,034e13f881625527d8,26,5,4,0,1,Assault Brethren | Wrath of the Rock,Take and Hold,2026-12-12
+Death Guard,Mark Skenandore,283edf7275afe2d5ac,Jingle Bombz 6,29cbf41da12c390a38,56,5,4,0,1,Paragons of Putrescence | Shamblerot Vectorium,Priority Assets,2026-12-12
+Death Guard,Justin Quinones,8ee95bbccf4e78dc60,"GorgonCon 2026 - Warhammer: 40,000 Charity Grand Tournament",e80e42f5f1fc284d5e,42,5,4,0,1,Paragons of Putrescence | Shamblerot Vectorium,Priority Assets,2026-12-12
+Death Guard,Luis Dante Fantarella,b501e267ef3103cb8b,Hobart GT - 2026,47a875502793a4457a,39,5,4,0,1,Virulent Vectorium,Take and Hold,2026-12-11
+Deathwatch,Travis Finell,aa16334f42414b7060,King of Blades Part III 40k GT,93271ecb8f913ee303,45,6,5,0,1,Unknown,Take and Hold,2026-12-12
+Deathwatch,Supadit Klaithai,1a2ec55eae7c1f9a2d,"Warhammer 40,000 Bangkok Grand Tournament Winter 2026",5e9f34cf10ffa96b7a,95,5,4,0,1,Terminator Storm Force | Tacticus Firestorm Force | Gravis Linebreaker Force,Take and Hold,2026-12-12
+Deathwatch,Nick DeSario,714fb9c97f8f722170,"GorgonCon 2026 - Warhammer: 40,000 Charity Grand Tournament",e80e42f5f1fc284d5e,42,5,4,0,1,Black Spear Task Force,Purge the Foe,2026-12-12
+Drukhari,Ari C,eab71fb4b71d8eead9,Everwinter 2026: Warhammer 40K,a11cb6b83914bb283d,127,7,6,0,1,Kabalite Agonysts | Reaper's Wager,Priority Assets,2026-12-11
+Drukhari,Adam Major,7fa29407e7316c65e7,Twin Dragons Championship Cup,034e13f881625527d8,26,5,5,0,0,Reaper's Wager | Exhibition of Slaughter,Reconnaissance,2026-12-12
+Drukhari,Adam Haecker,7891def5bccfb60781,Rise of the Empire 2026,8585e8b793a3529ef7,74,6,4,0,1,Kabalite Agonysts | Skysplinter Assault,Reconnaissance,2026-12-12
+Drukhari,Minos Petsetakis,aa989ad84e793e41b2,Athens Warlord 2026,af44e4f0db64bbbd1f,64,5,4,0,1,Reaper's Wager | Exhibition of Slaughter,Priority Assets,2026-12-12
+Drukhari,Mike Cosby,63e3aa466a90bbccc3,Ben Mackay Memorial Tournament 2026,879a9286e3634cda25,18,5,4,0,1,Tools of Torment | Covenite Coterie,Take and Hold,2026-12-12
+Emperor's Children,King Dong,9c19ae4da38af4a9e6,Da Winter Waaagh 2026,5f2c4457a42f0e1787,43,5,4,1,0,Elegant Brutes | Court of the Phoenician,Purge the Foe,2026-12-12
+Emperor's Children,orestis argiropoulos,61ab285860135f9777,Athens Warlord 2026,af44e4f0db64bbbd1f,64,5,4,0,1,Frenzied Host | Court of the Phoenician,Purge the Foe,2026-12-12
+Emperor's Children,Ιωάννης Γάγκος,13ebce9a1637dbad40,Athens Warlord 2026,af44e4f0db64bbbd1f,64,5,4,0,1,Coterie of the Conceited,Purge the Foe,2026-12-12
+Emperor's Children,Peter Duff,de5717cf7823bf177c,Da Winter Waaagh 2026,5f2c4457a42f0e1787,43,5,4,0,1,Slaanesh's Chosen | Court of the Phoenician,Purge the Foe,2026-12-12
+Genestealer Cult,Drew Salzborn,7e893d16e3f53c499b,Everwinter 2026: Warhammer 40K,a11cb6b83914bb283d,127,7,6,0,1,Purestrain Broodswarm | Biosanctic Broodsurge,Take and Hold,2026-12-11
+Genestealer Cult,Vasilis Fitsas,e10885373977c19ab3,Athens Warlord 2026,af44e4f0db64bbbd1f,64,5,4,0,1,Purestrain Broodswarm | Final Day,Priority Assets,2026-12-12
+Genestealer Cult,Chris Overstreet,add21bef497ccd13be,Merry Wytchmas,e353a5cb2d430c9a66,51,5,4,0,1,Purestrain Broodswarm | Biosanctic Broodsurge,Priority Assets,2026-12-12
+Genestealer Cult,Richard Deary IV,78cd2d1cb4458aa26e,"GorgonCon 2026 - Warhammer: 40,000 Charity Grand Tournament",e80e42f5f1fc284d5e,42,5,4,0,1,Host of Ascension,Take and Hold,2026-12-12
+Genestealer Cult,Lucas,e0bed2019eb1c07072,Lucia GT Christmas Carnage,347e3a158203d1cc7a,20,5,4,0,1,Host of Ascension,Reconnaissance,2026-12-12
+Grey Knights,Linux Chanakarn Soontorndecha,b31a1bd8ad4c522539,"Warhammer 40,000 Bangkok Grand Tournament Winter 2026",5e9f34cf10ffa96b7a,95,5,4,0,1,Warpbane Task Force,Take and Hold,2026-12-12
+Grey Knights,George Babagiannis,9d7e9311ac31d0bf60,Athens Warlord 2026,af44e4f0db64bbbd1f,64,5,4,0,1,Banishers | Argent Assault,Priority Assets,2026-12-12
+Grey Knights,Dan F,5ff19487e974f709c7,Jingle Bombz 6,29cbf41da12c390a38,56,5,4,0,1,Banishers | Argent Assault,Priority Assets,2026-12-12
+Leagues of Votann,Aidan Longacre,31b665a10853cbd709,"GorgonCon 2026 - Warhammer: 40,000 Charity Grand Tournament",e80e42f5f1fc284d5e,42,5,5,0,0,Armoured Trailblazers | Brandfast Oathband,Disruption,2026-12-12
+Leagues of Votann,James Costin,ab16b34d5db25c136a,Hobart GT - 2026,47a875502793a4457a,39,5,4,0,1,Hearthfyre Arsenal | Hearthguard Covenant,Priority Assets,2026-12-11
+Leagues of Votann,James Dane,f7eb9e08de9eece017,Ben Mackay Memorial Tournament 2026,879a9286e3634cda25,18,5,4,0,1,Needgaârd Oathband | Hearthguard Covenant,Priority Assets,2026-12-12
+Necrons,Terek Haehl,8a121f7d1e9cf6bfd8,King of Blades Part III 40k GT,93271ecb8f913ee303,45,6,6,0,0,Cursed Legion | Skyshroud Spearhead,Purge the Foe,2026-12-12
+Necrons,Zhilai Cawley,0707f8bbe2d8e74760,Everwinter 2026: Warhammer 40K,a11cb6b83914bb283d,127,7,6,0,1,Hand of the Dynasty | Canoptek Court,Take and Hold,2026-12-11
+Necrons,Tyler Walsh,8c2b5ef6c150556181,Hobart GT - 2026,47a875502793a4457a,39,5,5,0,0,Awakened Dynasty,Take and Hold,2026-12-11
+Necrons,Mason Meek,1de5fc128cb31f07f0,1Up Games' Annual GET A LIFE GT,2cda5e178b6fd81cb3,38,5,5,0,0,Awakened Dynasty,Take and Hold,2026-12-12
+Necrons,Jakchai Wesuwan,2028fed17890d2eb29,"Warhammer 40,000 Bangkok Grand Tournament Winter 2026",5e9f34cf10ffa96b7a,95,5,4,0,1,Awakened Dynasty,Take and Hold,2026-12-12
+Necrons,Siravit Ritdumrongphun,e6e9a15efb830879c4,"Warhammer 40,000 Bangkok Grand Tournament Winter 2026",5e9f34cf10ffa96b7a,95,5,4,0,1,Starshatter Arsenal,Priority Assets,2026-12-12
+Orks,Ricky Achterstraat,49abdc9093013eb396,"Warhammer 40,000 Bangkok Grand Tournament Winter 2026",5e9f34cf10ffa96b7a,95,5,5,0,0,War Horde,Take and Hold,2026-12-12
+Orks,Skulltaker,48c2da10cc1cd9233a,Lucia GT Christmas Carnage,347e3a158203d1cc7a,20,5,5,0,0,Blitz Brigade | Flyboyz | Green Tide,Take and Hold,2026-12-12
+Orks,Damien Cooper,b0795e5f4234616eb3,Marcus Miniatures 40K Rumble Season 7 Finals,af7dca4d9544d691ef,16,5,5,0,0,Blitz Brigade | Brute Bosses | Bully Boyz,Take and Hold,2026-12-12
+Orks,Edwin Cho,fa229ebdcab2568816,Mad Alpacalypse 2026 Warhammer 40k Major,8db6f61d9d0c3948a5,81,6,5,0,1,War Horde,Purge the Foe,2026-12-12
+Orks,Joshua Shannon-Chastain,31eb4de09b68b79488,Mad Alpacalypse 2026 Warhammer 40k Major,8db6f61d9d0c3948a5,81,6,5,0,1,Taktikal Brigade | Wreckas | Green Tide,Take and Hold,2026-12-12
+Orks,Mason Mutz,ee638984b4fb83bd90,Rise of the Empire 2026,8585e8b793a3529ef7,74,6,5,0,1,Blitz Brigade | Wreckas | Runt Swarm,Take and Hold,2026-12-12
+Orks,Peera Tharaphant,3b0192822504181e58,"Warhammer 40,000 Bangkok Grand Tournament Winter 2026",5e9f34cf10ffa96b7a,95,5,4,0,1,Blitz Brigade | Wreckas | Shoota Boyz,Take and Hold,2026-12-12
+Orks,Brandon Sosa,54ca2627d9cc8ea8ce,Rise of the Empire 2026,8585e8b793a3529ef7,74,6,4,0,1,War Horde,Purge the Foe,2026-12-12
+Orks,Keaton Marschman,c54de0cdfc190582ae,Jingle Bombz 6,29cbf41da12c390a38,56,5,4,0,1,Kult of Speed | Bully Boyz | Shoota Boyz,Reconnaissance,2026-12-12
+Orks,Lorenzo Oliver,b194684aef3906480a,Jingle Bombz 6,29cbf41da12c390a38,56,5,4,0,1,Brute Bosses | Runt Swarm | Green Tide,Take and Hold,2026-12-12
+Orks,Chris Johnson,b065e19aafaff34f5a,Merry Wytchmas,e353a5cb2d430c9a66,51,5,4,0,1,Blitz Brigade | Bully Boyz | Runt Swarm,Take and Hold,2026-12-12
+Orks,Adam Douglas,65a1e23eed21497a5f,Hobart GT - 2026,47a875502793a4457a,39,5,4,0,1,Blitz Brigade | Brute Bosses | Da Big Hunt,Take and Hold,2026-12-11
+Orks,James Koch,43875bc8f9e2299cb5,"The Winter War III - Two Day Warhammer 40,000 Tournament",290003c7ae06ff9d95,17,5,4,0,1,Taktikal Brigade | Runt Swarm | Green Tide,Take and Hold,2026-12-12
+Space Marines,Liu Guanbo ilias,42e76a5c19c1f7dd5b,Athens Warlord 2026,af44e4f0db64bbbd1f,64,5,5,0,0,Terminator Storm Force | Deathwatch Support | Assault Brethren,Take and Hold,2026-12-12
+Space Marines,Pichitchai Wattanachai,07f1e3bc8293aaf8cd,"Warhammer 40,000 Bangkok Grand Tournament Winter 2026",5e9f34cf10ffa96b7a,95,5,4,0,1,Ceramite Sentinels | Ironstorm Spearhead,Take and Hold,2026-12-12
+Space Marines,chanon suntiasvaraporn,52aee1323d22a774c9,"Warhammer 40,000 Bangkok Grand Tournament Winter 2026",5e9f34cf10ffa96b7a,95,5,4,0,1,Ironstorm Spearhead | Forgefather's Seekers,Priority Assets,2026-12-12
+Space Marines,Sam Nowell,6fefe47c711a6c4b60,Rise of the Empire 2026,8585e8b793a3529ef7,74,6,4,0,1,Medusa's Wrath | Phobos Shadow Force,Purge the Foe,2026-12-12
+Space Marines,Noah Pope,df12b6a32b03935d3f,Rise of the Empire 2026,8585e8b793a3529ef7,74,6,4,0,1,Ceramite Sentinels | Ironstorm Spearhead,Purge the Foe,2026-12-12
+Space Marines,Liam Condy,4936205b8843985640,Jingle Bombz 6,29cbf41da12c390a38,56,5,4,0,1,Ironclad Champions | Medusa's Wrath,Purge the Foe,2026-12-12
+Space Marines,Jeremy Nakano,fa4588ad4368ec3d7b,Jingle Bombz 6,29cbf41da12c390a38,56,5,4,0,1,Ironstorm Spearhead | Forgefather's Seekers,Priority Assets,2026-12-12
+Space Marines,Sebastian Mühling,811ecff222dabb1eaf,Marcus Miniatures 40K Rumble Season 7 Finals,af7dca4d9544d691ef,16,5,4,0,1,Medusa's Wrath | Phobos Shadow Force,Purge the Foe,2026-12-12
+Space Wolves,Lance Glover,3786b9517da744b7e7,Hobart GT - 2026,47a875502793a4457a,39,5,4,0,1,Assault Brethren | Saga of the Great Wolf,Take and Hold,2026-12-11
+T'au Empire,Alejandro Tortosa,f9acde2d57159b8fb0,Everwinter 2026: Warhammer 40K,a11cb6b83914bb283d,127,7,7,0,0,Mont'ka,Priority Assets,2026-12-11
+T'au Empire,Kirk Powell,b1029f95f0f087ea24,Jingle Bombz 6,29cbf41da12c390a38,56,5,5,0,0,Retaliation Cadre,Purge the Foe,2026-12-12
+T'au Empire,Cameron Clayton,6bf289ecd078b9aa56,King of Blades Part III 40k GT,93271ecb8f913ee303,45,6,5,0,1,Experimental Prototype Cadre | Kauyon,Priority Assets,2026-12-12
+T'au Empire,George Durieux,c46f1f951970c1593c,Athens Warlord 2026,af44e4f0db64bbbd1f,64,5,4,0,1,Experimental Prototype Cadre | Kauyon,Priority Assets,2026-12-12
+T'au Empire,Mike Robertson,552a34857f9911f0f5,Merry Wytchmas,e353a5cb2d430c9a66,51,5,4,0,1,Retaliation Cadre,Purge the Foe,2026-12-12
+T'au Empire,Blake Minster,266aba071c16d28ed3,"GorgonCon 2026 - Warhammer: 40,000 Charity Grand Tournament",e80e42f5f1fc284d5e,42,5,4,0,1,Experimental Prototype Cadre | Kauyon,Priority Assets,2026-12-12
+T'au Empire,Alec Rodriguez,99726a8a797b0e4ead,Twin Dragons Championship Cup,034e13f881625527d8,26,5,4,0,1,Experimental Prototype Cadre | Kauyon,Priority Assets,2026-12-12
+Thousand Sons,Adam Davies,e753625585bc591559,Hobart GT - 2026,47a875502793a4457a,39,5,4,0,1,Grand Coven,Purge the Foe,2026-12-11
+Thousand Sons,Thomas Hicks,706ff65084546b2dc6,"The Winter War III - Two Day Warhammer 40,000 Tournament",290003c7ae06ff9d95,17,5,4,0,1,Grand Coven,Priority Assets,2026-12-12
+Thousand Sons,Fabian Huber,b58902d35a9682d520,Marcus Miniatures 40K Rumble Season 7 Finals,af7dca4d9544d691ef,16,5,4,0,1,Sekhetar Cohort | Hexwarp Thrallband,Take and Hold,2026-12-12
+Tyranids,Yothin Suwanpredee,fb760cfed7df67da9d,"Warhammer 40,000 Bangkok Grand Tournament Winter 2026",5e9f34cf10ffa96b7a,95,5,5,0,0,Warrior Bioform Onslaught | Assimilation Swarm,Take and Hold,2026-12-12
+Tyranids,Drew Townsend,cdd3b309f320a79662,1Up Games' Annual GET A LIFE GT,2cda5e178b6fd81cb3,38,5,5,0,0,Subterranean Assault,Reconnaissance,2026-12-12
+Tyranids,Tyler Bortel,f051d43550570eb13a,Mad Alpacalypse 2026 Warhammer 40k Major,8db6f61d9d0c3948a5,81,6,5,0,1,Talons of the Norn Queen | Assimilation Swarm,Take and Hold,2026-12-12
+Tyranids,Wassapol Ngamsorn,c217d8725fef2e29d5,"Warhammer 40,000 Bangkok Grand Tournament Winter 2026",5e9f34cf10ffa96b7a,95,5,4,0,1,Invasion Fleet,Take and Hold,2026-12-12
+Tyranids,Fernando Orozco Escamilla,c37db3a45620f41818,Rise of the Empire 2026,8585e8b793a3529ef7,74,6,4,0,1,Subterranean Assault,Reconnaissance,2026-12-12
+Tyranids,Thomas Fields,7555bd7e08e9765527,Merry Wytchmas,e353a5cb2d430c9a66,51,5,4,0,1,Subterranean Assault,Reconnaissance,2026-12-12
+Tyranids,Michael Duff,93162bf47607461c98,Da Winter Waaagh 2026,5f2c4457a42f0e1787,43,5,4,0,1,Unending Swarm | Vanguard Onslaught,Take and Hold,2026-12-12
+Tyranids,Hogan Franklin,47ae2a46f05b99e711,Twin Dragons Championship Cup,034e13f881625527d8,26,5,4,0,1,Crusher Stampede | Unending Swarm,Purge the Foe,2026-12-12
+Tyranids,Mason Moreau,33e6d8631bff22c345,Gamer's XP 2026 Store Championship,a137e42233e4d57cae,18,5,4,0,1,Talons of the Norn Queen | Assimilation Swarm,Take and Hold,2026-12-12
+Tyranids,Hristo 📋🖊 Nikolov,60f9828148bfd96740,"The Winter War III - Two Day Warhammer 40,000 Tournament",290003c7ae06ff9d95,17,5,4,0,1,Subterranean Assault,Reconnaissance,2026-12-12
+World Eaters,David Hall,a3699046f7fef2a21d,Rise of the Empire 2026,8585e8b793a3529ef7,74,6,6,0,0,Berzerker Warband | Vessels of Wrath,Purge the Foe,2026-12-12
+World Eaters,Tommy Eldridge,1f8858d9047aa93905,Everwinter 2026: Warhammer 40K,a11cb6b83914bb283d,127,7,6,0,1,Berzerker Warband | Vessels of Wrath,Purge the Foe,2026-12-11
+World Eaters,Kristian Pellegrino,cd83a573f2d529f598,Gamer's XP 2026 Store Championship,a137e42233e4d57cae,18,5,5,0,0,Berzerker Warband | Vessels of Wrath,Purge the Foe,2026-12-12
+World Eaters,Patrick Kilcommons,714cca27ab8288cbe4,Mad Alpacalypse 2026 Warhammer 40k Major,8db6f61d9d0c3948a5,81,6,5,0,1,Berzerker Warband | Vessels of Wrath,Purge the Foe,2026-12-12
+World Eaters,Pasiht Somboon,4d5e48123b7cf85d03,"Warhammer 40,000 Bangkok Grand Tournament Winter 2026",5e9f34cf10ffa96b7a,95,5,4,0,1,Berzerker Warband | Vessels of Wrath,Purge the Foe,2026-12-12
+World Eaters,Chris Johnson,cea12c7178deb6211f,Rise of the Empire 2026,8585e8b793a3529ef7,74,6,4,0,1,Possessed Slaughterband | Brazen Engines,Purge the Foe,2026-12-12
+World Eaters,Austin Roy-Stewart,67d93ac2573264c6a8,Merry Wytchmas,e353a5cb2d430c9a66,51,5,4,0,1,Berzerker Warband | Vessels of Wrath,Purge the Foe,2026-12-12
+World Eaters,Peyton Beard,b9f236a4876ddb71f0,Gamer's XP 2026 Store Championship,a137e42233e4d57cae,18,5,4,0,1,Berzerker Warband | Vessels of Wrath,Purge the Foe,2026-12-12
